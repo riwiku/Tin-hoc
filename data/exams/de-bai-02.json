@@ -1,0 +1,676 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "de-bai-02",
+      "title": "Tổng hợp Bài 2: Trí tuệ nhân tạo và cuộc sống (30 câu)",
+      "school": "Đề theo bài",
+      "subject": "Tin học 12",
+      "part1": [
+        {
+          "id": "de-bai-02-p1-c1",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Thành tựu nào của Trí tuệ nhân tạo (AI) đã tác động mạnh mẽ đến hầu hết các lĩnh vực trong khoa học công nghệ và đời sống hiện đại?",
+          "exp": "Hội đồng thẩm định đã điều chỉnh chuẩn xác thành phương án B vì chứa nội dung \"Xử lí ngôn ngữ tự nhiên và phát sinh văn bản tự động\", đây là thành tựu đột phá của AI tạo sinh.",
+          "options": [
+            "Phát minh ra mạng điện thoại cố định",
+            "Xử lí ngôn ngữ tự nhiên và phát sinh văn bản tự động",
+            "Lập trình vi mạch bằng hợp ngữ Assembly",
+            "Công nghệ sản xuất vật liệu nhựa plastic"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c2",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Lĩnh vực nào sau đây được xác định là một trong những lĩnh vực phát triển vượt bậc dựa trên ứng dụng AI?",
+          "exp": "Y tế là lĩnh vực mũi nhọn ứng dụng AI trong phân tích hình ảnh chẩn đoán, phát triển dược phẩm mới và robot phẫu thuật.",
+          "options": [
+            "Chăm sóc sức khoẻ và y tế chuyên sâu",
+            "Khai thác than đá truyền thống",
+            "Dệt may gia công thủ công",
+            "Khảo cổ học cổ đại thuần túy"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c3",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Trong y tế, các mô hình AI thị giác máy tính được áp dụng phổ biến nhất để phân tích loại dữ liệu nào?",
+          "exp": "Ảnh CT scan, MRI, X-quang cung cấp dữ liệu số hóa độ phân giải cao, phù hợp cho mạng nơ-ron tích chập (CNN) phát hiện tổn thương.",
+          "options": [
+            "Bệnh án giấy viết tay không chụp quét",
+            "Nhịp tim nghe qua ống nghe truyền thống",
+            "Hình ảnh chụp cắt lớp vi tính (CT scan), X-quang và cộng hưởng từ (MRI)",
+            "Bảng kê hóa đơn viện phí"
+          ],
+          "ans": 2,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c4",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Robot hỗ trợ phẫu thuật nội soi nổi tiếng thế giới được nhắc đến trong chương trình Tin học 12 có tên là gì?",
+          "exp": "Hệ thống phẫu thuật Da Vinci (Intuitive Surgical) cho phép bác sĩ điều khiển cánh tay robot phẫu thuật nội soi với độ chính xác đến từng milimet.",
+          "options": [
+            "Robot ASIMO",
+            "Robot Sophia",
+            "Robot Da Vinci",
+            "Robot Spot"
+          ],
+          "ans": 2,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c5",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Ứng dụng AI nào có khả năng trò chuyện, cung cấp thông tin dịch vụ và giải đáp thắc mắc tự động 24/7 cho khách hàng?",
+          "exp": "Chatbot AI trả lời tự động các câu hỏi thường gặp, giải tỏa áp lực cho tổng đài viên.",
+          "options": [
+            "Các chatbot thông minh",
+            "Cảm biến vân tay",
+            "Bộ định tuyến không dây",
+            "Tường lửa mạng"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c6",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Hệ thống AI được xây dựng để thực hiện hành vi tương tự con người thông qua việc hình thành năng lực nào?",
+          "exp": "Mục tiêu của AI là trang bị cho máy tính tri thức chuyên gia, cơ chế suy luận logic và khả năng giải thích quyết định.",
+          "options": [
+            "Khả năng hiểu tri thức, suy luận và giải thích",
+            "Khả năng tự nhân bản cơ học",
+            "Khả năng chịu đựng áp lực vật lý",
+            "Khả năng cảm xúc sinh học"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c7",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Ứng dụng AI nào dựa trên mô hình ngôn ngữ lớn (LLM) của OpenAI được nhắc đến như ví dụ tiêu biểu về khả năng học và suy luận ngôn ngữ?",
+          "exp": "ChatGPT phát triển bởi OpenAI dựa trên kiến trúc Transformer, tiêu biểu cho năng lực hiểu và sinh văn bản tự nhiên.",
+          "options": [
+            "Trình duyệt Google Chrome",
+            "Ứng dụng ChatGPT",
+            "Phần mềm Adobe Photoshop",
+            "Hệ điều hành Microsoft Windows"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c8",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Khả năng nào giúp ChatGPT có thể nắm bắt ngữ cảnh và ý định của người dùng từ các câu lệnh (prompts)?",
+          "exp": "Cơ chế chú ý (Attention Mechanism) trong mô hình Transformer giúp AI liên kết các từ ngữ trong ngữ cảnh dài để suy luận ý đồ người dùng.",
+          "options": [
+            "Khả năng đọc đĩa quang",
+            "Khả năng suy luận ngữ cảnh và xử lý ngôn ngữ",
+            "Khả năng lưu trữ vật lý",
+            "Khả năng quét mã vạch"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c9",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Một trong những mối lo ngại lớn nhất về An ninh mạng do sự phát triển của AI là gì?",
+          "exp": "Tin tặc có thể lợi dụng AI để tạo email lừa đảo mạo danh tinh vi (phishing), tạo deepfake giọng nói hoặc tự động dò quét lỗ hổng bảo mật.",
+          "options": [
+            "Tạo ra các cuộc tấn công mạng tự động, tinh vi và khó phát hiện (như deepfake lừa đảo, mã độc tự biến đổi)",
+            "Làm giảm dung lượng ổ cứng người dùng",
+            "Gây tốn điện năng của bóng đèn gia đình",
+            "Làm đứt cáp quang biển"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c10",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Vấn đề xâm phạm quyền riêng tư liên quan đến AI nảy sinh chủ yếu từ nguy cơ nào?",
+          "exp": "Dữ liệu cá nhân (giọng nói, khuôn mặt, lịch sử di chuyển) nếu bị thu thập trái phép để huấn luyện AI hoặc tạo deepfake sẽ vi phạm nghiêm trọng quyền riêng tư.",
+          "options": [
+            "AI làm máy tính chạy chậm lại",
+            "Các mô hình AI thu thập và sử dụng trái phép hình ảnh, giọng nói, dữ liệu cá nhân vào mục đích xấu",
+            "AI khiến người dùng tốn tiền mua bản quyền",
+            "AI làm hỏng bàn phím"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c11",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Tại sao nói Trí tuệ nhân tạo (AI) giúp nâng cao năng suất lao động trong các dây chuyền sản xuất công nghiệp?",
+          "exp": "Robot công nghiệp tích hợp AI tối ưu hóa dây chuyền, làm việc liên tục và loại bỏ sai sót của con người.",
+          "options": [
+            "Vì AI có thể tự sinh ra nguyên vật liệu sản xuất",
+            "Vì robot AI có thể làm việc liên tục 24/7 với độ chính xác cao và tự phát hiện sản phẩm lỗi",
+            "Vì AI làm giảm giá điện tiêu thụ của nhà máy",
+            "Vì AI giúp nhà máy không cần trả tiền thuế"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c12",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Trong lĩnh vực tài chính - ngân hàng, các thuật toán AI được ứng dụng hiệu quả nhất để giải quyết bài toán nào?",
+          "exp": "AI phân tích hàng triệu giao dịch thời gian thực để gắn cờ các dấu hiệu bất thường nhằm ngăn chặn gian lận thẻ và rửa tiền.",
+          "options": [
+            "Đổi màu giao diện ứng dụng theo ngày",
+            "Tự động phát hiện các giao dịch gian lận, rửa tiền và đánh giá điểm tín dụng",
+            "In sổ phụ ngân hàng bằng giấy nhanh hơn",
+            "Xóa nợ tự động cho khách hàng"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c13",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Khái niệm \"Định kiến của AI\" (AI Bias) xuất phát từ nguyên nhân cốt lõi nào?",
+          "exp": "Mô hình AI học từ dữ liệu quá khứ. Nếu dữ liệu huấn luyện thiên lệch về giới tính, chủng tộc thì AI sẽ đưa ra quyết định sai lệch tương ứng.",
+          "options": [
+            "Do máy tính ghét bỏ một nhóm người cụ thể",
+            "Do dữ liệu được dùng để huấn luyện mô hình AI bị thiên lệch hoặc chứa định kiến xã hội sẵn có",
+            "Do virus máy tính xâm nhập vào thuật toán",
+            "Do ngôn ngữ lập trình không hỗ trợ tiếng Việt"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c14",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Khi nhận được video người thân gọi điện yêu cầu chuyển tiền gấp nhưng khẩu hình miệng không khớp với giọng nói, người dùng nên làm gì?",
+          "exp": "Deepfake âm thanh và hình ảnh là thủ đoạn lừa đảo phổ biến. Quy tắc vàng là phải gọi điện thoại kênh viễn thông truyền thống để kiểm chứng.",
+          "options": [
+            "Chuyển tiền ngay lập tức vì thấy mặt người thân trong video",
+            "Nghi ngờ video Deepfake giả mạo, gọi điện thoại trực tiếp qua số di động thông thường để xác minh",
+            "Đăng video lên mạng xã hội để xin ý kiến",
+            "Chuyển trước một nửa số tiền yêu cầu"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c15",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Đặc điểm nào phân biệt rõ nhất giữa một phần mềm tự động hóa truyền thống và một hệ thống AI thực thụ?",
+          "exp": "Tự động hóa truyền thống tuân theo các câu lệnh cố định nếu-thì (hard-coded); AI có năng lực tổng quát hóa và học hỏi tri thức mới.",
+          "options": [
+            "Phần mềm tự động hóa chạy nhanh hơn AI",
+            "Hệ thống AI có khả năng học hỏi từ dữ liệu mới và thích nghi với tình huống chưa được lập trình trước",
+            "Phần mềm tự động hóa sử dụng nhiều bộ nhớ hơn",
+            "AI chỉ chạy được trên điện thoại thông minh"
+          ],
+          "ans": 1,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c16",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Nhiều ứng dụng AI miễn phí trên Internet không công khai rõ ràng chính sách khai thác dữ liệu người dùng. Đây là lời cảnh báo về nguy cơ gì?",
+          "exp": "Các ứng dụng miễn phí thường thu thập dữ liệu cá nhân (hình ảnh khuôn mặt, danh bạ) để huấn luyện mô hình hoặc bán cho bên thứ ba.",
+          "options": [
+            "Nguy cơ thiếu kiểm soát, xâm phạm bí mật đời tư và quyền riêng tư cá nhân",
+            "Nguy cơ máy tính không thể kết nối mạng",
+            "Nguy cơ điện thoại bị quá tải dung lượng bộ nhớ",
+            "Nguy cơ phần mềm không hỗ trợ tiếng Việt"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c17",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Lan học tiếng Anh bằng ứng dụng thông minh, muốn phần mềm nghe phát âm của mình và chỉ ra lỗi sai ngữ âm để sửa ngay. Ứng dụng cần tích hợp công nghệ AI nào?",
+          "exp": "Công nghệ nhận dạng tiếng nói phân tích âm vị, đối sánh độ lệch tần số và trường độ để chấm điểm phát âm chính xác.",
+          "options": [
+            "Gợi ý video ngữ pháp cá nhân hóa",
+            "AI dịch văn bản tự động",
+            "Nhận dạng tiếng nói (Speech Recognition) và so sánh đặc trưng sóng âm với chuẩn bản xứ",
+            "Chatbot sinh văn bản hội thoại"
+          ],
+          "ans": 2,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c18",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Ở một bệnh viện lớn, bác sĩ phải đọc hàng trăm phim X-quang mỗi ngày nên dễ mệt mỏi và bỏ sót tổn thương nhỏ. Giải pháp AI nào hỗ trợ bác sĩ hiệu quả nhất?",
+          "exp": "AI đóng vai trò \"đôi mắt thứ hai\" (second reader) giúp bác sĩ giảm tải và giảm tỷ lệ chẩn đoán sót u phổi hay gãy xương.",
+          "options": [
+            "Robot tự động mổ thay thế bác sĩ",
+            "Chatbot giải đáp giờ khám bệnh cho bệnh nhân",
+            "Phần mềm AI xử lí hình ảnh, tự động phát hiện và khoanh vùng các điểm nghi ngờ bất thường",
+            "Hệ thống tự động phát thuốc tại quầy"
+          ],
+          "ans": 2,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c19",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Lan hỏi ChatGPT về một sự kiện mới xảy ra sáng nay. Lần đầu AI trả lời sai do dữ liệu chưa cập nhật, nhưng sau khi Lan nạp nguồn tin chính thống thì lần sau AI trả lời đúng. Tình huống này thể hiện năng lực nào của hệ thống?",
+          "exp": "AI có thể tiếp nhận thông tin mới từ ngữ cảnh tương tác để điều chỉnh câu trả lời tiếp theo.",
+          "options": [
+            "Khả năng tự học và cập nhật tri thức từ dữ liệu mới (In-context Learning)",
+            "Khả năng suy luận toán học",
+            "Khả năng lưu trữ cơ học",
+            "Khả năng đồ họa đa phương tiện"
+          ],
+          "ans": 0,
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p1-c20",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung-cao",
+          "part": 1,
+          "q": "Một người nhận được cuộc gọi từ kẻ xấu giả mạo giọng nói của con trai mượn tiền gấp và tin ngay vì âm sắc quá giống. Đây là ví dụ về nguy cơ tiêu cực nào của AI?",
+          "exp": "Công nghệ nhái giọng (Voice Cloning) chỉ cần mẫu âm thanh vài giây của nạn nhân là có thể giả lập hoàn hảo, đặt ra thách thức lớn về an ninh xã hội.",
+          "options": [
+            "AI thiếu minh bạch",
+            "Dữ liệu huấn luyện bị sai lệch",
+            "Xâm phạm quyền riêng tư và công nghệ Voice Cloning bị kẻ xấu vũ khí hóa để lừa đảo",
+            "Chi phí sử dụng AI quá đắt đỏ"
+          ],
+          "ans": 2,
+          "school": "Đề theo bài"
+        }
+      ],
+      "part2": [
+        {
+          "id": "de-bai-02-p2-c1",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Nhiều thiết bị thông minh hiện nay tích hợp AI như loa thông minh, tivi điều khiển giọng nói, đồng hồ theo dõi sức khỏe. Các thiết bị này học thói quen người dùng để phục vụ tốt hơn nhưng cũng tiềm ẩn rủi ro:",
+          "exp": "Tiện ích cá nhân hóa của AI nâng cao chất lượng sống nhưng thiết bị luôn lắng nghe có nguy cơ rò rỉ dữ liệu nhạy cảm nếu không kiểm soát quyền truy cập.",
+          "statements": [
+            {
+              "text": "AI giúp thiết bị thông minh tự động điều chỉnh theo hành vi và thói quen sinh hoạt của người dùng.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Các tiện ích thông minh sử dụng AI hoàn toàn không đem lại bất kỳ rủi ro nào về quyền riêng tư.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "AI giúp người dùng tiết kiệm thời gian, nâng cao sự tiện nghi trong cuộc sống hằng ngày.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Khi sử dụng thiết bị AI, người dùng cần chủ động kiểm soát quyền truy cập và bảo vệ dữ liệu cá nhân.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c2",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Một trang thương mại điện tử sử dụng hệ thống gợi ý sản phẩm (Recommendation System) dựa trên AI:",
+          "exp": "AI dựa trên xác suất thống kê nên không thể đúng 100% và vẫn có thể gợi ý lại sản phẩm tương tự hoặc phụ kiện kèm theo.",
+          "statements": [
+            {
+              "text": "Hệ thống AI phân tích lịch sử mua sắm, lượt xem và tìm kiếm của khách hàng để đưa ra gợi ý phù hợp.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống AI sẽ luôn luôn đưa ra gợi ý chính xác tuyệt đối và làm hài lòng 100% mọi khách hàng trong mọi thời điểm.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống gợi ý AI giúp doanh nghiệp tăng doanh thu nhờ cá nhân hóa trải nghiệm mua sắm.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Nếu khách hàng đã mua một chiếc tivi, thuật toán AI chắc chắn sẽ không bao giờ gợi ý thêm sản phẩm tivi nào nữa trong mọi trường hợp.",
+              "ans": false,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c3",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung-cao",
+          "part": 2,
+          "q": "Trường THPT X triển khai trợ lý học tập AI hỗ trợ học sinh ôn tập trước kỳ kiểm tra:",
+          "exp": "Phụ thuộc AI triệt tiêu năng lực sáng tạo; nguyên tắc sư phạm cốt lõi là chủ động tự học và coi AI là trợ lý tham khảo.",
+          "statements": [
+            {
+              "text": "AI có thể tóm tắt bài học, tạo ngân hàng câu hỏi trắc nghiệm và gợi ý các bước giải bài tập.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Sử dụng AI đảm bảo giúp học sinh phát triển tư duy sáng tạo độc lập trong mọi trường hợp mà không cần nỗ lực tự học.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Nếu lạm dụng và phụ thuộc hoàn toàn vào AI, học sinh có nguy cơ bị thụ động và suy giảm tư duy phản biện.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Kết hợp hài hòa giữa tự nghiên cứu tài liệu và sử dụng AI như công cụ hỗ trợ sẽ đem lại hiệu quả học tập cao nhất.",
+              "ans": true,
+              "level": "van-dung-cao"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c4",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Một hệ chuyên gia được xây dựng để tư vấn danh xưng. Khi người dùng nhập giới tính mới chưa có trong cơ sở tri thức, hệ thống đã hỏi người dùng, ghi nhận danh xưng mới và lưu vào cơ sở dữ liệu:",
+          "exp": "Quá trình tiếp nhận phản hồi của người dùng để làm giàu cơ sở tri thức là cơ chế học tập nền tảng của hệ thống thông minh.",
+          "statements": [
+            {
+              "text": "Hệ chuyên gia là phần mềm máy tính được xây dựng dựa trên tri thức của các chuyên gia trong lĩnh vực cụ thể.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Khi gặp trường hợp ngoài phạm vi tri thức hiện tại, hệ chuyên gia có thể thu thập thông tin bổ sung từ người dùng.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Sau khi tiếp nhận và xác thực thông tin mới, cơ sở tri thức của hệ thống trở nên phong phú hơn.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Tình huống trên minh họa cho khả năng học hỏi và cập nhật cơ sở tri thức của hệ thống thông minh.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c5",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Tình huống: Gần đây kẻ xấu lợi dụng công nghệ AI giả mạo giọng nói người thân để gọi điện lừa đảo chuyển tiền:",
+          "exp": "Công nghệ là công cụ trung tính (neutral tool), tác động tích cực hay tiêu cực phụ thuộc vào mục đích của người sử dụng.",
+          "statements": [
+            {
+              "text": "Công nghệ AI Voice Cloning có thể mô phỏng âm sắc và ngữ điệu của người khác từ đoạn ghi âm ngắn.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Bản thân công nghệ Trí tuệ nhân tạo là hoàn toàn xấu xa và độc hại vì nó bị kẻ xấu lợi dụng lừa đảo.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Việc thu thập trái phép giọng nói cá nhân của người dùng là hành vi xâm phạm nghiêm trọng quyền riêng tư.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Để hạn chế nguy cơ, xã hội cần hoàn thiện hành lang pháp lý, giáo dục đạo đức số và nâng cao kỹ năng tự vệ số cho người dân.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c6",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Tình huống: Người dùng hỏi ChatGPT về nhân vật văn học Thị Nở, ban đầu hệ thống trả lời sai, sau khi người dùng góp ý thì ChatGPT đã tiếp thu và sửa câu trả lời chính xác:",
+          "exp": "Tình huống phản ánh trung thực quy trình vận hành NLP và cải tiến qua phản hồi của con người (RLHF) trên các mô hình ngôn ngữ lớn.",
+          "statements": [
+            {
+              "text": "Trong lần phản hồi đầu tiên, ChatGPT đã cung cấp thông tin sai lệch do hạn chế dữ liệu văn hóa bản địa.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "ChatGPT hiểu câu hỏi và phản hồi của người dùng nhờ năng lực Xử lý ngôn ngữ tự nhiên (NLP).",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Việc tiếp thu phản hồi phản ánh cơ chế học từ phản hồi của con người (RLHF - Reinforcement Learning from Human Feedback).",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Tình huống minh họa năng lực học hỏi và cải thiện độ chính xác câu trả lời trong tiến trình tương tác.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c7",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Tại các trung tâm thương mại, cửa ra vào tự động mở khi có người bước tới và tự đóng lại khi người đi qua. Đánh giá về hệ thống này:",
+          "exp": "Cửa tự động chỉ hoạt động theo mạch logic đóng cắt khi cảm biến nhận tín hiệu vật lý, không có khả năng học, suy luận hay giải thích tri thức.",
+          "statements": [
+            {
+              "text": "Hệ thống trên chắc chắn là một hệ thống Trí tuệ nhân tạo vì nó có khả năng nhận thức tư duy.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống trên là AI vì nó có khả năng tự suy luận logic để ra quyết định đóng mở.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống trên là AI vì nó có khả năng thấu hiểu ngôn ngữ tự nhiên của khách bộ hành.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Hệ thống trên không phải là AI thực thụ, mà chỉ là một hệ thống tự động hóa điều khiển đơn giản dựa vào cảm biến hồng ngoại.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c8",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 2,
+          "q": "Phân biệt giữa hệ thống tự động hóa thông thường và ứng dụng của Trí tuệ nhân tạo (AI):",
+          "exp": "Ấm nước dùng rơ-le nhiệt; robot lập trình cứng hay guồng nước không chứa trí tuệ nhân tạo; xe tự lái sử dụng thị giác máy tính và ra quyết định thời gian thực bằng AI.",
+          "statements": [
+            {
+              "text": "Ấm đun nước siêu tốc tự động ngắt điện khi nước sôi là một ứng dụng của Trí tuệ nhân tạo.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống lái xe tự động trong xe không người lái (như Tesla FSD, Waymo) là ứng dụng tiêu biểu của AI.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Cánh tay robot cơ học chỉ chuyển động lặp đi lặp lại theo tọa độ cố định trên dây chuyền đóng chai là một hệ thống AI mạnh.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Guồng nước (bánh xe nước) tự động quay nhờ dòng chảy ở vùng núi là ứng dụng của AI.",
+              "ans": false,
+              "level": "thong-hieu"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c9",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Phân biệt giữa Trí tuệ nhân tạo hẹp (Narrow AI / AI yếu) và Trí tuệ nhân tạo tổng quát (AGI / AI mạnh):",
+          "exp": "Google Dịch và ChatGPT thuộc phân loại AI hẹp; ASIMO chỉ lập trình vận động và tương tác hạn chế; AGI là AI toàn năng như con người.",
+          "statements": [
+            {
+              "text": "Hệ thống Google Dịch (Google Translate) chỉ là AI hẹp, không phải là AI mạnh.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "AI mạnh là loại AI có khả năng tự học, suy nghĩ và giải quyết linh hoạt mọi bài toán như con người.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Robot ASIMO của Honda được xếp vào loại AI mạnh có tri giác hoàn thiện.",
+              "ans": false,
+              "level": "van-dung"
+            },
+            {
+              "text": "ChatGPT hiện tại vẫn là AI hẹp (LLM), nhưng là bước tiến quan trọng trên lộ trình tiến tới AGI trong tương lai.",
+              "ans": true,
+              "level": "thong-hieu"
+            }
+          ],
+          "school": "Đề theo bài"
+        },
+        {
+          "id": "de-bai-02-p2-c10",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Định hướng phát triển Trí tuệ nhân tạo trong tương lai và nhận thức về AI mạnh (AGI):",
+          "exp": "Siri và FaceID vẫn là AI hẹp chuyên biệt; AI mạnh phải có năng lực chuyển giao tri thức đa lĩnh vực, tư duy độc lập và thấu cảm.",
+          "statements": [
+            {
+              "text": "Trợ lý ảo Siri có thể trả lời câu hỏi và đặt báo thức nên đã đạt cấp độ AI mạnh.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "AI mạnh là loại AI có năng lực tự thích nghi, tự chuyển giao tri thức giữa các lĩnh vực khác nhau như trí tuệ con người.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Hệ thống nhận diện khuôn mặt FaceID trên điện thoại là AI hẹp vì chỉ thực hiện bài toán phân lớp hình ảnh.",
+              "ans": true,
+              "level": "van-dung"
+            },
+            {
+              "text": "Một hệ thống AI nếu đạt được khả năng tư duy độc lập và hiểu thấu cảm xúc con người sẽ được coi là AI mạnh.",
+              "ans": true,
+              "level": "thong-hieu"
+            }
+          ],
+          "school": "Đề theo bài"
+        }
+      ],
+      "part3": []
+    }
+  ]
+}
