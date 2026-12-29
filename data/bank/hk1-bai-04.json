@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b4-d1-01",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phần mở rộng của trang web được tạo bằng ngôn ngữ HTML là gì?",
+      "exp": "Tệp trang web HTML có phần mở rộng chuẩn là .html hoặc .htm để trình duyệt nhận diện và thông dịch.",
+      "options": [
+        ".hmt",
+        ".htmt",
+        ".hmtl",
+        ".html (hoặc .htm)"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-02",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Mỗi trang web HTML được tạo thành từ:",
+      "exp": "Trang web được xây dựng từ tập hợp các phần tử HTML lồng nhau, tạo thành cây phân cấp tài liệu (DOM tree).",
+      "options": [
+        "Nhiều phần tử HTML gộp lại theo cấu trúc cây",
+        "Nhiều đoạn văn bản không có thẻ",
+        "Các thẻ đôi độc lập",
+        "Các thẻ đơn gộp lại"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-03",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là ĐÚNG về phần tử HTML?",
+      "exp": "Một phần tử HTML đầy đủ gồm thẻ bắt đầu (&lt;tag&gt;), nội dung và thẻ kết thúc (&lt;/tag&gt;) đối với thẻ đôi, hoặc thẻ đơn tự đóng.",
+      "options": [
+        "Phần tử HTML bao gồm cả thẻ và nội dung văn bản chịu tác động của thẻ",
+        "Phần tử HTML chỉ là các thẻ đôi",
+        "Phần tử HTML chỉ là nội dung văn bản",
+        "Phần tử HTML chỉ là các thẻ đơn"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-04",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong HTML, các phần tử HTML có thể lồng nhau tạo thành mối quan hệ:",
+      "exp": "Cấu trúc lồng nhau của HTML tuân theo mối quan hệ phân cấp Cha - con (phần tử bao ngoài là cha, phần tử bên trong là con).",
+      "options": [
+        "Cha - con (Parent - Child)",
+        "Mẹ - con",
+        "Anh - em",
+        "Quan hệ lồng nhau ngẫu nhiên"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-05",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong cấu trúc cây tài liệu HTML, phần tử nào sau đây là phần tử gốc (Root element)?",
+      "exp": "Thẻ &lt;html&gt; là phần tử gốc chứa toàn bộ các phần tử khác trong tài liệu web.",
+      "options": [
+        "&lt;html&gt;",
+        "&lt;head&gt;",
+        "&lt;body&gt;",
+        "&lt;title&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-06",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Định nghĩa nào sau đây là ĐÚNG về ngôn ngữ HTML?",
+      "exp": "HTML không phải là phần mềm hay ngôn ngữ lập trình, mà là ngôn ngữ đánh dấu siêu văn bản dùng để định hình cấu trúc trang web.",
+      "options": [
+        "HTML là ngôn ngữ đánh dấu siêu văn bản (HyperText Markup Language)",
+        "HTML là ngôn ngữ đánh dấu trang web thuần túy",
+        "HTML là phần mềm đánh dấu trang web",
+        "HTML là phần mềm đánh dấu siêu văn bản"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-07",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phương án nào sau đây là tên của một phần mềm soạn thảo mã nguồn HTML?",
+      "exp": "Sublime Text là trình soạn thảo văn bản hỗ trợ tô màu cú pháp và quản lý mã nguồn HTML chuyên nghiệp.",
+      "options": [
+        "Mozilla Firefox",
+        "w3schools (trang web học tập)",
+        "Spotify",
+        "Sublime Text (hoặc VS Code, Notepad++)"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-08",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong HTML, tên tiêu đề của trang web hiển thị trên tab trình duyệt được đặt trong thẻ nào?",
+      "exp": "Thẻ &lt;title&gt; nằm trong phần tử &lt;head&gt; dùng để đặt tiêu đề cho trang web trên thanh tiêu đề của trình duyệt.",
+      "options": [
+        "&lt;title&gt;",
+        "&lt;body&gt;",
+        "&lt;p&gt;",
+        "&lt;meta&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-09",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong HTML, thẻ có cú pháp &lt;/tên_thẻ&gt; được gọi là thẻ gì?",
+      "exp": "Thẻ kết thúc luôn có dấu gạch chéo xuôi (/) đứng trước tên thẻ để phân biệt với thẻ bắt đầu.",
+      "options": [
+        "Thẻ kết thúc (Thẻ đóng)",
+        "Thẻ bắt đầu (Thẻ mở)",
+        "Thẻ đơn",
+        "Thẻ đôi"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-10",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phương án nào sau đây là tên của một trình duyệt hiển thị mã HTML?",
+      "exp": "Mozilla Firefox là trình duyệt web có chức năng thông dịch mã HTML/CSS và kết xuất ra giao diện đồ họa.",
+      "options": [
+        "Mozilla Firefox (hoặc Google Chrome, Edge)",
+        "w3schools (trang web)",
+        "Spotify",
+        "Sublime Text"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-11",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Cú pháp nào sau đây là ĐÚNG cho khai báo DOCTYPE ở dòng đầu tiên của trang HTML5?",
+      "exp": "Cú pháp chuẩn HTML5 là &lt;!DOCTYPE html&gt; (không phân biệt chữ hoa, chữ thường).",
+      "options": [
+        "&lt;!DOCTYPE/html&gt;",
+        "&lt;!DOCTYPE html&gt;",
+        "&lt;!DOCTYPE-html&gt;",
+        "&lt;DOCTYPE html&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-12",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thẻ nào sau đây có thể xuất hiện nhiều hơn một lần trong một trang web một cách hợp lệ?",
+      "exp": "Một trang web có thể chứa nhiều đoạn văn &lt;p&gt;, trong khi &lt;html&gt;, &lt;head&gt;, &lt;body&gt; chỉ xuất hiện duy nhất một lần.",
+      "options": [
+        "&lt;html&gt;",
+        "&lt;body&gt;",
+        "&lt;p&gt;",
+        "&lt;head&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-13",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Cây thông tin các phần tử HTML của trang web có dạng cấu trúc dữ liệu nào?",
+      "exp": "Cây DOM là cây tổng quát vì một nút cha có thể chứa tùy ý nhiều nút con.",
+      "options": [
+        "Cây nhị phân",
+        "Cây tam phân",
+        "Cây tìm kiếm nhị phân",
+        "Cây bất kì (Cây tổng quát)"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-14",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Nhận định nào sau đây là CHUẨN XÁC nhất về vị trí của thẻ đoạn văn &lt;p&gt; trong cấu trúc HTML?",
+      "exp": "Theo chuẩn W3C: Thẻ &lt;head&gt; chỉ chứa metadata; toàn bộ nội dung hiển thị như &lt;p&gt;, &lt;h1&gt;, &lt;div&gt; bắt buộc nằm trong &lt;body&gt;.",
+      "options": [
+        "Thẻ &lt;p&gt; bắt buộc phải nằm bên trong phần tử &lt;body&gt; vì nó là nội dung hiển thị của trang web",
+        "Có thể đặt thẻ &lt;p&gt; tùy ý trong &lt;head&gt; mà vẫn đúng chuẩn W3C",
+        "Thẻ &lt;p&gt; đặt trước khai báo &lt;!DOCTYPE&gt;",
+        "Thẻ &lt;p&gt; không được chứa văn bản"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-15",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thành phần nào sau đây bắt buộc phải có trong cấu trúc của một trang web HTML?",
+      "exp": "Phần tử &lt;html&gt; là phần tử gốc bắt buộc bao bọc toàn bộ mã nguồn của trang web.",
+      "options": [
+        "title",
+        "table",
+        "html",
+        "form"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-16",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Để tạo một đường kẻ ngang trên trang web, đoạn mã HTML nào sau đây là đúng?",
+      "exp": "Thẻ &lt;hr&gt; là thẻ đơn dùng để kẻ một đường phân cách ngang trên trang web.",
+      "options": [
+        "&lt;hr&gt;",
+        "&lt;br&gt;",
+        "&lt;line&gt;",
+        "&lt;hr&gt; &lt;/hr&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-17",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML nào sau đây tạo đoạn văn 'Welcome to my website!' với chữ website được gạch chân?",
+      "exp": "Thẻ &lt;u&gt; dùng để gạch chân văn bản.",
+      "options": [
+        "&lt;p&gt;Welcome to my &lt;i&gt;website&lt;/i&gt;!&lt;/p&gt;",
+        "&lt;p&gt;Welcome to my &lt;b&gt;website&lt;/b&gt;!&lt;/p&gt;",
+        "&lt;p&gt;Welcome to my &lt;u&gt;website&lt;/u&gt;!&lt;/p&gt;",
+        "&lt;p&gt;Welcome to my &lt;em&gt;website&lt;/em&gt;!&lt;/p&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-18",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Trong HTML, muốn đặt tiêu đề hiển thị trên thanh tiêu đề của trình duyệt, ta viết như thế nào?",
+      "exp": "Thẻ &lt;title&gt; đặt trong &lt;head&gt; để định nghĩa tiêu đề hiển thị trên tab của trình duyệt.",
+      "options": [
+        "&lt;title&gt;Tiêu đề trang web&lt;/title&gt; đặt bên trong thẻ &lt;head&gt;",
+        "&lt;h1&gt;Tiêu đề trang web&lt;/h1&gt; đặt bên trong thẻ &lt;body&gt;",
+        "&lt;header&gt;Tiêu đề trang web&lt;/header&gt; đặt bên trong thẻ &lt;head&gt;",
+        "&lt;meta title='Tiêu đề trang web'&gt; đặt bên trong thẻ &lt;head&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-19",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Trong cấu trúc cây HTML, phần tử &lt;head&gt; chứa thẻ &lt;meta&gt; khai báo mã UTF-8 và thẻ &lt;title&gt; đặt tiêu đề 'Học HTML'. Đâu là đoạn mã đúng thể hiện cấu trúc này?",
+      "exp": "Thuộc tính chỉ định bảng mã UTF-8 là charset='UTF-8' nằm trong thẻ &lt;meta&gt;.",
+      "options": [
+        "&lt;html&gt;&lt;head&gt;&lt;meta charset='UTF-8'&gt;&lt;title&gt;Học HTML&lt;/title&gt;&lt;/head&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;head&gt;&lt;meta encoding='UTF-8'&gt;&lt;title&gt;Học HTML&lt;/title&gt;&lt;/head&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;head&gt;&lt;title&gt;Học HTML&lt;/title&gt;&lt;meta ='UTF-8'&gt;&lt;/head&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;head&gt;&lt;meta charset='UTF-8'&gt;&lt;h1&gt;Học HTML&lt;/h1&gt;&lt;/head&gt;&lt;/html&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d1-20",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung-cao",
+      "part": 1,
+      "q": "Bạn An viết mã: &lt;html&gt;&lt;p&gt;Xin chào\\nHTML\\nthế giới!&lt;/p&gt;&lt;/html&gt; (các từ được ngắt dòng trong mã nguồn). Khi xem trên trình duyệt, kết quả hiển thị sẽ là:",
+      "exp": "Trình duyệt web mặc định nén nhiều khoảng trắng liên tiếp và các ký tự xuống dòng thành đúng một dấu cách duy nhất. Muốn xuống dòng phải dùng thẻ &lt;br&gt;.",
+      "options": [
+        "Xin chào HTML thế giới! (hiển thị trên một dòng duy nhất với một dấu cách giữa các từ)",
+        "Xin chào HTML thế giới! (hiển thị trên ba dòng riêng biệt)",
+        "Xin chàoHTMLthế giới! (không có khoảng trắng)",
+        "Báo lỗi cú pháp không hiển thị"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-01",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sau bài học 'HTML và cấu trúc trang web', giáo viên củng cố kiến thức phần khái niệm. Nhận xét các câu trả lời sau:",
+      "exp": "Các phần tử lồng nhau phải tuân thủ nghiêm ngặt nguyên tắc vào trước ra sau (LIFO): &lt;div&gt; &lt;p&gt; &lt;/p&gt; &lt;/div&gt;.",
+      "statements": [
+        {
+          "text": "HTML là viết tắt của Hypertext Markup Language, là bộ quy tắc dùng để thiết lập cấu trúc và nội dung trang web.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ đánh dấu HTML (tag) là các thành phần chính điều khiển việc định dạng và hiển thị nội dung trang web.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trang web là tệp văn bản soạn thảo theo quy tắc HTML, có phần mở rộng .html hoặc .htm, hiển thị bằng trình duyệt.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Hai phần tử lồng nhau có thể viết lộn xộn theo kiểu: &lt;div&gt; &lt;p&gt; &lt;/div&gt; &lt;/p&gt; mà vẫn đúng chuẩn HTML.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-02",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đặc điểm cấu trúc cơ bản của một tệp HTML chuẩn:",
+      "exp": "&lt;!DOCTYPE html&gt; là dòng khai báo loại tài liệu cho trình duyệt, không phải là thẻ HTML và không có thẻ đóng.",
+      "statements": [
+        {
+          "text": "Mỗi tệp HTML bao gồm nhiều phần tử HTML, các phần tử có thể lồng nhau tạo thành quan hệ cha - con.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dòng đầu tiên &lt;!DOCTYPE html&gt; được coi là một phần tử HTML đặc biệt và có thẻ đóng tương ứng.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Phần tử &lt;head&gt; chứa siêu dữ liệu (metadata) không hiển thị trực tiếp trên trang, gồm &lt;title&gt;, &lt;meta&gt;, &lt;style&gt;...",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Để tạo đoạn văn cần hiển thị ra màn hình, ta ghi &lt;p&gt;Nội dung&lt;/p&gt; và đặt trong phần tử &lt;body&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-03",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Lựa chọn công cụ soạn thảo và thực hành HTML:",
+      "exp": "Notepad hoàn toàn lưu được tệp .html; ngoài Notepad++ còn có VS Code, Sublime Text hỗ trợ tô màu cú pháp HTML.",
+      "statements": [
+        {
+          "text": "Notepad có sẵn của Windows không thể sử dụng để viết mã HTML vì không lưu được tệp văn bản.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Notepad++ là phần mềm miễn phí duy nhất có khả năng tô màu cú pháp HTML.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trang web w3schools hỗ trợ thực hành soạn thảo HTML nhanh chóng vì cung cấp sẵn cấu trúc cơ bản và xem trước kết quả.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nên tìm các phần mềm có chức năng tự động thụt lề để thể hiện rõ cấu trúc cây HTML, rèn luyện thói quen lập trình tốt.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-04",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Về vị trí và đặc điểm các phần tử trong cây HTML:",
+      "exp": "&lt;meta&gt; nằm trong &lt;head&gt;; kích thước chữ của thẻ tiêu đề giảm dần từ &lt;h1&gt; (lớn nhất) đến &lt;h6&gt; (nhỏ nhất).",
+      "statements": [
+        {
+          "text": "Phần tử &lt;meta&gt; nằm trong phần tử &lt;body&gt; và được dùng để mô tả từ khóa tìm kiếm.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trong sơ đồ hình cây HTML, phần tử &lt;html&gt; luôn là phần tử gốc (root).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thứ tự cỡ chữ của các thẻ tiêu đề tăng dần từ &lt;h1&gt; (nhỏ nhất) đến &lt;h6&gt; (lớn nhất).",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Phần tử &lt;title&gt; nằm trong phần tử &lt;head&gt; và được dùng để mô tả tên của trang web.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-05",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Cho đoạn mã: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Trang web thử nghiệm&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Hello&lt;/h1&gt;&lt;p&gt;&lt;i&gt;Chào mừng bạn!&lt;/i&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;:",
+      "exp": "&lt;body&gt; chứa 2 phần tử con trực tiếp là &lt;h1&gt; và &lt;p&gt;; tiêu đề là 'Trang web thử nghiệm'; không có phần tử nào dùng thuộc tính.",
+      "statements": [
+        {
+          "text": "Phần tử &lt;html&gt; chứa hai phần tử con trực tiếp là &lt;head&gt; và &lt;body&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Phần tử &lt;body&gt; chỉ chứa duy nhất một phần tử con.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Tiêu đề trang web hiển thị trên thanh tiêu đề của trình duyệt là 'Hello'.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trong đoạn mã trên, có một phần tử sử dụng thuộc tính (attribute).",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-06",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đặc điểm các thẻ tiêu đề &lt;h1&gt; đến &lt;h6&gt; khi không khai báo thêm CSS:",
+      "exp": "Kích thước giảm dần từ h1 đến h6, tất cả đều in đậm và căn lề trái mặc định.",
+      "statements": [
+        {
+          "text": "Tiêu đề được định dạng bởi thẻ &lt;h1&gt; có cỡ chữ nhỏ nhất.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Các tiêu đề có cùng phông chữ mặc định của trình duyệt.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Tiêu đề được định dạng bởi thẻ &lt;h3&gt; có cỡ chữ nhỏ hơn &lt;h2&gt; và lớn hơn &lt;h4&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Các tiêu đề đều được định dạng mặc định cùng căn lề trái và in đậm.",
+          "ans": true,
+          "level": "thong-hieu"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-07",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Bạn An nói về cấu trúc trang web: 'Cấp độ quan trọng giảm từ &lt;h1&gt; đến &lt;h6&gt;. Thẻ &lt;meta&gt; và &lt;title&gt; nằm trong &lt;body&gt;'. Nhận xét:",
+      "exp": "&lt;head&gt; chứa thông tin khai báo cho trình duyệt (&lt;meta&gt;, &lt;title&gt;); &lt;body&gt; chứa nội dung hiển thị.",
+      "statements": [
+        {
+          "text": "Phần tử &lt;meta&gt; nằm trong phần tử &lt;body&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trong sơ đồ hình cây HTML, phần tử &lt;html&gt; là phần tử gốc (root).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cấp độ quan trọng của các thẻ tiêu đề giảm dần từ &lt;h1&gt; (quan trọng nhất) đến &lt;h6&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Phần tử &lt;title&gt; nằm trong phần tử &lt;head&gt; và được dùng để mô tả tên trang web.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-08",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "thong-hieu",
+      "part": 2,
+      "q": "Quy tắc cú pháp của thuộc tính trong HTML:",
+      "exp": "Thuộc tính không bắt buộc cho mọi thẻ và chỉ được đặt trong thẻ mở.",
+      "statements": [
+        {
+          "text": "Mỗi thẻ HTML đều bắt buộc phải có ít nhất một thuộc tính thì mới hoạt động.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cú pháp để xác định thuộc tính chuẩn là: tên_thuộc_tính='giá trị'.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính có thể nằm trong cả thẻ kết thúc (thẻ đóng &lt;/tag&gt;).",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trong trường hợp thẻ có nhiều hơn một thuộc tính thì các thuộc tính được ngăn cách bởi dấu cách.",
+          "ans": true,
+          "level": "thong-hieu"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-09",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đoạn mã: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset='utf-8'&gt;&lt;title&gt;Tên trang&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;div&gt;&lt;h1&gt;Tiêu đề&lt;/h1&gt;&lt;p&gt;Dòng 1&lt;/p&gt;&lt;hr&gt;&lt;p&gt;Dòng 2&lt;/p&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;:",
+      "exp": "&lt;!DOCTYPE html&gt; không phải thẻ đôi; thẻ &lt;title&gt; chỉ chứa văn bản thuần, không chứa thẻ con.",
+      "statements": [
+        {
+          "text": "Phần tử &lt;html&gt; là bắt buộc, là phần tử gốc và chứa hai phần tử con &lt;head&gt; và &lt;body&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dòng &lt;!DOCTYPE html&gt; là phần tử HTML đôi mang ý nghĩa thông báo cho trình duyệt.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;hr&gt; là thẻ đơn, dùng để tạo đường kẻ ngang phân tách nội dung.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Phần tử &lt;title&gt; nằm trong &lt;head&gt; và văn bản trong &lt;title&gt; không được phép chứa các phần tử con.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b4-d2-10",
+      "lessonId": "tin12-bai-04",
+      "lessonName": "Bài 4: HTML và cấu trúc trang web",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Học sinh A viết mã: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;title&gt;Trường Chuyên&lt;/title&gt;&lt;meta charset='UTF-8'&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Giới thiệu&lt;/h1&gt;&lt;/body&gt;&lt;p&gt;Địa chỉ...&lt;/p&gt;&lt;/html&gt;. Nhận xét:",
+      "exp": "&lt;meta&gt; là thẻ đơn không cần thẻ đóng; mọi nội dung hiển thị phải nằm bên trong &lt;body&gt;...&lt;/body&gt;.",
+      "statements": [
+        {
+          "text": "Đoạn mã bị lỗi cú pháp nghiêm trọng do thiếu thẻ mở &lt;head&gt; nhưng lại có thẻ đóng &lt;/head&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trang web có tiêu đề hiển thị trên thanh tiêu đề trình duyệt là 'Giới thiệu'.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cần bổ sung thẻ đóng &lt;/meta&gt; thì trang web mới hiển thị được.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;p&gt; đặt sau thẻ đóng &lt;/body&gt; là hoàn toàn sai vị trí cấu trúc trang web.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

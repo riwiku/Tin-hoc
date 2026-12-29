@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b10-d1-01",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Các quy tắc định dạng CSS nội bộ (Internal CSS) được đặt trong cặp thẻ nào sau đây trong phần &lt;head&gt; của tệp HTML?",
+      "exp": "CSS nội bộ được khai báo bên trong cặp thẻ &lt;style&gt;...&lt;/style&gt; nằm trong &lt;head&gt;.",
+      "options": [
+        "&lt;title&gt;...&lt;/title&gt;",
+        "&lt;style&gt;...&lt;/style&gt;",
+        "&lt;body&gt;...&lt;/body&gt;",
+        "&lt;meta&gt;...&lt;/meta&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-02",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phương án nào sau đây KHÔNG PHẢI là một trong ba phương thức áp dụng CSS chuẩn?",
+      "exp": "Ba cách áp dụng CSS chuẩn: CSS ngoài (tệp .css riêng), CSS trong (thẻ &lt;style&gt;) và CSS nội tuyến (thuộc tính style).",
+      "options": [
+        "CSS ngoại tuyến (Không có khái niệm này)",
+        "CSS ngoài (External CSS)",
+        "CSS trong (Internal CSS)",
+        "CSS nội tuyến (Inline CSS)"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-03",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phương án nào sau đây cho biết cấu trúc chuẩn của một vùng mô tả (Declaration block) trong mẫu định dạng CSS?",
+      "exp": "Mỗi khai báo CSS gồm thuộc tính và giá trị ngăn cách bởi dấu hai chấm (:) và kết thúc bằng dấu chấm phẩy (;).",
+      "options": [
+        "{thuộc tính = giá trị;}",
+        "{thuộc tính: giá trị,}",
+        "{thuộc tính: giá trị;}",
+        "{thuộc tính - giá trị,}"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-04",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là ĐÚNG về bản chất và chức năng của CSS?",
+      "exp": "CSS là ngôn ngữ định kiểu theo tầng giúp phân tách nội dung (HTML) và hình thức hiển thị.",
+      "options": [
+        "CSS là viết tắt của Cascading Sheets Style",
+        "Mỗi mẫu định dạng CSS chỉ dùng được một lần duy nhất cho một phần tử",
+        "CSS (Cascading Style Sheets) được dùng để thiết lập các mẫu định dạng, màu sắc, bố cục cho trang web",
+        "CSS là ngôn ngữ lập trình chạy trên máy chủ"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-05",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cú pháp HTML chuẩn nào sau đây được sử dụng để kết nối (liên kết) một tệp CSS ngoài (style.css) vào trang HTML?",
+      "exp": "Thẻ &lt;link rel='stylesheet' href='...'&gt; là cú pháp chuẩn duy nhất để liên kết tệp CSS ngoài.",
+      "options": [
+        "&lt;link rel='stylesheet' href='style.css'&gt;",
+        "&lt;style src='style.css'&gt;&lt;/style&gt;",
+        "&lt;css link='style.css'&gt;&lt;/css&gt;",
+        "&lt;script href='style.css'&gt;&lt;/script&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-06",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Đơn vị đo nào sau đây là đơn vị đo tương đối trong CSS phụ thuộc vào chiều cao của chữ cái x thường?",
+      "exp": "ex là đơn vị tương đối dựa trên x-height của phông chữ hiện tại.",
+      "options": [
+        "pt",
+        "in",
+        "ex (hoặc em, rem, %)",
+        "px"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-07",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Ký hiệu nào sau đây đặt sau giá trị thuộc tính để chỉ định mức ưu tiên cao nhất, ghi đè mọi quy tắc CSS khác?",
+      "exp": "!important cưỡng chế mức ưu tiên cao nhất cho thuộc tính đó.",
+      "options": [
+        "*",
+        "important!",
+        "!important",
+        "priority"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-08",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Mẫu CSS: p { text-align: justify; } thực hiện định dạng nào sau đây cho đoạn văn bản?",
+      "exp": "justify căn đều văn bản ở cả hai lề trái và phải.",
+      "options": [
+        "Căn lề trái",
+        "Căn giữa trang",
+        "Căn lề đều hai bên cho đoạn văn bản",
+        "Gạch chân văn bản"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-09",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để thiết lập kiểu chữ in nghiêng cho văn bản trong CSS, ta sử dụng thuộc tính nào?",
+      "exp": "font-style: italic; tạo chữ in nghiêng; font-weight quy định độ đậm nhạt.",
+      "options": [
+        "font-size",
+        "font-weight",
+        "font-style (với giá trị italic)",
+        "font-family"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-10",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thuộc tính font-weight trong CSS KHÔNG nhận giá trị nào sau đây?",
+      "exp": "font-weight nhận giá trị từ 100 đến 900 (bước nhảy 100) hoặc từ khóa normal, bold, bolder, lighter. Giá trị 1000 không hợp lệ.",
+      "options": [
+        "bold",
+        "800",
+        "normal",
+        "1000"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-11",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là SAI về quy tắc định dạng trong CSS?",
+      "exp": "Phát biểu B là SAI vì line-height mặc định xấp xỉ 1.2 (tương ứng 120% cỡ chữ), không phải 2px.",
+      "options": [
+        "Các mẫu định dạng văn bản bao gồm phông chữ, màu sắc và khoảng cách dòng",
+        "CSS mặc định coi chiều cao dòng văn bản line-height luôn bằng cố định 2px",
+        "Thuộc tính text-decoration có thể thay thế và mở rộng cho thẻ &lt;u&gt; của HTML",
+        "Đường cơ sở (baseline) là đường ngang vô hình mà các ký tự đứng trên đó"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-12",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là SAI về mức độ ưu tiên (Specificity) khi áp dụng các quy tắc CSS?",
+      "exp": "Phát biểu D là SAI vì bộ chọn toàn cục (*) có độ ưu tiên thấp nhất (0,0,0,0).",
+      "options": [
+        "Nếu có nhiều quy tắc cùng độ ưu tiên áp dụng cho một phần tử thì quy tắc viết sau cùng sẽ được áp dụng",
+        "Thuộc tính text-decoration không có tính kế thừa tự động cho mọi phần tử",
+        "Các phần tử con thường kế thừa một số thuộc tính định dạng từ phần tử cha",
+        "Mức độ ưu tiên của bộ chọn toàn cục dấu sao (*) là cao nhất"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-13",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là SAI về vai trò và cách tổ chức CSS?",
+      "exp": "Phát biểu B là SAI vì theo chuẩn HTML5, cặp thẻ &lt;style&gt; phải được đặt bên trong phần tử &lt;head&gt;.",
+      "options": [
+        "Cấu trúc tổng quát của CSS gồm bộ chọn (selector) và khối khai báo (declaration block)",
+        "Thẻ &lt;style&gt; định nghĩa CSS nội bộ nên được viết tùy ý rải rác trong phần &lt;body&gt; của trang",
+        "Tệp CSS ngoài có thể kết nối đồng thời vào hàng trăm trang web khác nhau để dùng chung giao diện",
+        "CSS giúp tách bạch hoàn toàn việc nhập nội dung (HTML) và thiết kế hình thức (CSS)"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-14",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây dùng để căn lề giữa cho tất cả các thẻ tiêu đề &lt;h1&gt;?",
+      "exp": "text-align: center; căn giữa văn bản.",
+      "options": [
+        "h1 { text-index: center; }",
+        "h1 { text-position: center; }",
+        "h1 { text-indent: center; }",
+        "h1 { text-align: center; }"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-15",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây dùng để định dạng chữ in nghiêng cho tất cả các thẻ trích dẫn &lt;q&gt;?",
+      "exp": "font-style: italic; là cú pháp chuẩn in nghiêng.",
+      "options": [
+        "q { font-size: italic; }",
+        "q { font-weight: italic; }",
+        "q { font-family: italic; }",
+        "q { font-style: italic; }"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-16",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây quy định chữ màu nâu và cỡ chữ 12px cho tất cả các đoạn văn &lt;p&gt;?",
+      "exp": "Thuộc tính đúng: color để đổi màu chữ, font-size để đổi cỡ chữ.",
+      "options": [
+        "p { font-color: brown; font-size: 12px; }",
+        "p { color: brown; text-size: 12px; }",
+        "p { color: brown; font-size: 12px; }",
+        "p { text-color: brown; font-size: 12px; }"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-17",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây dùng bộ chọn nhóm để định dạng chữ đậm đồng thời cho cả ba thẻ h1, h2, h3?",
+      "exp": "font-weight: bold; làm chữ in đậm, các bộ chọn ngăn cách nhau bằng dấu phẩy.",
+      "options": [
+        "h1, h2, h3 { font-style: bold; }",
+        "h1, h2, h3 { font-family: bold; }",
+        "h1, h2, h3 { font-type: bold; }",
+        "h1, h2, h3 { font-weight: bold; }"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-18",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây thiết lập cho toàn bộ phần tử &lt;p&gt; có cỡ chữ gấp 2 lần cỡ chữ của phần tử gốc &lt;html&gt;?",
+      "exp": "Đơn vị 'rem' (root em) tính tỷ lệ tương đối trực tiếp so với phần tử gốc &lt;html&gt;; còn 'em' tính theo phần tử cha trực tiếp.",
+      "options": [
+        "p { font-size: 2em; }",
+        "p { font-size: 2rem; }",
+        "p { font-size: 2ex; }",
+        "p { font-size: 2cm; }"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-19",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây thiết lập chiều cao dòng bằng 1.5 lần kích thước cỡ chữ hiện hành?",
+      "exp": "line-height: 1.5 (không có đơn vị) hoặc 1.5em biểu thị tỷ lệ giãn dòng gấp 1.5 lần cỡ chữ.",
+      "options": [
+        "p { line-height: 1.5; } (hoặc 1.5em)",
+        "p { line-height: 1.5rem; }",
+        "p { line-height: 1.5px; }",
+        "p { line-height: 1.5in; }"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d1-20",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung-cao",
+      "part": 1,
+      "q": "Mẫu CSS nào sau đây dùng để thụt lề dòng đầu tiên của đoạn văn bản &lt;p&gt; vào một khoảng cách xác định?",
+      "exp": "text-indent quy định độ thụt lề đầu dòng của đoạn văn.",
+      "options": [
+        "p { text-align: 3em; }",
+        "p { text-spacing: 3em; }",
+        "p { text-indent: 3em; }",
+        "p { padding-top: 3pt; }"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-01",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Thầy giáo muốn tất cả các thẻ tiêu đề &lt;h1&gt; trên website đều có chữ màu đỏ:",
+      "exp": "Ưu thế vượt trội của CSS giúp tái sử dụng và đồng bộ hóa định dạng cho toàn bộ phần tử matching selector.",
+      "statements": [
+        {
+          "text": "CSS cho phép thầy chỉ cần viết quy định định dạng một lần mà tự động áp dụng cho tất cả thẻ &lt;h1&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "CSS không thể định dạng cho thẻ &lt;h1&gt; mà chỉ định dạng được cho đoạn văn &lt;p&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Bắt buộc phải thêm style='color:red;' vào từng thẻ &lt;h1&gt; riêng lẻ thì mới đổi được màu.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể viết quy tắc: h1 { color: red; } đặt trong phần &lt;style&gt; của trang web.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-02",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Một website gồm nhiều trang HTML, nhóm học sinh muốn toàn bộ website dùng chung một bộ giao diện:",
+      "exp": "Chỉ cần liên kết tệp style.css dùng chung qua thẻ &lt;link&gt; trong &lt;head&gt; mà không cần viết lại ở từng trang.",
+      "statements": [
+        {
+          "text": "Sử dụng tệp CSS ngoài (External CSS) giúp đồng bộ định dạng nhanh chóng cho toàn bộ website.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nên lưu các quy tắc trong tệp style.css và liên kết vào mỗi trang HTML qua thẻ &lt;link&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Khi chỉnh sửa tệp style.css, giao diện của tất cả các trang liên kết sẽ tự động thay đổi theo.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Mỗi trang HTML bắt buộc phải viết lại toàn bộ CSS trong thẻ &lt;style&gt; thì mới nhận định dạng.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-03",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đoạn CSS: p { text-indent: 15px; color: blue; }. Nhận xét về đoạn mã:",
+      "exp": "Bộ chọn phần tử 'p' áp dụng đồng loạt cho mọi thẻ &lt;p&gt; trên trang.",
+      "statements": [
+        {
+          "text": "Khối khai báo định dạng (Declaration block) có hai thuộc tính định dạng là text-indent và color.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "'text-indent' là thuộc tính CSS có chức năng làm thụt đầu dòng của đoạn văn bản.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Quy tắc CSS trên áp dụng cho tất cả các thẻ &lt;p&gt; có trong trang web.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Quy tắc trên chỉ có tác dụng định dạng cho duy nhất thẻ &lt;p&gt; đầu tiên xuất hiện trên trang.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-04",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Quy tắc cấu trúc và phạm vi định dạng của CSS:",
+      "exp": "CSS định dạng được đường viền (border), khoảng đệm (padding), nền và bố cục tổng thể của trang.",
+      "statements": [
+        {
+          "text": "Cấu trúc cơ bản của CSS bao gồm bộ chọn (Selector) và khối khai báo (Declaration block).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "CSS không chỉ định dạng văn bản mà còn định dạng được đường viền, khoảng đệm, hình nền, bố cục.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "CSS hoàn toàn không hỗ trợ định dạng khung viền cho các phần tử HTML.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể viết quy tắc: h1 { color: red; border: 2px solid blue; } để tạo viền xanh cho tiêu đề đỏ.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-05",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Sử dụng CSS nội tuyến: &lt;h1 style='color: red;'&gt;Tiêu đề&lt;/h1&gt;:",
+      "exp": "Thẻ mở và thẻ đóng trong HTML phải khớp tên nhau.",
+      "statements": [
+        {
+          "text": "Đây là phương thức áp dụng CSS nội tuyến (Inline CSS).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cách này áp dụng trực tiếp và nhanh chóng cho một phần tử cụ thể.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu trang web có hàng trăm tiêu đề thì cách viết CSS nội tuyến sẽ rất tốn thời gian và khó bảo trì.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đoạn mã: &lt;h2 style='color: red;'&gt;Tiêu đề&lt;/h1&gt; là sai cú pháp do mở bằng h2 nhưng lại đóng bằng h1.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-06",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng thẻ &lt;style&gt; trong phần &lt;head&gt; để định dạng trang web:",
+      "exp": "Muốn dùng chung quy tắc CSS cho nhiều trang HTML khác nhau phải dùng CSS ngoài (.css).",
+      "statements": [
+        {
+          "text": "Đây là phương thức áp dụng CSS trong (Internal CSS).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "CSS trong chỉ có phạm vi áp dụng cho tệp HTML hiện tại chứa nó.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Các quy tắc viết trong thẻ &lt;style&gt; của trang này có thể tự động áp dụng cho các trang HTML khác mà không cần viết lại.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "CSS trong giúp mã nguồn trang gọn gàng hơn vì tách phần định dạng lên phần &lt;head&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-07",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Học sinh viết xong trang web nhưng quên không sao chép tệp style.css kèm theo:",
+      "exp": "HTML chịu trách nhiệm về nội dung; thiếu CSS thì trang vẫn xem được nội dung ở dạng thô sơ mặc định.",
+      "statements": [
+        {
+          "text": "Nếu không có tệp CSS, trình duyệt hoàn toàn không thể hiển thị trang web và sẽ báo lỗi màn hình trắng.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "CSS chỉ ảnh hưởng đến hình thức trình bày và bố cục, không làm thay đổi nội dung văn bản của HTML.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "CSS giúp tách biệt hai nhiệm vụ: xây dựng nội dung (HTML) và thiết kế mỹ thuật (CSS).",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trang web vẫn hiển thị đầy đủ nội dung chữ và ảnh nhưng giao diện sẽ ở dạng thô sơ mặc định.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-08",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Thay đổi màu sắc chủ đạo của website theo sự kiện định kỳ:",
+      "exp": "External CSS giúp cập nhật giao diện toàn bộ hệ thống website chỉ qua một tệp .css duy nhất.",
+      "statements": [
+        {
+          "text": "Một khi website đã được lập trình xong thì không thể thay đổi màu sắc được nữa.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nếu trước đó dùng CSS nội tuyến rải rác thì khi đổi màu phải mở từng thẻ HTML để sửa thủ công rất vất vả.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Sử dụng CSS giúp việc thay đổi nhận diện thương hiệu cho toàn bộ website diễn ra nhanh chóng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu dùng CSS ngoài, người quản trị chỉ cần thay đổi mã màu tại một tệp .css duy nhất là toàn bộ website tự đổi màu.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-09",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng bộ chọn nhóm trong CSS: h1, h2, h3, p { font-family: Arial; }:",
+      "exp": "Kỹ thuật gom nhóm bộ chọn (Grouping Selectors) ngăn cách các selector bằng dấu phẩy.",
+      "statements": [
+        {
+          "text": "Dấu phẩy giữa các bộ chọn có ý nghĩa gộp nhóm, áp dụng cùng một định dạng cho tất cả các thẻ được liệt kê.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Việc gộp nhiều bộ chọn giúp giảm kích thước tệp mã nguồn và tiết kiệm thời gian viết mã.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu viết sai cú pháp dấu phẩy, trình duyệt có thể bỏ qua toàn bộ khối quy tắc đó.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Bộ chọn nhóm cho phép áp dụng chung phông chữ cho nhiều cấp tiêu đề và đoạn văn.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b10-d2-10",
+      "lessonId": "tin12-bai-10",
+      "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Bàn luận về bản chất giữa mã HTML và quy tắc CSS:",
+      "exp": "HTML định nghĩa cấu trúc và nội dung, còn CSS định kiểu hiển thị trực quan.",
+      "statements": [
+        {
+          "text": "CSS là ngôn ngữ lập trình thuật toán có thể tự động viết thêm nội dung văn bản mới vào cơ sở dữ liệu.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "CSS là ngôn ngữ định kiểu (Style Sheet), chỉ can thiệp vào cách thức hiển thị mà không can thiệp nội dung.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "CSS có thể đổi màu, cỡ chữ, căn lề, tạo viền nhưng không thể thay đổi bản chất ý nghĩa văn bản.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Muốn sửa đổi hoặc bổ sung câu chữ của trang web, bắt buộc phải chỉnh sửa mã HTML, không thể sửa CSS.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

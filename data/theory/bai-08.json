@@ -1,0 +1,21 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "tin12-bai-08",
+      "title": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "chapter": "Chủ đề F (ICT): Thiết kế trang web (HTML & CSS)",
+      "summary": "",
+      "blocks": [
+        {
+          "heading": "1. Chèn hình ảnh ( &lt;img&gt; )",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Thẻ đơn</strong> (không có thẻ đóng <code style=\"font-family:monospace;font-weight:700\">&lt;/img&gt;</code>). Thuộc tính bắt buộc là <code style=\"font-family:monospace;font-weight:700\">src</code> (đường dẫn ảnh).</li>\n<li>Thuộc tính <code style=\"font-family:monospace;font-weight:700\">alt</code>: Văn bản thay thế khi ảnh bị lỗi hoặc cho trình đọc màn hình.</li>\n<li>Thuộc tính <code style=\"font-family:monospace;font-weight:700\">width</code>, <code style=\"font-family:monospace;font-weight:700\">height</code>: Đơn vị mặc định là pixel (<code style=\"font-family:monospace;font-weight:700\">px</code>). Nếu chỉ khai báo 1 chiều, chiều còn lại <strong>tự động tính theo đúng tỉ lệ gốc</strong>.</li>\n</ul>"
+        },
+        {
+          "heading": "2. Âm thanh, Video &amp; Khung nội tuyến ( &lt;iframe&gt; )",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong><code style=\"font-family:monospace;font-weight:700\">&lt;audio&gt;</code> và <code style=\"font-family:monospace;font-weight:700\">&lt;video&gt;</code>:</strong> Đều là <strong>thẻ đôi</strong>, dùng <code style=\"font-family:monospace;font-weight:700\">controls</code> để hiện nút điều khiển, <code style=\"font-family:monospace;font-weight:700\">autoplay</code>, <code style=\"font-family:monospace;font-weight:700\">loop</code>, <code style=\"font-family:monospace;font-weight:700\">muted</code>, và thẻ con <code style=\"font-family:monospace;font-weight:700\">&lt;source src=\"...\" type=\"...\"&gt;</code>.</li>\n<li><strong>Lưu ý bẫy:</strong> Thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;audio&gt;</code> <strong>KHÔNG</strong> có thuộc tính <code style=\"font-family:monospace;font-weight:700\">width</code>, <code style=\"font-family:monospace;font-weight:700\">height</code>, <code style=\"font-family:monospace;font-weight:700\">poster</code>.</li>\n<li><strong><code style=\"font-family:monospace;font-weight:700\">&lt;iframe&gt;</code>:</strong> Nhúng trang web khác, YouTube, Google Maps qua thuộc tính <code style=\"font-family:monospace;font-weight:700\">src</code>, <code style=\"font-family:monospace;font-weight:700\">width</code>, <code style=\"font-family:monospace;font-weight:700\">height</code> (không có <code style=\"font-family:monospace;font-weight:700\">alt</code>).</li>\n</ul>"
+        }
+      ]
+    }
+  ]
+}

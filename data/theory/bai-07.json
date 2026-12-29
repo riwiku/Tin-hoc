@@ -1,0 +1,21 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "tin12-bai-07",
+      "title": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "chapter": "Chủ đề F (ICT): Thiết kế trang web (HTML & CSS)",
+      "summary": "",
+      "blocks": [
+        {
+          "heading": "1. Cú pháp thẻ &lt;a&gt; &amp; Thuộc tính",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Cú pháp:</strong> <code style=\"font-family:monospace;font-weight:700\">&lt;a href=\"URL\" target=\"...\"&gt;Nội dung hiển thị&lt;/a&gt;</code> (là <strong>thẻ đôi</strong>, bắt buộc có thuộc tính <code style=\"font-family:monospace;font-weight:700\">href</code>).</li>\n<li><strong>Mở tab mới:</strong> <code style=\"font-family:monospace;font-weight:700\">target=\"_blank\"</code>. Mặc định (<code style=\"font-family:monospace;font-weight:700\">_self</code>) mở đè lên cửa sổ/tab hiện tại.</li>\n<li><strong>Biến ảnh thành liên kết:</strong> Đặt thẻ đơn <code style=\"font-family:monospace;font-weight:700\">&lt;img src=\"...\"&gt;</code> lồng vào bên trong cặp thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;a href=\"...\"&gt;...&lt;/a&gt;</code>.</li>\n<li><strong>Liên kết gửi Email:</strong> <code style=\"font-family:monospace;font-weight:700\">&lt;a href=\"mailto:ten@domain.com\"&gt;...&lt;/a&gt;</code>.</li>\n</ul>"
+        },
+        {
+          "heading": "2. Phân loại Liên kết &amp; Đường dẫn",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Liên kết ngoài:</strong> Trỏ tới website khác trên Internet → Bắt buộc dùng <strong>đường dẫn tuyệt đối</strong> (đầy đủ giao thức <code style=\"font-family:monospace;font-weight:700\">http://</code>, <code style=\"font-family:monospace;font-weight:700\">https://</code> và tên miền).</li>\n<li><strong>Liên kết trong (cùng website):</strong> Dùng <strong>đường dẫn tương đối</strong>. Kí hiệu <code style=\"font-family:monospace;font-weight:700\">../</code> dùng để lùi ra 1 cấp thư mục cha.</li>\n<li><strong>Liên kết nội bộ (trong cùng 1 trang):</strong> Gắn thuộc tính <code style=\"font-family:monospace;font-weight:700\">id=\"ten_id\"</code> tại phần tử đích, sau đó tạo liên kết bằng <code style=\"font-family:monospace;font-weight:700\">&lt;a href=\"#ten_id\"&gt;...&lt;/a&gt;</code> (nhớ dấu <code style=\"font-family:monospace;font-weight:700\">#</code>).</li>\n</ul>"
+        }
+      ]
+    }
+  ]
+}

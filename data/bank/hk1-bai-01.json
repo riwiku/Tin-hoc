@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b1-d1-01",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Công nghệ nhận dạng khuôn mặt trên điện thoại thuộc lĩnh vực nào của AI?",
+      "exp": "Thị giác máy tính (Computer Vision) là lĩnh vực của AI nghiên cứu khả năng thu nhận, xử lý và hiểu các hình ảnh/video từ thế giới thực, bao gồm nhận diện khuôn mặt.",
+      "options": [
+        "Xử lý ngôn ngữ tự nhiên",
+        "Thị giác máy tính (Computer Vision)",
+        "Học sâu (Deep Learning)",
+        "Xử lý dữ liệu số"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-02",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Chatbot hỗ trợ khách hàng trên website là ứng dụng của lĩnh vực nào trong AI?",
+      "exp": "Xử lý ngôn ngữ tự nhiên (NLP) cho phép máy tính hiểu, thông dịch và tạo ra ngôn ngữ của con người, đây là nền tảng cốt lõi của các chatbot.",
+      "options": [
+        "Thị giác máy tính",
+        "Học máy",
+        "Xử lý ngôn ngữ tự nhiên (NLP)",
+        "Mạng nơ-ron nhân tạo"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-03",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Một lợi ích quan trọng của trí tuệ nhân tạo là gì?",
+      "exp": "AI giúp tự động hóa các tác vụ phức tạp, phân tích dữ liệu lớn với độ chính xác cao và tốc độ vượt trội so với thao tác thủ công của con người.",
+      "options": [
+        "Giúp máy tính tiêu thụ ít điện hơn",
+        "Giúp con người làm việc nhanh và chính xác hơn",
+        "Giúp con người ít sử dụng Internet",
+        "Giúp tăng dung lượng bộ nhớ"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-04",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Một trong những đặc điểm nổi bật của trí tuệ nhân tạo là:",
+      "exp": "Đặc trưng cốt lõi của AI là khả năng học hỏi (Machine Learning) từ dữ liệu đầu vào để tự thích nghi và cải thiện độ chính xác theo thời gian.",
+      "options": [
+        "Chỉ hoạt động khi có kết nối mạng",
+        "Có khả năng học từ dữ liệu và cải thiện hiệu suất",
+        "Chỉ áp dụng trong ngành giải trí",
+        "Không thay đổi theo thời gian"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-05",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Chức năng nào sau đây của điện thoại thông minh thể hiện việc ứng dụng trí tuệ nhân tạo?",
+      "exp": "Mở khóa bằng khuôn mặt (FaceID / Face Unlock) sử dụng thuật toán thị giác máy tính và mạng nơ-ron để so khớp đặc trưng sinh trắc học.",
+      "options": [
+        "Tính năng gọi điện",
+        "Nghe nhạc ngoại tuyến",
+        "Nhận diện khuôn mặt để mở khóa",
+        "Xem ảnh trong thư viện"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-06",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Học sinh có thể gặp AI ở đâu trong cuộc sống hằng ngày?",
+      "exp": "Chatbot, trợ lý ảo (Siri, Google Assistant) là những ứng dụng AI phổ biến, tương tác trực tiếp với người dùng hằng ngày.",
+      "options": [
+        "Trong sách giáo khoa in ấn",
+        "Trong các bài hát truyền thống",
+        "Trong chatbot hỗ trợ khách hàng và trợ lý ảo",
+        "Trong vở ghi chép giấy"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-07",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuật ngữ Trí tuệ nhân tạo (AI) được hiểu chính xác nhất là gì?",
+      "exp": "Theo định nghĩa chuẩn mực của ngành khoa học máy tính, AI là ngành nghiên cứu và xây dựng các hệ thống có khả năng thực hiện các hành vi thông minh như con người.",
+      "options": [
+        "Hệ thống máy tính có khả năng tự động hoá các tác vụ lặp đi lặp lại.",
+        "Khả năng của máy tính thực hiện các nhiệm vụ đòi hỏi trí tuệ của con người.",
+        "Phần mềm máy tính có thể lưu trữ và xử lí dữ liệu lớn.",
+        "Công nghệ giúp máy tính kết nối và trao đổi dữ liệu với nhau."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-08",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong lĩnh vực điều khiển tự động, AI có thể được sử dụng để làm gì?",
+      "exp": "Xe tự lái (Autonomous Vehicles) ứng dụng AI trong điều khiển tự động, cảm biến nhận thức môi trường và ra quyết định hành trình.",
+      "options": [
+        "Điều khiển xe tự lái để giảm thiểu tai nạn giao thông.",
+        "Chẩn đoán bệnh dựa trên hình ảnh y khoa.",
+        "Nhận dạng chữ viết tay trong các tài liệu số hoá.",
+        "Phân tích dữ liệu tài chính cá nhân để tư vấn đầu tư."
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-09",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khả năng suy luận của AI được thể hiện ở đặc điểm nào sau đây?",
+      "exp": "Khả năng suy luận (Reasoning) là việc áp dụng các quy tắc logic, tri thức hoặc mô hình xác suất trên dữ liệu để rút ra kết luận mới.",
+      "options": [
+        "AI có thể tự động hoá các tác vụ lặp đi lặp lại.",
+        "AI có thể đưa ra quyết định dựa trên dữ liệu và quy tắc logic.",
+        "AI có thể lưu trữ và xử lí dữ liệu lớn.",
+        "AI có thể kết nối và trao đổi dữ liệu với nhau."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-10",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Ứng dụng Siri của Apple hay Google Assistant là ví dụ minh chứng về khả năng nào sau đây của AI?",
+      "exp": "Trợ lý ảo giao tiếp bằng giọng nói tự nhiên với con người nhờ công nghệ nhận dạng giọng nói và xử lý ngôn ngữ tự nhiên.",
+      "options": [
+        "Học máy.",
+        "Xử lí ngôn ngữ tự nhiên (NLP).",
+        "Ngành robot phần cứng.",
+        "Thị giác máy tính đơn thuần."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-11",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Khả năng nào của AI cho phép máy tính nắm bắt thông tin từ dữ liệu và điều chỉnh hành vi dựa trên thông tin mới?",
+      "exp": "Khả năng học (Machine Learning) là khả năng trích xuất tri thức từ dữ liệu mới để tự điều chỉnh thuật toán và hành vi mà không cần lập trình lại.",
+      "options": [
+        "Khả năng suy luận.",
+        "Khả năng học (Learning).",
+        "Khả năng nhận thức.",
+        "Khả năng giải quyết vấn đề."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-12",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Khái niệm về AI được định nghĩa chuẩn xác như thế nào trong chương trình Tin học 12?",
+      "exp": "AI hướng tới việc trang bị cho hệ thống máy tính khả năng suy nghĩ, học tập và ra quyết định như trí tuệ con người.",
+      "options": [
+        "Khả năng của con người thực hiện công việc thông minh.",
+        "Khả năng của máy tính thực hiện các công việc đơn giản lặp đi lặp lại.",
+        "Khả năng của máy tính có thể làm những công việc mang tính trí tuệ của con người.",
+        "Khả năng của máy tính tự sửa chữa phần cứng."
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-13",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Phát biểu nào dưới đây phù hợp nhất khi nói về đặc trưng của Trí tuệ nhân tạo hẹp (Narrow AI)?",
+      "exp": "AI hẹp (yếu) chỉ được thiết kế và huấn luyện để thực hiện xuất sắc một tác vụ chuyên biệt (như chơi cờ, nhận diện mặt, dịch máy), không thể tự áp dụng sang lĩnh vực khác.",
+      "options": [
+        "Giải quyết nhiệm vụ cụ thể theo những gì đã được huấn luyện.",
+        "Suy luận và giải quyết mọi vấn đề phức tạp như con người.",
+        "Tự chuyển đổi linh hoạt để giải quyết bất kỳ nhiệm vụ mới nào.",
+        "Có ý thức và cảm xúc độc lập như con người."
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-14",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Trong lĩnh vực y tế, ứng dụng nào sau đây thể hiện rõ nhất vai trò của trí tuệ nhân tạo (AI)?",
+      "exp": "Robot phẫu thuật (như Da Vinci) và AI phân tích ảnh X-quang/CT/MRI là ứng dụng AI đỉnh cao, đòi hỏi thị giác máy tính và điều khiển chính xác.",
+      "options": [
+        "Quản lí hồ sơ bệnh nhân bằng phần mềm kế toán.",
+        "Bệnh nhân đặt lịch khám thông qua ứng dụng của bệnh viện.",
+        "Thu phí qua quét mã QR hoặc thẻ tín dụng.",
+        "Sử dụng robot thông minh hỗ trợ phẫu thuật nội soi và chẩn đoán hình ảnh."
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-15",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Công nghệ nhận dạng vân tay và khuôn mặt trên điện thoại di động là ví dụ về ứng dụng của AI trong lĩnh vực nào?",
+      "exp": "Nhận dạng sinh trắc học cung cấp tiện ích xác thực người dùng nhanh chóng, an toàn trên các thiết bị cá nhân.",
+      "options": [
+        "Tiện ích thông minh và an ninh sinh trắc học.",
+        "Điều khiển giao thông tự động.",
+        "Thiết kế đồ họa mỹ thuật.",
+        "Dịch vụ kho vận logistic."
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-16",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Một công ty sử dụng hệ thống AI để tự động nhận diện khuôn mặt nhân viên khi vào cổng. Ứng dụng này thuộc lĩnh vực nào?",
+      "exp": "Hệ thống trích xuất đặc trưng khuôn mặt từ khung hình camera và so khớp với cơ sở dữ liệu nhân viên, thuộc bài toán nhận dạng hình ảnh.",
+      "options": [
+        "Xử lý ngôn ngữ tự nhiên",
+        "Nhận dạng hình ảnh (Thị giác máy tính)",
+        "Học máy tăng cường thuần túy",
+        "Tối ưu hóa bảng tính"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-17",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Một hệ thống AI đề xuất bài học phù hợp cho từng học sinh dựa trên điểm số và tốc độ học tập. Đây là ví dụ của:",
+      "exp": "Học tập thích ứng (Adaptive Learning) sử dụng AI để cá nhân hóa lộ trình học theo năng lực và tiến độ của từng học sinh.",
+      "options": [
+        "Ứng dụng AI trong giáo dục cá thể hóa học tập",
+        "Ứng dụng AI trong an ninh mạng",
+        "Ứng dụng AI trong chẩn đoán lâm sàng",
+        "Ứng dụng AI trong giao thông thông minh"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-18",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Yếu tố nào sau đây không phải là thành phần cơ bản trong cấu trúc chức năng của một hệ thống trí tuệ nhân tạo?",
+      "exp": "GPU là thiết bị phần cứng hỗ trợ tăng tốc tính toán, không phải thành phần chức năng logic cấu thành hệ thống AI (gồm Dữ liệu, Mô hình, Thuật toán suy luận, Tri thức).",
+      "options": [
+        "Dữ liệu đầu vào (Input Data)",
+        "Mô hình học máy (Machine Learning Model)",
+        "Phản hồi và tri thức cập nhật",
+        "Bộ vi xử lý đồ họa (GPU) phần cứng"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-19",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Khi sử dụng công cụ AI tạo sinh để viết bài, học sinh cần chú ý điều gì để sử dụng có trách nhiệm và đạo đức?",
+      "exp": "Sử dụng AI có đạo đức đòi hỏi người học phải kiểm chứng độ chính xác (tránh hiện tượng ảo giác AI - hallucination), tôn trọng liêm chính học thuật và phát triển tư duy độc lập.",
+      "options": [
+        "Sao chép nguyên văn toàn bộ nội dung AI tạo ra nộp cho giáo viên.",
+        "Không cần kiểm chứng vì thông tin của AI luôn tuyệt đối chính xác.",
+        "Dùng AI làm nguồn tham khảo, tự kiểm chứng và biên tập theo tư duy của bản thân.",
+        "Tránh hoàn toàn và tuyệt đối không bao giờ sử dụng công nghệ mới."
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d1-20",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung-cao",
+      "part": 1,
+      "q": "Khi chatbot tư vấn học tập có thể tự điều chỉnh câu trả lời dựa trên thói quen của người học, điều đó thể hiện đặc trưng nào của AI?",
+      "exp": "Hệ thống biết rút kinh nghiệm từ lịch sử tương tác để tối ưu hóa câu trả lời thể hiện năng lực học tập và thích nghi của AI.",
+      "options": [
+        "Khả năng ghi nhớ cơ học",
+        "Khả năng biểu lộ cảm xúc sinh học",
+        "Khả năng học hỏi từ dữ liệu và tương tác (Learning ability)",
+        "Khả năng kết nối mạng vật lý"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-01",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Hệ chuyên gia MYCIN đã được phát triển bởi Đại học Stanford của Mỹ từ năm 1972. Dưới đây là các nhận định về hệ chuyên gia này:",
+      "exp": "MYCIN là hệ chuyên gia y tế chứa khoảng 600 luật suy diễn If-Then để tư vấn chẩn đoán nhiễm trùng máu và kháng sinh đề xuất.",
+      "statements": [
+        {
+          "text": "Các tri thức cơ bản của hệ chuyên gia MYCIN khoảng 200 luật suy diễn và nói về lĩnh vực giao thông.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Các tri thức cơ bản của hệ chuyên gia MYCIN khoảng 600 luật suy diễn và nói về lĩnh vực Y tế.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Các luật suy diễn này có dạng \"nếu phát hiện có vật cản phía trước hoặc đèn đỏ thì xử lý dừng lại\".",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Các luật suy diễn thực chất là các mệnh đề có dạng \"nếu có triệu chứng A1, A2,... thì có kết luận B\", người dùng nhập câu trả lời cho các câu hỏi ngắn gọn.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-02",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Thành phố bạn đang sinh sống triển khai hệ thống AI để điều phối giao thông thông minh, giúp giảm ùn tắc vào giờ cao điểm. Các ý kiến tư vấn được đưa ra:",
+      "exp": "AI tối ưu hóa đèn tín hiệu và lộ trình từ dữ liệu thực tế nhưng không thể đảm bảo chính xác tuyệt đối 100% và không thể hoạt động khi thiếu dữ liệu.",
+      "statements": [
+        {
+          "text": "AI có thể phân tích dữ liệu từ camera và cảm biến để điều chỉnh thời gian đèn giao thông tự động.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "AI có thể giúp dự đoán và ngăn chặn tai nạn giao thông trước khi xảy ra với độ chính xác tuyệt đối 100%.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "AI có thể hỗ trợ đề xuất tuyến đường tối ưu cho xe buýt công cộng dựa trên lưu lượng phương tiện.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Một hệ thống AI giao thông hoạt động hiệu quả ngay cả khi không có bất kỳ dữ liệu thực tế nào.",
+          "ans": false,
+          "level": "nhan-biet"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-03",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Khi nghiên cứu về lịch sử phát triển và các ứng dụng tiêu biểu của Trí tuệ nhân tạo (AI):",
+      "exp": "Hội thảo Dartmouth diễn ra năm 1956 (không phải 1965); Robot Valkyrie của NASA chế tạo năm 2013 (robot hình người đầu tiên là WABOT-1 năm 1973 hoặc ASIMO năm 2000).",
+      "statements": [
+        {
+          "text": "Hội thảo Dartmouth (1965) được coi là điểm mốc đánh dấu sự khởi đầu của lĩnh vực AI.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Robot Valkyrie là robot hình người đầu tiên trên thế giới được tích hợp một loạt ứng dụng AI.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Xác định các bất thường trên hình ảnh CT/MRI sọ não là ứng dụng của AI trong lĩnh vực y học.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "AI có thể hỗ trợ các nhà thiết kế và nghệ sĩ trong việc tạo ra các tác phẩm độc đáo và sáng tạo.",
+          "ans": true,
+          "level": "thong-hieu"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-04",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Khi bàn luận về khái niệm và các đặc trưng năng lực cơ bản của Trí tuệ nhân tạo (AI):",
+      "exp": "AI xử lý ngôn ngữ theo xác suất thống kê (chưa có ý thức nội tâm) và hiện là AI hẹp giải quyết các bài toán trong phạm vi huấn luyện.",
+      "statements": [
+        {
+          "text": "AI là hệ thống do con người xây dựng để máy tính có thể thực hiện những công việc mang tính trí tuệ con người.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Khả năng hiểu ngôn ngữ của AI có nghĩa là AI có thể thấu hiểu trọn vẹn mọi ngữ cảnh văn hóa như tâm hồn con người.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Khả năng giải quyết vấn đề của AI nghĩa là hệ thống AI hiện nay có thể tự giải quyết mọi vấn đề trong cuộc sống.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Robot tự hành là ví dụ về hệ thống AI có khả năng nhận thức được môi trường xung quanh qua cảm biến.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-05",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Chatbot ngày càng phổ biến trong chăm sóc khách hàng và học tập. Nhận định về việc sử dụng Chatbot:",
+      "exp": "Thiết bị nhận IP động tự động qua DHCP (không cần IP tĩnh); tuyệt đối không chia sẻ mật khẩu và thông tin nhạy cảm cho Chatbot.",
+      "statements": [
+        {
+          "text": "Nhiều Chatbot hiện đại được trang bị AI để xử lý ngôn ngữ tự nhiên, hiểu câu hỏi và tự động phản hồi.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để sử dụng Chatbot trên thiết bị di động cần kết nối mạng Internet qua Điểm truy cập không dây (AP) hoặc 4G/5G.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để sử dụng Chatbot trên máy tính để bàn, người dùng bắt buộc phải tự cấu hình thủ công địa chỉ IP tĩnh.",
+          "ans": false,
+          "level": "van-dung"
+        },
+        {
+          "text": "Người dùng hoàn toàn có thể chia sẻ mọi thông tin mật cá nhân, mật khẩu ngân hàng cho Chatbot vì Chatbot an toàn tuyệt đối.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-06",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Trợ lý ảo (Virtual Assistant) như Siri, Google Assistant được tích hợp sâu vào thiết bị thông minh:",
+      "exp": "Các mô hình ngôn ngữ và nhận dạng giọng nói phức tạp đòi hỏi máy chủ đám mây qua Internet, tiềm ẩn rủi ro rò rỉ dữ liệu cá nhân.",
+      "statements": [
+        {
+          "text": "Trợ lý ảo hoàn toàn chỉ xử lý thuật toán trên chip của điện thoại mà không cần gửi dữ liệu về máy chủ đám mây.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để sử dụng trợ lý ảo, thiết bị chỉ cần kết nối mạng nội bộ mà không cần truy cập ra Internet toàn cầu.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Máy tính có thể kết nối Internet thông qua Router/Switch và tự động nhận cấu hình mạng để dùng dịch vụ AI.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Dữ liệu giọng nói của người dùng được gửi lên máy chủ của nhà cung cấp để xử lý, do đó tiềm ẩn nguy cơ về quyền riêng tư.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-07",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Về năng lực và phạm vi hoạt động của hệ chuyên gia y tế MYCIN:",
+      "exp": "MYCIN là hệ chuyên gia dựa trên tập luật do chuyên gia nạp vào, có chức năng chẩn đoán và khuyến nghị loại thuốc lẫn liều lượng cụ thể.",
+      "statements": [
+        {
+          "text": "Hệ thống này chỉ áp dụng trong phạm vi một số bệnh nhiễm trùng máu do vi khuẩn.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "MYCIN có thể tự động viết thêm quy tắc chẩn đoán mới mà không cần chuyên gia y tế cập nhật.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "MYCIN chỉ chẩn đoán tên bệnh chứ không đưa ra liều lượng kháng sinh điều trị.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "MYCIN đã chứng minh khả năng nâng cao độ chính xác trong chỉ định thuốc của bác sĩ nội trú.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-08",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Khi phân loại các cấp độ và ứng dụng của Trí tuệ nhân tạo (AI):",
+      "exp": "AGI là cấp độ AI toàn năng đang hướng tới; MYCIN chuyên về y học; AI hẹp chỉ mang tính hỗ trợ; ASIMO nổi bật ở điều khiển chuyển động.",
+      "statements": [
+        {
+          "text": "Trí tuệ nhân tạo tổng quát (AGI) là mục tiêu dài hạn, có khả năng tư duy và thích nghi đa lĩnh vực như con người.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Hệ chuyên gia MYCIN được thiết kế để dự báo bão và thời tiết khí văn.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trí tuệ nhân tạo hẹp (Narrow AI) có thể tự động thay thế hoàn toàn bác sĩ trong mọi ca phẫu thuật phức tạp.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Robot ASIMO của hãng Honda là một minh chứng tiêu biểu về ứng dụng AI trong điều khiển chuyển động hai chân.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-09",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Hệ sinh thái dịch vụ của Google tích hợp Trí tuệ nhân tạo (AI) trong đời sống và y tế:",
+      "exp": "Tài khoản Google miễn phí giới hạn 15GB; tìm kiếm chỉ mang tính tham khảo; dự án ARDA hỗ trợ bác sĩ sàng lọc võng mạc tiểu đường.",
+      "statements": [
+        {
+          "text": "Gmail là dịch vụ thư điện tử của Google có tích hợp AI để tự động phát hiện thư rác (Spam).",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Không gian lưu trữ đám mây Google Drive hoàn toàn miễn phí không giới hạn dung lượng cho mọi tài khoản cá nhân.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Máy tìm kiếm Google đã đạt tới khả năng chẩn đoán chính xác 100% mọi bệnh tật của con người mà không cần bác sĩ.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Dự án ARDA của Google ứng dụng AI hỗ trợ bác sĩ tầm soát sớm bệnh võng mạc tiểu đường qua phân tích ảnh chụp đáy mắt.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b1-d2-10",
+      "lessonId": "tin12-bai-01",
+      "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Năm 1997, siêu máy tính Deep Blue của IBM đánh bại nhà vô địch cờ vua thế giới Garry Kasparov:",
+      "exp": "Máy tính hoạt động 24/7 dựa trên thuật toán tìm kiếm cây trò chơi minimax và hàm đánh giá thế cờ, khác với trực giác con người.",
+      "statements": [
+        {
+          "text": "Máy tính Deep Blue chỉ có thể xử lý các nước cờ vào ban ngày.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cách thức đánh cờ của con người và máy tính là hoàn toàn giống nhau về mặt tư duy trực giác.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Chiến thắng của Deep Blue chứng minh máy móc có thể giải quyết các bài toán trí tuệ đỉnh cao.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trận đấu là cuộc so tài kinh điển giữa trực giác của đại kiện tướng và tốc độ tính toán vét cạn hàng trăm triệu nước đi/giây của máy tính.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

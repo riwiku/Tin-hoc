@@ -1,0 +1,21 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "tin12-bai-10",
+      "title": "Bài 10: Khái niệm, vai trò của CSS",
+      "chapter": "Chủ đề F (ICT): Thiết kế trang web (HTML & CSS)",
+      "summary": "",
+      "blocks": [
+        {
+          "heading": "1. Cú pháp &amp; 3 cách thiết lập CSS",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Cấu trúc:</strong> <code style=\"font-family:monospace;font-weight:700\">bộ_chọn { thuộc_tính: giá_trị; }</code> (ngăn cách thuộc tính và giá trị bằng dấu <code style=\"font-family:monospace;font-weight:700\">:</code>, kết thúc bằng <code style=\"font-family:monospace;font-weight:700\">;</code>).</li>\n<li><strong>3 cách thiết lập:</strong> CSS nội tuyến (Inline qua thuộc tính <code style=\"font-family:monospace;font-weight:700\">style</code>), CSS trong (Internal trong <code style=\"font-family:monospace;font-weight:700\">&lt;style&gt;</code> ở phần <code style=\"font-family:monospace;font-weight:700\">&lt;head&gt;</code>), CSS ngoài (External qua <code style=\"font-family:monospace;font-weight:700\">&lt;link rel=\"stylesheet\" href=\"style.css\"&gt;</code> hoặc <code style=\"font-family:monospace;font-weight:700\">@import</code>).</li>\n<li><strong>Độ ưu tiên:</strong> <code style=\"font-family:monospace;font-weight:700\">!important</code> có độ ưu tiên cao nhất; bộ chọn toàn cục <code style=\"font-family:monospace;font-weight:700\">*</code> có độ ưu tiên thấp nhất; cùng bộ chọn thì quy tắc viết sau đè quy tắc viết trước.</li>\n</ul>"
+        },
+        {
+          "heading": "2. Thuộc tính Phông chữ, Đoạn văn &amp; Đơn vị đo",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Phông &amp; Màu chữ:</strong> <code style=\"font-family:monospace;font-weight:700\">color</code> (màu chữ — không dùng <code style=\"font-family:monospace;font-weight:700\">font-color</code>), <code style=\"font-family:monospace;font-weight:700\">font-family</code> (phông chữ), <code style=\"font-family:monospace;font-weight:700\">font-size</code> (cỡ chữ), <code style=\"font-family:monospace;font-weight:700\">font-style: italic</code> (in nghiêng), <code style=\"font-family:monospace;font-weight:700\">font-weight: bold</code> hoặc <code style=\"font-family:monospace;font-weight:700\">100–900</code> (in đậm).</li>\n<li><strong>Đoạn văn bản:</strong> <code style=\"font-family:monospace;font-weight:700\">text-align</code> (<code style=\"font-family:monospace;font-weight:700\">left</code>, <code style=\"font-family:monospace;font-weight:700\">center</code>, <code style=\"font-family:monospace;font-weight:700\">right</code>, <code style=\"font-family:monospace;font-weight:700\">justify</code>), <code style=\"font-family:monospace;font-weight:700\">text-indent</code> (thụt lề dòng đầu), <code style=\"font-family:monospace;font-weight:700\">line-height</code> (chiều cao dòng), <code style=\"font-family:monospace;font-weight:700\">text-decoration</code> (không kế thừa).</li>\n<li><strong>Đơn vị đo:</strong> Tương đối gồm <code style=\"font-family:monospace;font-weight:700\">em</code> (so với cỡ chữ phần tử hiện tại), <code style=\"font-family:monospace;font-weight:700\">rem</code> (so với cỡ chữ phần tử gốc <code style=\"font-family:monospace;font-weight:700\">&lt;html&gt;</code>), <code style=\"font-family:monospace;font-weight:700\">ex</code>, <code style=\"font-family:monospace;font-weight:700\">%</code>. Tuyệt đối gồm <code style=\"font-family:monospace;font-weight:700\">px</code>, <code style=\"font-family:monospace;font-weight:700\">pt</code>, <code style=\"font-family:monospace;font-weight:700\">in</code>, <code style=\"font-family:monospace;font-weight:700\">cm</code>.</li>\n</ul>"
+        }
+      ]
+    }
+  ]
+}

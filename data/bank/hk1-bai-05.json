@@ -1,0 +1,729 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b5-d1-01",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào được sử dụng để tạo một đoạn văn bản?",
+      "exp": "Thẻ &lt;p&gt; (Paragraph) dùng để tạo các đoạn văn bản trong HTML.",
+      "options": [
+        "&lt;div&gt;",
+        "&lt;p&gt;",
+        "&lt;span&gt;",
+        "&lt;text&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-02",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ nào sau đây dùng để tạo một khối nội dung mà trình duyệt sẽ tự động xuống dòng trước và sau nó?",
+      "exp": "Thẻ &lt;p&gt; là phần tử khối (Block-level element) tự động xuống dòng và có lề trên/dưới.",
+      "options": [
+        "&lt;p&gt;",
+        "&lt;strong&gt;",
+        "&lt;text&gt;",
+        "&lt;span&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-03",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cú pháp nào sau đây là ĐÚNG khi sử dụng thuộc tính style để thay đổi màu chữ của một đoạn văn bản sang màu đỏ?",
+      "exp": "Cú pháp CSS nội tuyến chuẩn là: style='thuộc_tính: giá_trị;'.",
+      "options": [
+        "&lt;p style = 'color = red'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p color = 'red'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p style = 'red'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p style='color: red;'&gt;Nội dung&lt;/p&gt;"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-04",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào tạo một đường kẻ ngang trên trang web?",
+      "exp": "Thẻ &lt;hr&gt; (Horizontal Rule) tạo một đường kẻ ngang.",
+      "options": [
+        "&lt;line&gt;",
+        "&lt;br&gt;",
+        "&lt;hr&gt;",
+        "&lt;span&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-05",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào của thẻ dùng để thiết lập định dạng văn bản trực tiếp (CSS nội tuyến) trong HTML?",
+      "exp": "Thuộc tính style dùng để nhúng các thuộc tính CSS trực tiếp vào phần tử HTML.",
+      "options": [
+        "class",
+        "format",
+        "style",
+        "src"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-06",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào được sử dụng để tạo tiêu đề quan trọng nhất trên trang web?",
+      "exp": "Thẻ &lt;h1&gt; là tiêu đề cấp 1 quan trọng nhất, &lt;h6&gt; là nhỏ nhất, HTML không có thẻ &lt;h7&gt;.",
+      "options": [
+        "&lt;h1&gt;",
+        "&lt;head&gt;",
+        "&lt;h6&gt;",
+        "&lt;h7&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-07",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để viết số mũ trong HTML, thẻ nào được sử dụng?",
+      "exp": "Thẻ &lt;sup&gt; (superscript) tạo số mũ (chỉ số trên); thẻ &lt;sub&gt; tạo chỉ số dưới.",
+      "options": [
+        "&lt;sub&gt;",
+        "&lt;sup&gt;",
+        "&lt;s&gt;",
+        "&lt;b&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-08",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để thay đổi kiểu phông chữ trong một đoạn văn bản HTML, thuộc tính nào được sử dụng?",
+      "exp": "Thuộc tính font-family trong CSS quy định phông chữ.",
+      "options": [
+        "color",
+        "font-size",
+        "text-align",
+        "font-family"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-09",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cú pháp chuẩn để xác định thuộc tính là:",
+      "exp": "Cú pháp: tên_thuộc_tính = 'giá trị'.",
+      "options": [
+        "tên_thuộc_tính = (giá trị)",
+        "tên_thuộc tính = {giá trị}",
+        "tên_thuộc_tính = 'giá trị'",
+        "tên_thuộc_tính = giá trị"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-10",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào dùng để thiết lập định dạng văn bản như chọn màu sắc, phông chữ, cỡ chữ, căn lề cho phần tử HTML?",
+      "exp": "Thuộc tính style của HTML chứa các khai báo CSS.",
+      "options": [
+        "format",
+        "style",
+        "design",
+        "set"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-11",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Đâu là cú pháp chuẩn xác và hợp lệ của HTML để in nghiêng văn bản 'Xin chào'?",
+      "exp": "Trong HTML không có thẻ &lt;style=...&gt;, để in nghiêng dùng thẻ &lt;em&gt; hoặc &lt;i&gt;.",
+      "options": [
+        "&lt;italic&gt;Xin chào&lt;/italic&gt;",
+        "&lt;em&gt;Xin chào&lt;/em&gt; (hoặc &lt;i&gt;Xin chào&lt;/i&gt;)",
+        "&lt;style='font-style: italic;'&gt;Xin chào&lt;/style&gt;",
+        "&lt;p style='italic'&gt;Xin chào&lt;/p&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-12",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Cú pháp nào sau đây là ĐÚNG để tạo một đoạn văn bản có màu đỏ?",
+      "exp": "Trong CSS, thuộc tính quy định màu chữ là 'color'.",
+      "options": [
+        "&lt;p style='color: red;'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p style='text-color: red;'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p style='font-color: red;'&gt;Nội dung&lt;/p&gt;",
+        "&lt;p color='red'&gt;Nội dung&lt;/p&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-13",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Đoạn văn bản nào sau đây được định dạng bằng thẻ &lt;p&gt; sẽ hiển thị trên một dòng mới?",
+      "exp": "Thẻ &lt;p&gt; là phần tử khối, luôn chiếm toàn bộ chiều rộng dòng và tự xuống dòng.",
+      "options": [
+        "&lt;p&gt;Đây là một đoạn văn bản.&lt;/p&gt;",
+        "&lt;span&gt;Đây là một đoạn văn bản.&lt;/span&gt;",
+        "&lt;b&gt;Đây là một đoạn văn bản.&lt;/b&gt;",
+        "&lt;i&gt;Đây là một đoạn văn bản.&lt;/i&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-14",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề 'Lịch sử phát triển HTML', em cần viết mã HTML như thế nào?",
+      "exp": "Thẻ &lt;h1&gt; mặc định đã được in đậm, do đó chỉ cần thêm style='color:red;' là đáp ứng đủ.",
+      "options": [
+        "&lt;h1 style='color:red;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;",
+        "&lt;h1 style='color:red;'&gt;&lt;em&gt;Lịch sử phát triển HTML&lt;/em&gt;&lt;/h1&gt;",
+        "&lt;p style='color:red;'&gt;&lt;strong&gt;Lịch sử phát triển HTML&lt;/strong&gt;&lt;/p&gt;",
+        "&lt;h1 style='color:red; font-weight:bold;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-15",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để đưa tiêu đề 'Lịch sử phát triển HTML' ra giữa trang, em cần viết mã HTML như thế nào?",
+      "exp": "Căn giữa theo phương ngang dùng text-align: center;.",
+      "options": [
+        "&lt;h1 style='text-align:center;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;",
+        "&lt;h1 style='text-position:center;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;",
+        "&lt;h1 style='vertical-align:center;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;",
+        "&lt;h1 style='text-decoration'&gt;Lịch sử phát triển HTML&lt;/h1&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-16",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML nào sau đây định dạng dòng chữ 'TIN HỌC 12' thành in đậm toàn bộ, riêng số 12 còn được in nghiêng?",
+      "exp": "&lt;strong&gt; bao trùm toàn bộ dòng chữ TIN HỌC 12, riêng &lt;em&gt; bọc số 12.",
+      "options": [
+        "&lt;p&gt;&lt;em&gt;TIN HỌC &lt;/em&gt;&lt;strong&gt;12&lt;/strong&gt;&lt;/p&gt;",
+        "&lt;p&gt;&lt;em&gt;TIN HỌC &lt;strong&gt;12&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;",
+        "&lt;p&gt;&lt;strong&gt;TIN HỌC &lt;em&gt;12&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;",
+        "&lt;p&gt;&lt;strong&gt;TIN HỌC &lt;em&gt;2025&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-17",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Cho đoạn mã: &lt;p style='font-size:22px; color:red;'&gt;&lt;u&gt;&lt;i&gt;Lập trình HTML&lt;/i&gt;&lt;/u&gt;&lt;/p&gt;. Kết quả hiển thị đúng là:",
+      "exp": "Đoạn mã áp dụng màu đỏ, cỡ 22px, gạch chân &lt;u&gt; và in nghiêng &lt;i&gt;.",
+      "options": [
+        "Chữ 'Lập trình HTML' màu đỏ, gạch chân, in nghiêng, cỡ chữ 22px",
+        "Chữ 'Lập trình HTML' màu đỏ, in đậm, in nghiêng",
+        "Chữ 'Lập trình HTML' màu xanh, gạch chân",
+        "Báo lỗi cú pháp"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-18",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Muốn trình bày đoạn văn: 'Công thức: H₂O là nước.' trong đó số 2 phải hiển thị ở dạng chỉ số dưới. Đoạn mã nào đúng?",
+      "exp": "Chỉ số dưới dùng thẻ &lt;sub&gt; (Subscript).",
+      "options": [
+        "&lt;p&gt;Công thức: H&lt;sup&gt;2&lt;/sup&gt;O là nước.&lt;/p&gt;",
+        "&lt;p&gt;Công thức: H&lt;sub&gt;2&lt;/sub&gt;O là nước.&lt;/p&gt;",
+        "&lt;p&gt;Công thức: H2O là nước.&lt;/p&gt;",
+        "&lt;p&gt;Công thức: H&lt;small&gt;2&lt;/small&gt;O là nước.&lt;/p&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-19",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Một học sinh muốn tạo tiêu đề trang web: 'Bài 8: Định dạng văn bản' trong đó chữ 'Bài 8:' màu xanh, 'Định dạng văn bản' màu đỏ. Đoạn mã nào sau đây là đúng?",
+      "exp": "Thẻ &lt;span&gt; là phần tử nội dòng giúp định dạng từng phần văn bản trong cùng một tiêu đề.",
+      "options": [
+        "&lt;h2&gt;&lt;span style='color:blue;'&gt;Bài 8:&lt;/span&gt; &lt;span style='color:red;'&gt;Định dạng văn bản&lt;/span&gt;&lt;/h2&gt;",
+        "&lt;h2 style='color:blue;'&gt;Bài 8: &lt;h2 style='color:red;'&gt;Định dạng văn bản&lt;/h2&gt;&lt;/h2&gt;",
+        "&lt;h2&gt;&lt;span style='blue'&gt;Bài 8:&lt;/span&gt; &lt;span style='red'&gt;Định dạng văn bản&lt;/span&gt;&lt;/h2&gt;",
+        "&lt;h2&gt;&lt;p style='color:blue;'&gt;Bài 8:&lt;/p&gt; &lt;p style='color:red;'&gt;Định dạng văn bản&lt;/p&gt;&lt;/h2&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d1-20",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung-cao",
+      "part": 1,
+      "q": "Cho đoạn mã: &lt;p&gt;Lập trình Web&lt;br&gt;HTML cơ bản&lt;hr&gt;Thực hành&lt;/p&gt;. Khi hiển thị trên trình duyệt, kết quả đúng là:",
+      "exp": "Thẻ &lt;br&gt; ngắt dòng; thẻ &lt;hr&gt; tạo đường kẻ ngang phân tách.",
+      "options": [
+        "'Lập trình Web' xuống dòng 'HTML cơ bản', có một đường kẻ ngang trước dòng 'Thực hành'",
+        "Ba đoạn văn tách biệt cách nhau khoảng trắng",
+        "Toàn bộ nội dung nằm trên một dòng",
+        "Báo lỗi do không thể lồng thẻ &lt;hr&gt; vào &lt;p&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-01",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Học sinh tạo trang web cá nhân gồm tiêu đề, giới thiệu ngắn và danh sách sở thích:",
+      "exp": "HTML dùng &lt;p&gt; cho đoạn văn, &lt;br&gt; cho ngắt dòng, không có thẻ &lt;break&gt;.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;h1&gt; nên được sử dụng cho tiêu đề chính của trang web.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;break&gt; nên được sử dụng để tạo các đoạn văn bản giới thiệu.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính style có thể được sử dụng để thay đổi màu chữ của tiêu đề.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;hr&gt; có thể được sử dụng để tạo một đường kẻ phân cách giữa phần giới thiệu và sở thích.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-02",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng các thẻ định dạng văn bản trong HTML:",
+      "exp": "Thẻ &lt;i&gt; tạo chữ in nghiêng, không thu nhỏ cỡ chữ.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;b&gt; được dùng để tạo chữ in đậm.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;i&gt; được dùng để tạo chữ có kích thước nhỏ hơn.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;u&gt; được dùng để tạo chữ gạch chân.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể kết hợp nhiều thẻ định dạng (ví dụ: &lt;b&gt; và &lt;i&gt;) trên cùng một đoạn văn bản.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-03",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng CSS nội tuyến để định dạng văn bản:",
+      "exp": "Thuộc tính màu chữ là color (không phải font-color); style dùng được cho bảng, hình ảnh, thẻ khối...",
+      "statements": [
+        {
+          "text": "CSS nội tuyến được viết trực tiếp trong thẻ HTML bằng thuộc tính style.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để thay đổi màu sắc của văn bản, có thể sử dụng thuộc tính font-color.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để thay đổi phông chữ của văn bản, có thể sử dụng thuộc tính font-family.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "CSS nội tuyến chỉ có thể được sử dụng để định dạng văn bản, không thể định dạng các phần tử khác.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-04",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đặc điểm hiển thị mặc định của các thẻ tiêu đề &lt;h1&gt; đến &lt;h6&gt;:",
+      "exp": "&lt;h1&gt; lớn nhất, cỡ chữ giảm dần đến &lt;h6&gt; (&lt;h3&gt; nhỏ hơn &lt;h2&gt; và lớn hơn &lt;h4&gt;).",
+      "statements": [
+        {
+          "text": "Tiêu đề được định dạng bởi thẻ &lt;h6&gt; có cỡ chữ lớn nhất.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Các tiêu đề có cùng phông chữ mặc định.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Tiêu đề được định dạng bởi thẻ &lt;h3&gt; có cỡ chữ lớn hơn &lt;h2&gt; và nhỏ hơn &lt;h4&gt;.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Các tiêu đề đều được định dạng chữ in đậm, màu đen và có cỡ chữ khác nhau.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-05",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đoạn mã: &lt;p&gt;Trường THPT A: - Lớp 12A&lt;sub&gt;1&lt;/sub&gt; học &lt;strong&gt;Tin học&lt;/strong&gt; - Lớp 12A&lt;sub&gt;2&lt;/sub&gt; học &lt;strong&gt;Toán&lt;/strong&gt;&lt;/p&gt;:",
+      "exp": "Hội đồng thẩm định đã hiệu đính lỗi cú pháp thẻ &lt;/Strong) thành &lt;/strong&gt; trong bản chuẩn hóa.",
+      "statements": [
+        {
+          "text": "Hiển thị trên trình duyệt đúng với số 1 và 2 là chỉ số dưới.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Chữ 'Tin học' và 'Toán' được in đậm nhờ thẻ &lt;strong&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trong mã gốc trước khi chuẩn hóa từng có lỗi gõ phím &lt;/Strong) làm sai cú pháp thẻ đóng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Để hiển thị mỗi lớp trên một dòng riêng, cần chèn thẻ &lt;br&gt; hoặc tách thành các thẻ &lt;p&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-06",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đoạn mã: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Trường THPT Nguyễn Trãi&lt;/title&gt;&lt;meta charset='UTF-8'&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Giới thiệu về trường&lt;/h1&gt;&lt;p&gt;Trường &lt;strong&gt;THPT Nguyễn Trãi&lt;/strong&gt; có địa chỉ tại &lt;em&gt;Vĩnh Long&lt;/em&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;:",
+      "exp": "&lt;meta&gt; là thẻ đơn; tiêu đề tab lấy từ &lt;title&gt; là 'Trường THPT Nguyễn Trãi'.",
+      "statements": [
+        {
+          "text": "Dòng &lt;meta charset='UTF-8'&gt; bị thiếu thẻ đóng &lt;/meta&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cần đổi chỗ thẻ title và meta thì mới hiển thị đúng chữ tiếng Việt.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Tiêu đề trang web hiển thị trên thanh tiêu đề của trình duyệt là 'Giới thiệu về trường'.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đoạn văn 'THPT Nguyễn Trãi' sẽ được in đậm và 'Vĩnh Long' sẽ được in nghiêng.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-07",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng thẻ để xuống dòng trong văn bản HTML:",
+      "exp": "&lt;br&gt; là line break nội dòng; &lt;hr&gt; kẻ ngang; &lt;p&gt; tạo đoạn văn mới.",
+      "statements": [
+        {
+          "text": "Dùng thẻ &lt;br&gt; để xuống dòng ngay trong đoạn văn.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dùng thẻ &lt;hr&gt; để xuống dòng thông thường mà không có đường kẻ.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dùng thẻ &lt;p&gt; thay thế cho &lt;br&gt; để xuống dòng ngay trong một câu văn.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Dùng thẻ &lt;br&gt; khi muốn ngắt dòng trong cùng một đoạn văn bản mà không tạo đoạn mới.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-08",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Làm nổi bật cụm từ trong đoạn văn bản:",
+      "exp": "&lt;u&gt; là gạch chân (underline), không làm chữ đậm hơn.",
+      "statements": [
+        {
+          "text": "Dùng thẻ &lt;b&gt; hoặc &lt;strong&gt; để in đậm chữ.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dùng thẻ &lt;i&gt; hoặc &lt;em&gt; để in nghiêng chữ.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dùng thẻ &lt;u&gt; để làm chữ đậm hơn bình thường.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Dùng kết hợp thẻ &lt;strong&gt; và &lt;em&gt; để vừa in đậm vừa in nghiêng cụm chữ cần nhấn mạnh.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-09",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Định dạng đoạn văn bản có cỡ chữ 18px, màu xanh và căn giữa:",
+      "exp": "Căn giữa trong CSS dùng text-align: center;.",
+      "statements": [
+        {
+          "text": "Cỡ chữ: &lt;p style='font-size:18px;'&gt;Nội dung&lt;/p&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Màu chữ: &lt;p style='color:blue;'&gt;Nội dung&lt;/p&gt;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Căn giữa: &lt;p style='align=center'&gt;Nội dung&lt;/p&gt;.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Kết hợp nhiều thuộc tính trong style: &lt;p style='font-size:18px; color:blue; text-align:center;'&gt;Nội dung&lt;/p&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-10",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đặc điểm thẻ đoạn văn &lt;p&gt; trong phân đoạn văn bản:",
+      "exp": "Thẻ &lt;p&gt; tạo đoạn văn (paragraph) có khoảng lề trên/dưới và có thể chứa các thẻ nội dòng như &lt;b&gt;, &lt;i&gt;, &lt;a&gt;, &lt;span&gt;.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;p&gt; được sử dụng để tạo các đoạn văn bản, mỗi đoạn phân tách bằng khoảng trống.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;p&gt; không thể chứa các phần tử HTML khác mà chỉ dùng chứa văn bản đơn thuần.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trên màn hình trình duyệt, nội dung trong thẻ &lt;p&gt; hiển thị trong đoạn mới có khoảng trống cách biệt.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;p&gt; giúp tổ chức nội dung văn bản nhưng không ảnh hưởng đến hiển thị trên trình duyệt.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-11",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Sử dụng thẻ &lt;a&gt; để tạo siêu liên kết trong văn bản HTML:",
+      "exp": "Đường dẫn tương đối không cần giao thức http/https; thẻ &lt;a&gt; liên kết được đến mọi loại tệp.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;a&gt; dùng để tạo siêu liên kết với thuộc tính href xác định địa chỉ URL đích.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nếu URL trong thuộc tính href không có giao thức http/https thì trình duyệt luôn luôn báo lỗi.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;a&gt; có thể tạo liên kết đến phần tử trong cùng một trang bằng cú pháp #id_mục_tiêu.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;a&gt; không hỗ trợ liên kết đến các tệp hình ảnh, âm thanh hoặc PDF.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b5-d2-12",
+      "lessonId": "tin12-bai-05",
+      "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Quy tắc định dạng các phần tử trên trang web:",
+      "exp": "Thẻ &lt;mark&gt; mặc định tô nền vàng highlight; thẻ tiêu đề và &lt;p&gt; là block-level.",
+      "statements": [
+        {
+          "text": "Nội dung các tiêu đề mục tạo bởi &lt;h1&gt; đến &lt;h6&gt; khi hiển thị đều được in đậm mặc định.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Theo chuẩn ngữ nghĩa HTML5, không nên đặt thẻ tiêu đề &lt;h1&gt; bên trong thẻ &lt;strong&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nội dung của phần tử &lt;mark&gt; khi hiển thị trên trình duyệt được tô nền màu vàng dạ quang.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đoạn văn bản tạo bởi phần tử &lt;p&gt; được hiển thị trên một khối đoạn mới.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

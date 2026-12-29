@@ -1,0 +1,682 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b6-d1-01",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong HTML, danh sách cơ bản gồm mấy loại chính?",
+      "exp": "Ba loại danh sách: Unordered list (&lt;ul&gt;), Ordered list (&lt;ol&gt;) và Description list (&lt;dl&gt;).",
+      "options": [
+        "1 loại",
+        "2 loại",
+        "3 loại (Có thứ tự &lt;ol&gt;, Không thứ tự &lt;ul&gt;, Danh sách mô tả &lt;dl&gt;)",
+        "4 loại"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-02",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ nào dưới đây trong HTML dùng để tạo danh sách không có thứ tự (dấu chấm tròn đầu dòng)?",
+      "exp": "Thẻ &lt;ul&gt; (Unordered List) tạo danh sách ký hiệu đầu dòng.",
+      "options": [
+        "&lt;ul&gt;&lt;/ul&gt;",
+        "&lt;il&gt;&lt;/il&gt;",
+        "&lt;ol&gt;&lt;/ol&gt;",
+        "&lt;dl&gt;&lt;/dl&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-04",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cặp thẻ nào dưới đây trong HTML dùng để tạo danh sách có thứ tự (đánh số tự động 1, 2, 3...)?",
+      "exp": "Thẻ &lt;ol&gt; (Ordered List) tạo danh sách đánh số thứ tự.",
+      "options": [
+        "&lt;ul&gt;&lt;/ul&gt;",
+        "&lt;il&gt;&lt;/il&gt;",
+        "&lt;ol&gt;&lt;/ol&gt;",
+        "&lt;dl&gt;&lt;/dl&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-05",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào trong các thẻ bên dưới dùng để khởi tạo một bảng dữ liệu?",
+      "exp": "Thẻ &lt;table&gt; bao trùm toàn bộ các hàng và cột của bảng.",
+      "options": [
+        "&lt;td&gt;",
+        "&lt;th&gt;",
+        "&lt;table&gt;",
+        "&lt;tr&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-06",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ nào được sử dụng để thêm tiêu đề giải thích (chú thích) cho bảng trong HTML?",
+      "exp": "Thẻ &lt;caption&gt; đặt ngay sau thẻ mở &lt;table&gt; tạo tiêu đề bảng.",
+      "options": [
+        "&lt;caption&gt;",
+        "&lt;title&gt;",
+        "&lt;header&gt;",
+        "&lt;thead&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-07",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào trong HTML/CSS được sử dụng để điều chỉnh kích thước của bảng?",
+      "exp": "Kích thước bảng được điều khiển bằng width và height.",
+      "options": [
+        "width và height",
+        "size và length",
+        "dimension và length",
+        "width và size"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-08",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để gộp ô trong một bảng HTML, chúng ta sử dụng hai thuộc tính nào?",
+      "exp": "colspan gộp nhiều cột trên một hàng; rowspan gộp nhiều hàng trên một cột.",
+      "options": [
+        "mergecell",
+        "colspan (gộp cột) và rowspan (gộp hàng)",
+        "span",
+        "cellmerge"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-09",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thuộc tính nào của thẻ &lt;ol&gt; được sử dụng để xác định kiểu đánh số (1, A, a, I, i)?",
+      "exp": "Thuộc tính type của &lt;ol&gt; quy định kiểu đánh số.",
+      "options": [
+        "start",
+        "list-style-type",
+        "type",
+        "order"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-10",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi định dạng tạo khung bảng, thuộc tính border-style trong CSS không nhận giá trị nào sau đây?",
+      "exp": "Shadow không phải là kiểu viền của border-style.",
+      "options": [
+        "Dotted",
+        "None",
+        "Shadow",
+        "Solid"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-11",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để điều chỉnh kích thước của bảng theo chuẩn CSS, ta sử dụng:",
+      "exp": "Sử dụng các đặc tính width và height trong thuộc tính style.",
+      "options": [
+        "Thuộc tính style với đặc tính width và height",
+        "Thuộc tính size",
+        "Kích thước tự động không đổi được",
+        "Thuộc tính length"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-12",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để thay đổi kí tự đầu dòng trong danh sách không có thứ tự bằng CSS, chúng ta sử dụng thuộc tính nào?",
+      "exp": "list-style-type trong CSS quy định kiểu dấu đầu dòng (disc, circle, square, none).",
+      "options": [
+        "type",
+        "list-style-type",
+        "start",
+        "bullet-type"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-13",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Trong cấu trúc danh sách mô tả &lt;dl&gt;, thẻ &lt;dt&gt; có chức năng gì?",
+      "exp": "&lt;dt&gt; là Definition Term (thuật ngữ); &lt;dd&gt; là Definition Description (mô tả).",
+      "options": [
+        "Định nghĩa mô tả chi tiết",
+        "Định nghĩa thuật ngữ (từ khóa)",
+        "Tạo mục không có thứ tự",
+        "Tạo hàng của bảng"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-14",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để hiển thị một danh sách các điều kiện độc lập không phân cấp thứ tự, ta dùng thẻ nào?",
+      "exp": "Thẻ &lt;ul&gt; phù hợp cho các mục liệt kê đồng cấp.",
+      "options": [
+        "&lt;ul&gt;&lt;/ul&gt;",
+        "&lt;il&gt;&lt;/il&gt;",
+        "&lt;ol&gt;&lt;/ol&gt;",
+        "&lt;dl&gt;&lt;/dl&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-15",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML nào dưới đây dùng để tạo danh sách có thứ tự đánh số La Mã hoa (I, II, III)?",
+      "exp": "type='I' trên thẻ &lt;ol&gt; dùng để đánh số thứ tự bằng chữ số La Mã hoa.",
+      "options": [
+        "&lt;ol type='I'&gt;&lt;li&gt;Mục 1&lt;/li&gt;&lt;li&gt;Mục 2&lt;/li&gt;&lt;/ol&gt;",
+        "&lt;ol type='1'&gt;&lt;li&gt;Mục 1&lt;/li&gt;&lt;li&gt;Mục 2&lt;/li&gt;&lt;/ol&gt;",
+        "&lt;ul type='I'&gt;&lt;li&gt;Mục 1&lt;/li&gt;&lt;li&gt;Mục 2&lt;/li&gt;&lt;/ul&gt;",
+        "&lt;ol type='A'&gt;&lt;li&gt;Mục 1&lt;/li&gt;&lt;li&gt;Mục 2&lt;/li&gt;&lt;/ol&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-16",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Viết đoạn mã HTML danh sách mô tả để trình bày món ăn: 'Bánh khọt' kèm mô tả 'Món ăn vặt, giá 30k/6 cái'?",
+      "exp": "Thẻ &lt;dt&gt; chứa tên món, &lt;dd&gt; chứa giá và mô tả.",
+      "options": [
+        "&lt;dl&gt;&lt;dt&gt;Bánh khọt&lt;/dt&gt;&lt;dd&gt;Món ăn vặt, giá 30k/6 cái&lt;/dd&gt;&lt;/dl&gt;",
+        "&lt;ul&gt;&lt;li&gt;Bánh khọt: Món ăn vặt&lt;/li&gt;&lt;/ul&gt;",
+        "&lt;ol&gt;&lt;li&gt;Bánh khọt&lt;/li&gt;&lt;li&gt;Món ăn vặt&lt;/li&gt;&lt;/ol&gt;",
+        "&lt;dl&gt;&lt;dd&gt;Bánh khọt&lt;/dd&gt;&lt;dt&gt;Món ăn vặt, giá 30k/6 cái&lt;/dt&gt;&lt;/dl&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-17",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Xác định trong các phát biểu sau đây, phát biểu nào là SAI về danh sách trong HTML?",
+      "exp": "Phát biểu B là SAI vì list-style-type áp dụng được cho cả &lt;ol&gt; (ví dụ decimal, upper-roman...).",
+      "options": [
+        "Thẻ &lt;li&gt; được sử dụng để tạo mục trong cả danh sách có thứ tự và không có thứ tự.",
+        "Thuộc tính list-style-type chỉ áp dụng cho danh sách không có thứ tự.",
+        "Ta có thể lồng một danh sách khác vào bên trong một mục danh sách bằng cách đặt danh sách đó trong thẻ &lt;li&gt;.",
+        "Thuộc tính start có thể được dùng để đặt giá trị bắt đầu của danh sách có thứ tự."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-18",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Hãy xác định phát biểu ĐÚNG trong các phát biểu sau về thuộc tính danh sách và bảng:",
+      "exp": "type='A' hoặc type='I' dùng để thay đổi kiểu đánh số của &lt;ol&gt;.",
+      "options": [
+        "Thuộc tính start có thể được áp dụng cho danh sách không có thứ tự.",
+        "Ta có thể dùng thuộc tính type để thay đổi kiểu đánh số của danh sách có thứ tự thành chữ cái hoặc số La Mã.",
+        "Các giá trị của list-style-type chỉ bao gồm disc, circle và square.",
+        "Thuộc tính border không thể tùy chỉnh màu sắc của viền bảng."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-19",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Phát biểu nào sau đây là ĐÚNG?",
+      "exp": "Khẳng định B hoàn toàn chính xác theo chuẩn W3C.",
+      "options": [
+        "Để thêm tiêu đề cho bảng, ta sử dụng thẻ &lt;caption&gt;, ngay trước thẻ &lt;table&gt;.",
+        "Các dạng danh sách trong HTML cơ bản gồm danh sách có thứ tự, danh sách không có thứ tự và danh sách mô tả.",
+        "Để chọn kí tự đầu dòng, ta thiết lập giá trị của list-style-type chỉ gồm disc và none.",
+        "Sử dụng thuộc tính length và height để điều chỉnh kích thước của bảng."
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-20",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Khi tạo danh sách có thứ tự, thuộc tính type được dùng để làm gì?",
+      "exp": "Thuộc tính type của &lt;ol&gt; nhận các giá trị: 1, A, a, I, i.",
+      "options": [
+        "Xác định giá trị bắt đầu đánh số, nhận giá trị là các số nguyên.",
+        "Xác định kiểu danh sách.",
+        "Xác định kiểu kí tự đầu dòng tròn.",
+        "Xác định kiểu đánh số, các kiểu đánh số là '1', 'A', 'a', 'I' và 'i'."
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-21",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Cho đoạn mã HTML: &lt;h1&gt;Giải phương trình bậc 2 sau đây:&lt;/h1&gt;&lt;p&gt;3x&lt;sup&gt;2&lt;/sup&gt; + 2x + 1 = 0&lt;/p&gt;. Phương án nào nêu đúng kết quả khi chạy trên trình duyệt?",
+      "exp": "Thẻ &lt;h1&gt; in đậm tiêu đề và thẻ &lt;sup&gt; hiển thị số 2 thành số mũ trên.",
+      "options": [
+        "Giải phương trình bậc 2 sau đây: 3x2 + 2x + 1 = 0",
+        "Giải phương trình bậc 2 sau đây: 3x² + 2x + 1 = 0 (với số 2 là số mũ ở dòng dưới)",
+        "Giải phương trình bậc 2 sau đây: 3x² + 2x + 1 = 0 (với số 2 là chỉ số trên, tiêu đề in đậm)",
+        "Báo lỗi cú pháp"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d1-22",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào sau đây được sử dụng để tạo các ô dữ liệu thông thường trong bảng?",
+      "exp": "&lt;td&gt; (Table Data) tạo ô dữ liệu trong bảng.",
+      "options": [
+        "&lt;tc&gt;",
+        "&lt;tr&gt;",
+        "&lt;tcell&gt;",
+        "&lt;td&gt;"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-01",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Bạn Linh tìm hiểu về định dạng HTML và viết mã công thức hóa học cho website:",
+      "exp": "Web sử dụng hệ màu RGB/Hex/HSL (không dùng CMYK); font-family định nghĩa phông chữ, còn font-size mới định nghĩa cỡ chữ.",
+      "statements": [
+        {
+          "text": "Thuộc tính style dùng để thiết lập màu sắc, phông chữ, căn lề và viền bảng.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trên trang HTML, màu sắc bắt buộc phải được khai báo theo hệ màu CMYK của ngành in.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính font-family được dùng để thiết lập kích thước cỡ chữ to hay nhỏ.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đoạn mã hiển thị công thức Axit Sunfuric H₂SO₄ là: &lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt;&lt;/p&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-02",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "thong-hieu",
+      "part": 2,
+      "q": "Nhóm học sinh thảo luận về lợi ích của danh sách và bảng trong trình bày trang web:",
+      "exp": "list-style-type nhận disc, circle, square, none...; HTML có cả danh sách mô tả &lt;dl&gt;; &lt;caption&gt; phải nằm bên trong thẻ &lt;table&gt;.",
+      "statements": [
+        {
+          "text": "list-style-type trong style chỉ có thể nhận duy nhất một giá trị là 'none'.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trong HTML chỉ có hai dạng danh sách là danh sách có thứ tự và danh sách không thứ tự.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;caption&gt; phải đặt bên ngoài và ngay phía trước thẻ &lt;table&gt;.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể sử dụng các đặc tính width và height trong thuộc tính style để điều chỉnh kích thước của bảng.",
+          "ans": true,
+          "level": "thong-hieu"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-03",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Thiết kế bảng biểu và định dạng thông tin trường học:",
+      "exp": "colspan gộp cột; gộp hàng dùng rowspan.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;tr&gt; được sử dụng để tạo một hàng trong bảng HTML.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính colspan được sử dụng để gộp nhiều hàng liên tiếp lại với nhau.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đoạn mã: &lt;i&gt;157 Phạm Thái Bường, Phước Hậu&lt;/i&gt; hiển thị dòng chữ in nghiêng.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Đoạn mã: &lt;span style='color:white; background:black;'&gt;27 lớp chuyên&lt;/span&gt; hiển thị chữ trắng nền đen.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-04",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tiếp tục xây dựng các phần tử cấu trúc cho trang giới thiệu trường học:",
+      "exp": "Tiêu đề chính dùng &lt;h1&gt;; &lt;u&gt; là gạch chân, không phải in nghiêng.",
+      "statements": [
+        {
+          "text": "Để hiển thị dòng tiêu đề chính của trang, thẻ &lt;p&gt; là thẻ tối ưu nhất về mặt ngữ nghĩa so với &lt;h1&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;td&gt; dùng để tạo các ô dữ liệu bên trong hàng của bảng.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;u&gt;157 Phạm Thái Bường&lt;/u&gt; sẽ hiển thị dòng chữ được in nghiêng.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;strong&gt; dùng để nhấn mạnh và làm in đậm nội dung văn bản bên trong.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-05",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Thiết kế thực đơn căng tin trường học bằng bảng và danh sách:",
+      "exp": "Chuẩn HTML5 khuyến nghị định dạng ký tự đầu dòng danh sách bằng CSS list-style-type: square; và đóng đầy đủ các thẻ &lt;/li&gt;.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;ol&gt; được sử dụng để tạo danh sách các món ăn có đánh số thứ tự.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;dl&gt; được sử dụng để tạo danh sách không có thứ tự với các dấu chấm tròn.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Mã chèn ảnh trong ô: &lt;td&gt;&lt;img src='cafe.jpg' style='width:300px;'&gt;&lt;/td&gt; là hợp lệ.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Việc thiếu thẻ đóng &lt;/li&gt; hoặc dùng thuộc tính type='square' trực tiếp trên &lt;ul&gt; thay vì qua CSS list-style-type là chưa chuẩn HTML5.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-06",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Bố cục bảng và tùy biến ký hiệu danh sách đồ uống:",
+      "exp": "&lt;ol&gt; nhận thuộc tính type là 1, A, a, I, i; không nhận circle.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;ul&gt; hoàn toàn không hỗ trợ thay đổi ký hiệu đầu dòng trong mọi trường hợp.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đặc tính list-style-type trong style cho phép đổi ký hiệu đầu dòng sang hình vuông hoặc hình tròn rỗng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Cấu trúc một bảng 2 hàng 2 cột gồm 2 thẻ &lt;tr&gt;, mỗi thẻ &lt;tr&gt; chứa 2 thẻ &lt;td&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;ol&gt; đánh số thứ tự nhưng khai báo type='circle' là sai kiểu vì circle chỉ dành cho &lt;ul&gt;.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-07",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Chèn tệp âm thanh và định dạng trang câu lạc bộ âm nhạc:",
+      "exp": "Thẻ &lt;font&gt; đã bị loại bỏ trong HTML5, bắt buộc thay bằng CSS color.",
+      "statements": [
+        {
+          "text": "Có thể sử dụng thuộc tính style='font-family: Arial;' trong thẻ &lt;body&gt; để đặt phông chữ cho toàn trang.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;font color='grey'&gt; là thẻ chuẩn được khuyến khích sử dụng trong HTML5 hiện đại.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Để chèn hình ảnh nền trong CSS, cú pháp style: 'background-image: ...' dùng dấu hai chấm sau chữ style là sai cú pháp.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Thẻ &lt;audio controls&gt;&lt;source src='nhac.mp3' type='audio/mpeg'&gt;&lt;/audio&gt; là cú pháp chuẩn để nhúng trình phát nhạc.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-08",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Viết mã HTML cho thông tin liên hệ và liên kết email của trung tâm gia sư:",
+      "exp": "Cú pháp mailto: trong thuộc tính href của thẻ &lt;a&gt; là chuẩn giao thức mở trình gửi thư điện tử.",
+      "statements": [
+        {
+          "text": "Có thể sử dụng thẻ &lt;h2&gt; cho dòng tiêu đề 'VĂN PHÒNG GIA SƯ'.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đoạn mã: &lt;em&gt;50 Phạm Thái Bường&lt;/em&gt; hiển thị chữ in nghiêng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Mã màu Hex trong CSS bắt buộc phải có tiền tố dấu thăng (#), ví dụ: color: #999999;.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Để tạo liên kết mở ứng dụng gửi thư điện tử khi nhấp chuột, ta sử dụng cú pháp: &lt;a href='mailto:ttvpgs@ntt.edu.vn'&gt;Email&lt;/a&gt;.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-09",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Phân tích đoạn mã bảng thực đơn kết hợp ảnh và danh sách món ăn: &lt;table&gt;&lt;tr&gt;&lt;td colspan='2'&gt;&lt;b&gt;MENU&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;ul&gt;&lt;li&gt;Món 1&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;td&gt;&lt;img src='menu.jpg' alt='Thực đơn'&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;:",
+      "exp": "&lt;img&gt; bắt buộc dùng thuộc tính src, không dùng href; &lt;ul&gt; là danh sách không thứ tự.",
+      "statements": [
+        {
+          "text": "Nếu trong thẻ &lt;img&gt; viết sai thành href='menu.jpg' thay vì src='menu.jpg' thì ảnh sẽ không hiển thị.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dòng đầu tiên của bảng gộp 2 cột bằng &lt;td colspan='2'&gt;&lt;b&gt;MENU&lt;/b&gt;&lt;/td&gt; là hợp lệ.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Danh sách &lt;ul&gt; bên trong ô bảng là danh sách có thứ tự được đánh số 1, 2, 3.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Bảng trên có cấu trúc 2 hàng và mỗi hàng hiển thị tương ứng 2 cột (hàng 1 gộp 2 cột thành 1 ô rộng).",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b6-d2-10",
+      "lessonId": "tin12-bai-06",
+      "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Định dạng thông tin liên hệ của giáo viên trên website trường học:",
+      "exp": "&lt;hr&gt; là đường kẻ ngang toàn dòng, không phải gạch chân chữ.",
+      "statements": [
+        {
+          "text": "Để gạch chân tiêu đề, ta dùng thẻ &lt;u&gt; hoặc thuộc tính CSS text-decoration: underline;.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Sử dụng thẻ &lt;hr&gt; để gạch chân chữ tiêu đề là cách làm chuẩn trong HTML.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đoạn mã: &lt;h1 style='text-align: center;'&gt;THÔNG TIN LIÊN HỆ&lt;/h1&gt; cho phép căn giữa tiêu đề.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Đoạn mã dùng dấu nháy kép cong không chuẩn (” thay vì \") trong style có thể khiến trình duyệt không nhận diện được CSS.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

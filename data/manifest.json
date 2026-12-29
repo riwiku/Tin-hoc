@@ -1,0 +1,48 @@
+{
+  "theoryFiles": [
+    "theory/bai-06.json",
+    "theory/bai-07.json",
+    "theory/bai-08.json",
+    "theory/bai-09.json",
+    "theory/bai-10.json"
+  ],
+  "examFiles": [
+    "exams/tin12-hk1-001.json",
+    "exams/tin12-hk1-002.json",
+    "exams/tin12-hk1-003.json",
+    "exams/tin12-hk1-004.json",
+    "exams/tin12-hk1-005.json",
+    "exams/tin12-hk1-006.json",
+    "exams/tin12-hk1-007.json",
+    "exams/tin12-hk1-008.json",
+    "exams/tin12-hk1-009.json",
+    "exams/tin12-hk1-010.json",
+    "exams/tin12-hk1-011.json",
+    "exams/tin12-hk1-012.json",
+    "exams/tin12-hk1-013.json",
+    "exams/tin12-hk1-014.json",
+    "exams/tin12-hk1-015.json",
+    "exams/tin12-hk1-016.json",
+    "exams/tin12-hk1-017.json",
+    "exams/tin12-hk1-018.json",
+    "exams/tin12-hk1-019.json",
+    "exams/tin12-hk1-020.json"
+  ],
+  "bankFiles": [
+    "bank/bo-sung-bai-06.json",
+    "bank/bo-sung-bai-07.json",
+    "bank/bo-sung-bai-08.json",
+    "bank/bo-sung-bai-09.json",
+    "bank/bo-sung-bai-10.json",
+    "bank/hk1-bai-01.json",
+    "bank/hk1-bai-02.json",
+    "bank/hk1-bai-03.json",
+    "bank/hk1-bai-04.json",
+    "bank/hk1-bai-05.json",
+    "bank/hk1-bai-06.json",
+    "bank/hk1-bai-07.json",
+    "bank/hk1-bai-08.json",
+    "bank/hk1-bai-09.json",
+    "bank/hk1-bai-10.json"
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b9-d1-01",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào của thẻ &lt;input&gt; được dùng để tạo ô nhập mật khẩu với các ký tự được ẩn đi (dạng dấu chấm hoặc sao)?",
+      "exp": "type='password' mã hóa hiển thị các ký tự gõ vào thành dấu chấm để bảo mật.",
+      "options": [
+        "type='text'",
+        "type='password'",
+        "type='hidden'",
+        "type='email'"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-02",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính type nào của thẻ &lt;input&gt; tạo nút bấm thông thường (không tự động gửi và không xóa dữ liệu trong biểu mẫu)?",
+      "exp": "type='button' tạo nút bấm thông thường, thường kết hợp JavaScript để xử lý sự kiện.",
+      "options": [
+        "type='button'",
+        "type='submit'",
+        "type='reset'",
+        "type='file'"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-03",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cú pháp chuẩn nào dưới đây tạo một ô nhập văn bản ngắn một dòng trong HTML?",
+      "exp": "Thẻ &lt;input type='text'&gt; là chuẩn để nhập văn bản một dòng (họ tên, địa chỉ...).",
+      "options": [
+        "&lt;input type='text'&gt;",
+        "&lt;textbox&gt;",
+        "&lt;textarea type='text'&gt;",
+        "&lt;input text&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-04",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Cặp thẻ nào dưới đây được sử dụng để tạo danh sách chọn thả xuống (Drop-down list)?",
+      "exp": "Thẻ &lt;select&gt; tạo hộp danh sách, mỗi mục chọn là một thẻ &lt;option&gt;.",
+      "options": [
+        "&lt;select&gt;...&lt;/select&gt; kết hợp các thẻ con &lt;option&gt;",
+        "&lt;list&gt;...&lt;/list&gt;",
+        "&lt;dropdown&gt;...&lt;/dropdown&gt;",
+        "&lt;choice&gt;...&lt;/choice&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-05",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Phần tử HTML nào sau đây được sử dụng để cho phép người dùng nhập văn bản nhiều dòng (như phần góp ý, bình luận)?",
+      "exp": "Thẻ đôi &lt;textarea&gt; cho phép nhập văn bản nhiều dòng và có thể kéo giãn kích thước.",
+      "options": [
+        "&lt;input type='text'&gt;",
+        "&lt;textarea&gt;...&lt;/textarea&gt;",
+        "&lt;textbox&gt;",
+        "&lt;paragraph&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-06",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã nào sau đây tạo biểu mẫu chuẩn gồm một ô nhập văn bản và một nút gửi dữ liệu lên máy chủ?",
+      "exp": "Biểu mẫu phải được bao trong thẻ &lt;form&gt;, các trường nhập liệu cần có name và nút gửi type='submit'.",
+      "options": [
+        "&lt;form&gt;&lt;input text&gt;&lt;button&gt;Gửi&lt;/button&gt;&lt;/form&gt;",
+        "&lt;input type='text'&gt;&lt;input type='submit'&gt;",
+        "&lt;form&gt;&lt;input type='text' name='hoten'&gt;&lt;input type='submit' value='Gửi'&gt;&lt;/form&gt;",
+        "&lt;form&gt;&lt;textbox&gt;&lt;/textbox&gt;&lt;submit/&gt;&lt;/form&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-07",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Kiểu type nào của thẻ &lt;input&gt; là phù hợp nhất để nhập số điện thoại trên các thiết bị di động (hiển thị bàn phím số)?",
+      "exp": "type='tel' tối ưu hóa giao diện bàn phím nhập số điện thoại trên điện thoại thông minh.",
+      "options": [
+        "type='number'",
+        "type='text'",
+        "type='tel'",
+        "type='phone'"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-08",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Một trang web cần tiếp nhận ý kiến đóng góp dài của độc giả. Phần tử HTML nào phù hợp nhất?",
+      "exp": "&lt;textarea&gt; là phần tử chuyên dụng cho văn bản dài nhiều dòng.",
+      "options": [
+        "&lt;input type='text'&gt;",
+        "&lt;textarea&gt;",
+        "&lt;input type='comment'&gt;",
+        "&lt;input type='longtext'&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-09",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Một biểu mẫu đăng ký học phần cần cho phép học sinh có thể chọn nhiều môn học cùng lúc. Phần tử nào sau đây là phù hợp?",
+      "exp": "Hộp kiểm (checkbox) cho phép người dùng chọn 0, 1 hoặc nhiều tùy chọn đồng thời.",
+      "options": [
+        "&lt;input type='checkbox'&gt; (Hộp kiểm)",
+        "&lt;input type='radio'&gt;",
+        "&lt;select&gt;",
+        "&lt;input type='text'&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-10",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong biểu mẫu đăng nhập, để ẩn các ký tự mật khẩu tránh bị người xung quanh nhìn lén, ta dùng kiểu input nào?",
+      "exp": "type='password' che dấu các ký tự thành ký hiệu ẩn bảo mật.",
+      "options": [
+        "type='secret'",
+        "type='password'",
+        "type='secure'",
+        "type='hidden'"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-11",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Một biểu mẫu yêu cầu học sinh chỉ được chọn duy nhất một trong ba môn thi: Toán, Văn hoặc Anh. Cách khai báo nào sau đây là ĐÚNG?",
+      "exp": "Các nút chọn radio muốn tạo thành một nhóm chọn 1 (mutually exclusive) thì bắt buộc phải có cùng giá trị thuộc tính name.",
+      "options": [
+        "&lt;input type='checkbox' name='monthi'&gt;",
+        "&lt;input type='radio' id='toan'&gt; &lt;input type='radio' id='van'&gt; &lt;input type='radio' id='anh'&gt; (không có name)",
+        "&lt;input type='radio' name='monthi' value='Toan'&gt; Toán &lt;input type='radio' name='monthi' value='Van'&gt; Văn &lt;input type='radio' name='monthi' value='Anh'&gt; Anh",
+        "&lt;select multiple&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-12",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào sau đây được dùng để tạo ô nhập văn bản ngắn một dòng?",
+      "exp": "&lt;input type='text'&gt; tạo ô văn bản một dòng tiêu chuẩn.",
+      "options": [
+        "&lt;textarea&gt;",
+        "&lt;input type='text'&gt;",
+        "&lt;p contenteditable&gt;",
+        "&lt;textbox&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-13",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Kiểu type nào của thẻ &lt;input&gt; hỗ trợ trình duyệt tự động kiểm tra định dạng email hợp lệ (có chứa ký tự @ và tên miền)?",
+      "exp": "type='email' cung cấp tính năng kiểm tra tính hợp lệ của địa chỉ thư điện tử (form validation).",
+      "options": [
+        "type='mail'",
+        "type='email'",
+        "type='text'",
+        "type='account'"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-14",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thẻ HTML nào sau đây được sử dụng để gán nhãn mô tả cho các ô nhập liệu giúp tăng tính tiện dụng và hỗ trợ nhấp chuột chọn ô?",
+      "exp": "Thẻ &lt;label&gt; liên kết với ô nhập qua thuộc tính for='id_o_nhap' giúp người dùng nhấp vào chữ thì con trỏ tự nhảy vào ô.",
+      "options": [
+        "&lt;label&gt;",
+        "&lt;caption&gt;",
+        "&lt;legend&gt;",
+        "&lt;title&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-15",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Trong biểu mẫu khảo sát sở thích, để người dùng chọn nhiều mục cùng lúc, ta dùng phần tử nào?",
+      "exp": "Checkbox dùng cho bài toán chọn nhiều tùy chọn.",
+      "options": [
+        "&lt;input type='checkbox'&gt;",
+        "&lt;input type='radio'&gt;",
+        "&lt;input type='button'&gt;",
+        "&lt;input type='text'&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d1-16",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Trong biểu mẫu đăng ký, để người dùng nhập địa chỉ website cá nhân, kiểu type nào giúp trình duyệt kiểm tra cú pháp URL?",
+      "exp": "type='url' yêu cầu chuỗi nhập vào phải đúng định dạng liên kết mạng (http/https).",
+      "options": [
+        "type='url'",
+        "type='link'",
+        "type='text'",
+        "type='web'"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d2-01",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Website nhà trường tạo biểu mẫu thu thập ý kiến học sinh bằng mã: &lt;form&gt;&lt;p&gt;Góp ý:&lt;/p&gt;&lt;textarea name='feedback'&gt;&lt;/textarea&gt;&lt;input type='submit' value='Gửi ý kiến'&gt;&lt;/form&gt;:",
+      "exp": "Thẻ &lt;form&gt; là bắt buộc để thu thập và đóng gói dữ liệu gửi lên máy chủ qua HTTP GET/POST.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;textarea&gt; cho phép học sinh nhập nội dung góp ý dài nhiều dòng.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Biểu mẫu có thể tự động gửi dữ liệu lên máy chủ mà không cần bất kỳ thao tác nào từ người dùng.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể đổi dòng chữ hiển thị trên nút gửi bằng cách thay đổi giá trị thuộc tính value của &lt;input type='submit'&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Nếu xóa bỏ cặp thẻ &lt;form&gt;...&lt;/form&gt;, nút submit vẫn có thể đóng gói và gửi dữ liệu lên máy chủ bình thường.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d2-02",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Biểu mẫu đăng nhập học tập trực tuyến: &lt;form&gt;&lt;label&gt;Tài khoản&lt;/label&gt;&lt;input type='text' name='user'&gt;&lt;label&gt;Mật khẩu&lt;/label&gt;&lt;input type='password' name='pass'&gt;&lt;input type='submit' value='Đăng nhập'&gt;&lt;/form&gt;:",
+      "exp": "type='button' không có hành động mặc định gửi dữ liệu (chỉ có type='submit' mới gửi form).",
+      "statements": [
+        {
+          "text": "Thẻ &lt;input type='password'&gt; hiển thị ký tự dưới dạng dấu chấm để bảo vệ tính bí mật của mật khẩu.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Các thẻ input bắt buộc phải có thuộc tính name để máy chủ phân biệt và trích xuất dữ liệu khi gửi đi.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể sử dụng thẻ &lt;button type='submit'&gt;Đăng nhập&lt;/button&gt; thay thế cho &lt;input type='submit'&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Nếu đổi nút gửi thành &lt;input type='button'&gt;, biểu mẫu vẫn sẽ tự động gửi dữ liệu lên máy chủ khi nhấp chuột.",
+          "ans": false,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d2-03",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Thiết kế phần chọn duy nhất một trong ba môn học Toán, Văn, Anh trực tuyến:",
+      "exp": "Checkbox cho phép chọn nhiều ô độc lập; thuộc tính multiple trên select cho phép chọn nhiều mục, đi ngược yêu cầu chỉ chọn 1.",
+      "statements": [
+        {
+          "text": "Sử dụng nhóm các thẻ &lt;input type='radio' name='mon'&gt; là giải pháp chuẩn mực để chỉ cho phép chọn 1.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nếu thay bằng checkbox, trình duyệt sẽ tự động giới hạn chỉ cho phép người dùng nhấp chọn tối đa 1 ô.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đặt giá trị thuộc tính name giống nhau giữa các nút radio giúp gom chúng thành một nhóm chọn duy nhất.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Sử dụng &lt;select multiple&gt; là phù hợp hơn radio cho yêu cầu bắt buộc chỉ được chọn đúng 1 môn.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b9-d2-04",
+      "lessonId": "tin12-bai-09",
+      "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Biểu mẫu đăng ký bản tin: &lt;form&gt;&lt;input type='text' name='hoten' required&gt;&lt;input type='email' name='email' required&gt;&lt;input type='checkbox' name='dongy'&gt; Đồng ý&lt;input type='submit' value='Gửi'&gt;&lt;/form&gt;:",
+      "exp": "Bỏ required thì trường rỗng được phép gửi qua; &lt;button type=\"submit\"&gt; tương đương &lt;input type=\"submit\"&gt;.",
+      "statements": [
+        {
+          "text": "Cả hai trường Họ tên và Email đều bắt buộc phải nhập dữ liệu trước khi gửi nhờ thuộc tính required.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nếu người dùng không tích chọn ô 'Đồng ý', dữ liệu biểu mẫu vẫn có thể gửi đi thành công vì ô này không có required.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu xóa thuộc tính required, trình duyệt vẫn tự động chặn không cho gửi nếu người dùng để trống ô email.",
+          "ans": false,
+          "level": "van-dung"
+        },
+        {
+          "text": "Có thể thay thế &lt;input type='submit' value='Gửi'&gt; bằng &lt;button type='submit'&gt;Gửi&lt;/button&gt; hoàn toàn tương đương.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

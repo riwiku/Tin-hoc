@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b7-d1-01",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khái niệm Siêu văn bản (Hypertext) được định nghĩa chuẩn xác nhất là gì?",
+      "exp": "Siêu văn bản là văn bản tích hợp đa phương tiện (chữ, hình ảnh, âm thanh) và chứa các siêu liên kết cho phép điều hướng phi tuyến tính.",
+      "options": [
+        "Là văn bản chứa các siêu liên kết (hyperlink) trỏ tới các tài liệu siêu văn bản khác",
+        "Là văn bản chỉ chứa hình ảnh và âm thanh không có liên kết",
+        "Là văn bản có thể tích hợp đa phương tiện và chứa các siêu liên kết",
+        "Là văn bản in trên giấy đặc biệt"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-02",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML nào sau đây được sử dụng để tạo một siêu liên kết?",
+      "exp": "Thẻ &lt;a&gt; (Anchor) dùng để tạo siêu liên kết trên trang web.",
+      "options": [
+        "&lt;b&gt;",
+        "&lt;i&gt;",
+        "&lt;a&gt; (Anchor)",
+        "&lt;link&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-03",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để tạo một liên kết trỏ đến một tệp hình ảnh, ta chỉ định đường dẫn URL vào thuộc tính nào của thẻ &lt;a&gt;?",
+      "exp": "Thẻ &lt;a&gt; luôn luôn dùng thuộc tính href để chỉ định địa chỉ đích (đối với ảnh, trang web hay tài liệu).",
+      "options": [
+        "src",
+        "img",
+        "href (Hypertext Reference)",
+        "alt"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-04",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để mở trang web liên kết trong một cửa sổ hoặc tab trình duyệt mới, ta sử dụng giá trị thuộc tính nào của thẻ &lt;a&gt;?",
+      "exp": "Thuộc tính target='_blank' mở trang liên kết trong một tab hoặc cửa sổ mới.",
+      "options": [
+        "target='_blank'",
+        "href='_blank'",
+        "rel='_blank'",
+        "window='_blank'"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-05",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính cốt lõi nào của thẻ &lt;a&gt; dùng để xác định địa chỉ đường dẫn của tài nguyên liên kết?",
+      "exp": "href (Hypertext Reference) là thuộc tính bắt buộc để liên kết có thể hoạt động.",
+      "options": [
+        "src",
+        "href",
+        "link",
+        "target"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-06",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thuộc tính HTML nào được sử dụng để tạo mã định danh duy nhất cho một phần tử, giúp liên kết neo đến vị trí cụ thể trong trang?",
+      "exp": "Thuộc tính id gán tên định danh duy nhất cho phần tử để tạo liên kết nội bộ trang (Bookmark link).",
+      "options": [
+        "class",
+        "div",
+        "id (Identifier)",
+        "section"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-07",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Khái niệm 'Liên kết nội bộ trang' (Internal link / Bookmark link) là gì?",
+      "exp": "Liên kết nội bộ trang cho phép người dùng nhấp chuột để cuộn nhanh đến một đề mục hoặc vị trí có id tương ứng trên trang hiện tại.",
+      "options": [
+        "Liên kết trỏ tới một website khác trên Internet",
+        "Liên kết di chuyển đến một vị trí hoặc phần tử cụ thể trong cùng một trang web",
+        "Liên kết nội bộ mạng LAN",
+        "Liên kết giữa hai máy chủ"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-08",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Cấu trúc cú pháp tổng quát của thẻ tạo siêu liên kết &lt;a&gt; có dạng:",
+      "exp": "Cấu trúc chuẩn: &lt;a href='URL'&gt;Văn bản hoặc hình ảnh làm mỏ neo&lt;/a&gt;.",
+      "options": [
+        "&lt;a href='URL'&gt;Nội dung hiển thị",
+        "&lt;a href='URL'&gt;Nội dung hiển thị đặt liên kết&lt;/a&gt;",
+        "&lt;a ='URL'&gt;Nội dung&lt;/a&gt;",
+        "&lt;a URL&gt;Nội dung&lt;/a&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-09",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Đường dẫn tương đối (Relative URL) là gì?",
+      "exp": "Đường dẫn tương đối xác định vị trí tương đối giữa các tệp trong cùng website, thuận tiện khi di chuyển toàn bộ website sang máy chủ khác.",
+      "options": [
+        "Đường dẫn đầy đủ chứa cả giao thức http/https và tên miền",
+        "Đường dẫn chỉ ra vị trí của tệp tin đích so với vị trí của tệp web hiện thời trong cùng cây thư mục",
+        "Địa chỉ IP của máy chủ",
+        "Đường dẫn ảo"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-10",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Để tạo liên kết trỏ tới một website khác trên Internet toàn cầu, ta bắt buộc phải sử dụng loại đường dẫn nào?",
+      "exp": "Liên kết ngoài bắt buộc dùng đường dẫn tuyệt đối đầy đủ giao thức và tên miền.",
+      "options": [
+        "Đường dẫn tuyệt đối (Absolute URL chứa đầy đủ giao thức http:// hoặc https:// và tên miền)",
+        "Đường dẫn tương đối",
+        "Đường dẫn ảo",
+        "Đường dẫn thư mục con"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-11",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Thẻ nào sau đây được sử dụng để nhúng một siêu liên kết văn bản cho người dùng nhấp chuột?",
+      "exp": "Thẻ &lt;a&gt; dùng để tạo liên kết cho người dùng nhấp chuột; thẻ &lt;link&gt; nằm trong &lt;head&gt; dùng để nạp tệp CSS.",
+      "options": [
+        "&lt;a&gt;",
+        "&lt;link&gt;",
+        "&lt;href&gt;",
+        "&lt;url&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-12",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Cụm nào sau đây KHÔNG PHẢI là một địa chỉ liên kết URL hợp lệ đặt trong thuộc tính href?",
+      "exp": "'img://' không phải là một giao thức Internet chuẩn (chỉ có http, https, ftp, mailto...).",
+      "options": [
+        "http://fit.hnue.edu.vn/index.html",
+        "https://hnue.edu.vn/index.html",
+        "ftp://hnue.edu.vn/tailieu.zip",
+        "img://fit/index.html"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-13",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Khi nhấp chuột vào một siêu liên kết thông thường mà không khai báo thuộc tính target, theo mặc định trang web liên kết sẽ mở ở đâu?",
+      "exp": "Giá trị mặc định của thuộc tính target là '_self', mở ngay trong tab hiện thời.",
+      "options": [
+        "Mở ngay trong cửa sổ / tab trình duyệt hiện tại",
+        "Mở trong một cửa sổ mới",
+        "Mở trong tab mới bên phải",
+        "Tự động tải tệp về máy"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-14",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Liên kết ngoài (External link) được hiểu là:",
+      "exp": "Liên kết ngoài dẫn người dùng rời khỏi website hiện tại để sang một website khác.",
+      "options": [
+        "Liên kết từ một trang web tới một trang web khác thuộc tên miền khác trên Internet",
+        "Liên kết giữa hai thư mục trong cùng máy tính",
+        "Liên kết nội bộ trang",
+        "Liên kết đến chân trang"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-15",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Trong đường dẫn tương đối, ký hiệu nào được sử dụng để chỉ định nhảy lên thư mục cha (mức trên)?",
+      "exp": "Ký hiệu '../' biểu thị chuyển lên thư mục cha một cấp; './' biểu thị thư mục hiện hành.",
+      "options": [
+        "'..'",
+        "'../'",
+        "'./'",
+        "'/../'"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-16",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML nào sau đây là ĐÚNG khi dùng để tạo liên kết tới trang tìm kiếm Google?",
+      "exp": "Thuộc tính chỉ định đích của thẻ &lt;a&gt; là href.",
+      "options": [
+        "&lt;a url='https://www.google.com'&gt;Google&lt;/a&gt;",
+        "&lt;a href='https://www.google.com'&gt;Google&lt;/a&gt;",
+        "&lt;a link='https://www.google.com'&gt;Google&lt;/a&gt;",
+        "&lt;a target='https://www.google.com'&gt;Google&lt;/a&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-17",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML dùng để tạo liên kết từ trang homepage.html tới trang product.html nằm cùng cấp trong thư mục là:",
+      "exp": "Tệp cùng cấp trong cùng thư mục chỉ cần ghi tên tệp trong thuộc tính href.",
+      "options": [
+        "&lt;a href='product.html'&gt;Danh sách sản phẩm&lt;/a&gt;",
+        "&lt;a url='product.html'&gt;Danh sách sản phẩm&lt;/a&gt;",
+        "&lt;a link='product.html'&gt;Danh sách sản phẩm&lt;/a&gt;",
+        "&lt;a src='product.html'&gt;Danh sách sản phẩm&lt;/a&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-18",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Khi tạo liên kết neo tới một vị trí cụ thể trong cùng trang web, thuộc tính cần đặt tại vị trí đích được liên kết tới là:",
+      "exp": "Vị trí đích cần có thuộc tính id='tên_mục_tiêu', thẻ liên kết gọi bằng href='#tên_mục_tiêu'.",
+      "options": [
+        "src",
+        "target",
+        "class",
+        "id"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-19",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Đoạn mã HTML nào dùng để tạo liên kết bằng hình ảnh (nhấp vào ảnh tháp Eiffel để mở trang info.html)?",
+      "exp": "Đặt thẻ &lt;img&gt; bên trong cặp thẻ &lt;a&gt;...&lt;/a&gt; để biến hình ảnh thành mỏ neo liên kết.",
+      "options": [
+        "&lt;a href='info.html' src='images/eiffel.jpg'&gt;&lt;/a&gt;",
+        "&lt;img src='images/eiffel.jpg'&gt;&lt;a href='info.html'&gt;&lt;/a&gt;",
+        "&lt;a href='info.html'&gt;&lt;img src='images/eiffel.jpg' alt='Tháp Eiffel'&gt;&lt;/a&gt;",
+        "&lt;a src='info.html'&gt;&lt;img href='images/eiffel.jpg'&gt;&lt;/a&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d1-20",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Trong HTML, để tạo liên kết nội bộ cuộn xuống phần chân trang có id là 'footer', cú pháp đúng là gì?",
+      "exp": "Dấu thăng (#) đi kèm tên id đại diện cho liên kết neo nội bộ trang.",
+      "options": [
+        "&lt;a href='#footer'&gt;Về chân trang&lt;/a&gt;",
+        "&lt;a link='footer'&gt;Về chân trang&lt;/a&gt;",
+        "&lt;a id='footer'&gt;Về chân trang&lt;/a&gt;",
+        "&lt;a href='footer'&gt;Về chân trang&lt;/a&gt;"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-01",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Khái niệm về siêu văn bản và các loại đường dẫn liên kết:",
+      "exp": "Siêu văn bản chứa siêu liên kết; đường dẫn tương đối không cần giao thức và tên miền.",
+      "statements": [
+        {
+          "text": "Siêu văn bản là văn bản thuần túy và hoàn toàn không thể chứa liên kết tới tài liệu khác.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đường dẫn tương đối trong HTML bắt buộc phải chỉ định giao thức http/https và tên miền đầy đủ.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đường dẫn tương đối được sử dụng hiệu quả khi liên kết các tài liệu trong cùng một website.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;a&gt; kết hợp thuộc tính href là công cụ chuẩn mực để tạo liên kết trong HTML.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-02",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Phân biệt các kiểu liên kết và cú pháp định danh trong trang web:",
+      "exp": "Liên kết ngoài dùng đường dẫn tuyệt đối; liên kết cùng trang chỉ cần dùng dấu thăng # kèm tên id.",
+      "statements": [
+        {
+          "text": "Liên kết ngoài trỏ tới website khác trên Internet thường sử dụng đường dẫn tương đối.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Liên kết giữa các trang nội bộ của cùng một website nên sử dụng đường dẫn tương đối để dễ bảo trì.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để liên kết tới một vị trí khác trong cùng trang web, bắt buộc phải dùng đường dẫn tuyệt đối kèm tên miền.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Cú pháp: &lt;a href='#CLBTT'&gt;Xem lịch&lt;/a&gt; sẽ cuộn tới phần tử có id='CLBTT' trong cùng trang.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-03",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Xác định tính chất tuyệt đối hay tương đối của các đường dẫn sau:",
+      "exp": "Đường dẫn tuyệt đối bắt đầu bằng giao thức (http/https) và tên miền; đường dẫn tương đối bắt đầu bằng tên thư mục hoặc tệp.",
+      "statements": [
+        {
+          "text": "Đường dẫn 'html/lien_ket.html' là một đường dẫn tuyệt đối.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đường dẫn 'http://google.com' là một đường dẫn tuyệt đối.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đường dẫn 'https://mail.google.com/mail' là một đường dẫn tương đối.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Đường dẫn 'BT/bai_tap_1.html' là một đường dẫn tương đối.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-04",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Cho đoạn mã: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;THPT NBK&lt;/title&gt;&lt;meta charset='UTF-8'&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;Giới thiệu&lt;/h1&gt;&lt;p&gt;Trường &lt;b&gt;THPT NBK&lt;/b&gt; tại &lt;i&gt;Vĩnh Long&lt;/i&gt;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;:",
+      "exp": "&lt;meta&gt; là thẻ đơn; tiêu đề trang trên tab trình duyệt là 'THPT NBK'.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;meta&gt; bị lỗi cú pháp do thiếu thẻ đóng &lt;/meta&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cần phải đổi chỗ thẻ &lt;title&gt; xuống dưới &lt;meta&gt; thì trang mới hiển thị được.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Trang web có tiêu đề hiển thị trên thanh tiêu đề là 'Giới thiệu'.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Cụm 'THPT NBK' được in đậm và 'Vĩnh Long' được in nghiêng.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-05",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Quan sát đoạn mã bảng kết hợp liên kết và ảnh: &lt;table&gt;&lt;tr&gt;&lt;td colspan='2'&gt;&lt;b&gt;MENU&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;ul&gt;&lt;li&gt;Món 1&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;td&gt;&lt;img src='menu.jpg' alt='Thực đơn'&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;:",
+      "exp": "Hàng 1 đã gộp 2 cột bằng colspan=\"2\" nên không thêm &lt;td&gt; nữa; &lt;ul&gt; là danh sách không thứ tự.",
+      "statements": [
+        {
+          "text": "Nếu thẻ &lt;img&gt; dùng thuộc tính href thay vì src là sai cú pháp.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cần bổ sung thêm một thẻ &lt;td&gt; nữa cho dòng 1 thì bảng mới hợp lệ.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Danh sách &lt;ul&gt; bên trong ô là danh sách có thứ tự đánh số 1, 2, 3.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Bảng hiển thị cấu trúc 2 hàng, hàng 1 gộp 2 cột, hàng 2 gồm 2 ô riêng biệt.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-06",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đoạn mã: &lt;a href='https://vi.hotels.com'&gt;Đà Nẵng&lt;/a&gt;&lt;a href='bai_tap.html'&gt;Bài 2&lt;/a&gt;&lt;a href='baitap.html'&gt;&lt;img src='sun.png' alt='Mặt trời'&gt;&lt;/a&gt;:",
+      "exp": "&lt;img&gt; là thẻ đơn tự đóng (void element), không có thẻ đóng &lt;/img&gt;; thẻ &lt;a&gt; bọc ngoài &lt;img&gt; để tạo liên kết ảnh.",
+      "statements": [
+        {
+          "text": "Đoạn mã sử dụng thẻ &lt;a&gt; để tạo liên kết đến một website khác và một tệp trong cùng thư mục.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;a&gt; không thể sử dụng để tạo liên kết cho một hình ảnh.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;img&gt; là thẻ đôi bắt buộc phải có thẻ đóng &lt;/img&gt;.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Hình ảnh 'sun.png' được lồng trong thẻ &lt;a&gt; để đóng vai trò là một siêu liên kết hình ảnh.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-07",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Thiết kế bảng hiển thị cấu hình máy tính và liên kết xem chi tiết:",
+      "exp": "Chuẩn HTML5 thay thẻ &lt;center&gt; đã lỗi thời bằng CSS text-align: center;.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;th&gt; được sử dụng để tạo ô tiêu đề cột in đậm tự động.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Bảng gồm 2 thẻ &lt;tr&gt;, mỗi thẻ chứa 4 thẻ &lt;td&gt; sẽ tạo ra bảng có 2 hàng và 4 cột.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Mã tạo liên kết căn giữa: &lt;p style='text-align:center;'&gt;&lt;a href='chitiet.html'&gt;Xem chi tiết&lt;/a&gt;&lt;/p&gt; là chuẩn HTML5.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Màu nền của hàng có thể thiết lập bằng thuộc tính style='background-color:#F0F0F0;' trong thẻ &lt;tr&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-08",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Xây dựng phần chân trang (Footer) chứa liên kết mạng xã hội cho website:",
+      "exp": "Chiều cao footer phụ thuộc nội dung, không có giới hạn 10%.",
+      "statements": [
+        {
+          "text": "Phần chân trang thường chứa thông tin bản quyền, địa chỉ liên hệ và liên kết mạng xã hội.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nội dung chân trang thường được thiết kế xuất hiện đồng bộ ở tất cả các trang của website.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Chiều cao của phần chân trang bị giới hạn tuyệt đối không được vượt quá 10% chiều cao trang web.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Các biểu tượng mạng xã hội có thể là hình ảnh riêng được bọc trong thẻ &lt;a&gt; để tạo liên kết ra trang ngoài.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-09",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Xây dựng website bán hàng trực tuyến hỗ trợ dự án thiện nguyện:",
+      "exp": "Các nền tảng web hiện đại đều hỗ trợ tạo biểu mẫu &lt;form&gt; đặt hàng trực tuyến cùng đầu trang và trình chiếu ảnh.",
+      "statements": [
+        {
+          "text": "Các nền tảng làm web hiện đại không cho phép tạo các biểu mẫu đặt hàng trực tuyến.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đầu trang bắt buộc phải có đủ logo, khẩu hiệu và thanh điều hướng chính.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Có thể sử dụng thư viện trình chiếu hình ảnh (Slider/Carousel) để luân phiên thay đổi ảnh dự án sau mỗi 3 giây.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Tại trang đặt hàng, sử dụng biểu mẫu &lt;form&gt; gồm các ô nhập liệu họ tên, số điện thoại và hộp kiểm (checkbox).",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b7-d2-10",
+      "lessonId": "tin12-bai-07",
+      "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Thiết kế website kỷ niệm ngày thành lập trường học:",
+      "exp": "Thẻ &lt;iframe&gt; nhúng video YouTube; thẻ &lt;a&gt; với thuộc tính download tạo liên kết tải tệp PDF.",
+      "statements": [
+        {
+          "text": "Có thể đưa poster hình ảnh và biểu trưng kỷ niệm vào trang chủ.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Poster nên được xử lý bằng phần mềm đồ họa trước khi chèn vào trang web.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Video kỷ niệm tải lên YouTube có thể nhúng trực tiếp vào trang web qua thẻ &lt;iframe&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể dùng thẻ &lt;a href='kehoach.pdf' download&gt; để tạo liên kết cho phép người dùng xem và tải tệp kế hoạch PDF.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

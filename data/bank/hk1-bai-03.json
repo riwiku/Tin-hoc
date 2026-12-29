@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b3-d1-01",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Mạng xã hội được sử dụng phổ biến hàng đầu tại Việt Nam hiện nay để kết nối và chia sẻ thông tin là:",
+      "exp": "Facebook, Zalo là các mạng xã hội có thị phần người dùng lớn nhất tại Việt Nam hiện nay.",
+      "options": [
+        "Whatsapp",
+        "Viber",
+        "Facebook",
+        "Telegram"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-02",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khái niệm nào dùng để chỉ việc kiểm tra, thẩm tra độ tin cậy để nhận diện thông tin không chính xác hoặc giả mạo trên mạng?",
+      "exp": "Xác thực thông tin là kỹ năng số thiết yếu để đối chiếu nguồn tin từ các cơ quan báo chí chính thống trước khi tin tưởng hoặc chia sẻ.",
+      "options": [
+        "Phân tích dữ liệu lớn",
+        "Cập nhật dữ liệu",
+        "Xác thực thông tin (Fact-checking)",
+        "Sáng tạo nội dung"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-03",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Hành vi nào sau đây là KHÔNG phù hợp với văn hóa giao tiếp trên không gian mạng?",
+      "exp": "Gửi tin nhắn lăng mạ, xúc phạm là hành vi bạo lực mạng (Cyberbullying), vi phạm pháp luật và đạo đức mạng.",
+      "options": [
+        "Lắng nghe và tôn trọng quan điểm khác biệt của người khác",
+        "Gửi tin nhắn đe dọa, xúc phạm hoặc bôi nhọ người khác",
+        "Chia sẻ các thông tin hữu ích và tích cực",
+        "Tôn trọng quyền riêng tư và dữ liệu cá nhân"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-04",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Hành vi nào là KHÔNG phù hợp khi tham gia bình luận trên diễn đàn hoặc nhóm mạng xã hội?",
+      "exp": "Công kích cá nhân (Ad Hominem) phá vỡ môi trường giao tiếp văn minh, lành mạnh.",
+      "options": [
+        "Tôn trọng người điều hành và các thành viên khác",
+        "Đóng góp ý kiến mang tính xây dựng",
+        "Sử dụng lời lẽ thô tục, công kích cá nhân khi bất đồng quan điểm",
+        "Tranh luận lịch sự dựa trên luận cứ rõ ràng"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-05",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Phần mềm chuyên dụng nào dưới đây giúp người dùng tạo, lưu trữ và bảo vệ các mật khẩu mạnh một cách an toàn?",
+      "exp": "Password Manager (như Bitwarden, 1Password) mã hóa dữ liệu mật khẩu an toàn, phòng chống đánh cắp thông tin tài khoản.",
+      "options": [
+        "Trình duyệt Google Chrome đơn thuần",
+        "Trình quản lý mật khẩu (Password Manager)",
+        "Phần mềm Adobe Acrobat Reader",
+        "Bộ ứng dụng văn phòng Microsoft Office"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-06",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để duy trì sự lịch sự và tôn trọng người khác khi nhắn tin hoặc gửi email, bạn nên làm gì?",
+      "exp": "Nguyên tắc giao tiếp mạng: Hãy đọc lại và suy nghĩ trước khi gửi tin nhắn để tránh hiểu lầm đáng tiếc.",
+      "options": [
+        "Tham gia ngay vào các cuộc khẩu chiến tranh cãi gay gắt",
+        "Phớt lờ cảm xúc và hoàn cảnh của đối phương",
+        "Đọc kỹ nội dung, cân nhắc ngữ điệu và cảm xúc trước khi bấm gửi",
+        "Sử dụng phím Caps Lock viết hoa toàn bộ nội dung"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-07",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi gửi tin nhắn trên các nền tảng trao đổi công việc học tập, điều gì sau đây là quan trọng nhất?",
+      "exp": "Giao tiếp số hiệu quả đòi hỏi sự rõ ràng, súc tích và tôn trọng thời gian của người nhận.",
+      "options": [
+        "Chèn thật nhiều biểu tượng cảm xúc nhấp nháy",
+        "Dùng từ ngữ viết tắt tiếng lóng khó hiểu",
+        "Soạn tin nhắn quá dài không có trọng tâm",
+        "Truyền tải thông điệp ngắn gọn, rõ ràng, chính xác và đúng mục đích"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-08",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi giao tiếp trong nhóm trực tuyến, hành động nào thể hiện tính nhân văn sâu sắc?",
+      "exp": "Tính nhân văn trên mạng thể hiện ở sự bao dung, lắng nghe và sẵn sàng hỗ trợ bạn học.",
+      "options": [
+        "Sử dụng ngôn từ khiêu khích để gây chú ý",
+        "Lắng nghe công bằng, thấu hiểu và tôn trọng tất cả các thành viên",
+        "Áp đặt định kiến cá nhân lên tập thể",
+        "Lặng lẽ cô lập thành viên yếu thế"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-09",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Chức năng bảo mật cơ bản của Tường lửa (Firewall) trong hệ thống mạng là gì?",
+      "exp": "Tường lửa giám sát lưu lượng mạng đến và đi dựa trên các quy tắc bảo mật xác định.",
+      "options": [
+        "Tăng gấp đôi tốc độ đường truyền Internet",
+        "Kiểm soát luồng dữ liệu, ngăn chặn truy cập trái phép và bảo vệ hệ thống",
+        "Tự động cập nhật phần mềm diệt virus",
+        "Nén dữ liệu bộ nhớ"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-10",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi phát hiện một thông tin giật gân, nghi ngờ là tin giả trên mạng, hành vi chuẩn mực của học sinh là:",
+      "exp": "Không chia sẻ khi chưa kiểm chứng là trách nhiệm công dân số hàng đầu để giữ gìn không gian mạng sạch.",
+      "options": [
+        "Bấm nút chia sẻ ngay lập tức để bạn bè cùng hoang mang",
+        "Kiểm chứng nguồn tin từ các cơ quan báo chí chính thống, không lan truyền tin giả và báo cáo sai phạm",
+        "Bình luận kích động thêm",
+        "Gửi link vào các hội nhóm lớn"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-11",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Không gian mạng (Cyberspace) là môi trường được tạo ra nhờ sử dụng mạng máy tính, trong đó hệ thống nào được coi là không gian mạng lớn nhất?",
+      "exp": "Internet là mạng của các mạng máy tính toàn cầu, là không gian mạng rộng lớn nhất kết nối hàng tỷ người.",
+      "options": [
+        "Mạng Internet toàn cầu",
+        "Nền tảng Facebook",
+        "Mạng cục bộ LAN của trường học",
+        "Ứng dụng Zalo"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-12",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Hành động nào sau đây là chuẩn mực và lan tỏa năng lượng tích cực khi tham gia mạng xã hội?",
+      "exp": "Lan tỏa giá trị nhân văn và lối sống đẹp là trách nhiệm của mỗi cá nhân trong môi trường số.",
+      "options": [
+        "Đăng tải tin nhắn vu vơ làm phiền người khác liên tục",
+        "Chia sẻ câu chuyện về tấm gương người tốt việc tốt, tinh thần vượt khó học tập",
+        "Đăng bài ẩn ý bôi nhọ bạn bè khi có mâu thuẫn",
+        "Tự ý phát tán hình ảnh riêng tư của người khác"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-13",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Không gian mạng góp phần mở rộng kết nối xã hội và phát triển bản thân như thế nào?",
+      "exp": "Không gian mạng xóa nhòa khoảng cách địa lý, mở ra cơ hội hợp tác học tập và giao lưu tri thức toàn cầu.",
+      "options": [
+        "Giúp con người không cần phải gặp mặt trực tiếp ngoài đời thực nữa",
+        "Giúp mọi người vượt qua khoảng cách địa lý để hợp tác học tập, giao lưu văn hóa và chia sẻ tri thức",
+        "Giúp người dùng có thể thoải mái ẩn danh mạo danh người khác",
+        "Giúp thay thế hoàn toàn các trường học truyền thống"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-14",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Vì sao nói giao tiếp trên không gian mạng tiềm ẩn nhiều nguy cơ về bảo mật và quyền riêng tư?",
+      "exp": "Dữ liệu một khi đã đưa lên không gian mạng có thể bị rò rỉ, lưu trữ vĩnh viễn và bị các tác nhân xấu khai thác lừa đảo.",
+      "options": [
+        "Vì mạng Internet có thể bị đứt cáp bất cứ lúc nào",
+        "Vì dữ liệu số dễ bị sao chép, thu thập trái phép và phát tán với tốc độ chóng mặt khó thu hồi",
+        "Vì máy tính không có mật khẩu bảo vệ",
+        "Vì tin nhắn mạng không truyền tải được giọng nói"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-15",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Hành vi nào dưới đây thể hiện sự thấu hiểu và ứng xử nhân văn khi giao tiếp trực tuyến?",
+      "exp": "Sự đồng cảm và thấu cảm (Empathy) là cốt lõi của tính nhân văn trong không gian mạng.",
+      "options": [
+        "Cười nhạo khi thấy bạn mình đăng bài mắc lỗi sai chính tả",
+        "Tự ý chia sẻ bài tập của bạn cho người khác mà không xin phép",
+        "Đặt mình vào vị trí của người khác, lắng nghe và phản hồi lịch sự, mang tính xây dựng",
+        "Dùng từ ngữ thô thiển để thể hiện cái tôi cá tính"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-16",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Bộ Quy tắc ứng xử trên mạng xã hội do Bộ Thông tin và Truyền thông ban hành tháng 6/2021 hướng tới mục tiêu gì?",
+      "exp": "Bộ Quy tắc hướng tới xây dựng văn hóa mạng an toàn, lành mạnh cho người dùng tại Việt Nam.",
+      "options": [
+        "Cấm tuyệt đối người dân không được sử dụng mạng xã hội nước ngoài",
+        "Xây dựng chuẩn mực đạo đức, văn hóa ứng xử văn minh và tạo thói quen tích cực cho người dùng trên mạng",
+        "Bắt buộc mọi người dùng phải nộp phí sử dụng mạng",
+        "Thay thế toàn bộ hệ thống luật pháp hiện hành"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-17",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "thong-hieu",
+      "part": 1,
+      "q": "Tại sao việc mạo danh người khác hoặc lập tài khoản giả (clone) để công kích trên mạng là hành vi vi phạm đạo đức và pháp luật?",
+      "exp": "Mạo danh là hành vi lừa dối, gây tổn hại trực tiếp đến uy tín và danh dự nạn nhân.",
+      "options": [
+        "Vì làm tăng số lượng tài khoản của nhà mạng",
+        "Vì hành vi này xâm phạm danh dự, nhân phẩm của người bị mạo danh và phá hoại sự tin cậy trong cộng đồng",
+        "Vì khiến điện thoại bị hao pin nhanh hơn",
+        "Vì làm tắc nghẽn đường truyền cáp quang"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-18",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Khi bạn cùng lớp bị một nhóm đối tượng công kích, bắt nạt hội đồng trên mạng xã hội, hành động nhân văn và đúng đắn nhất của em là gì?",
+      "exp": "Hỗ trợ nạn nhân và báo cáo người có thẩm quyền là hành vi dũng cảm, thể hiện tính nhân văn và trách nhiệm công dân số.",
+      "options": [
+        "Tham gia hùa theo đám đông thả cảm xúc cười cợt",
+        "Im lặng bỏ qua vì không phải việc của mình",
+        "Nhắn tin động viên bạn, chụp lại bằng chứng và báo cáo ngay cho giáo viên chủ nhiệm hoặc phụ huynh để can thiệp",
+        "Dùng tài khoản ẩn danh để chửi bới lại nhóm bắt nạt"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-19",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Trong một buổi học trực tuyến qua Zoom/Meet, hành vi ứng xử nào sau đây là văn minh và tôn trọng tập thể lớp?",
+      "exp": "Tuân thủ quy tắc lớp học trực tuyến thể hiện sự tôn trọng thầy cô và không gian học tập chung.",
+      "options": [
+        "Tự ý bật micro nói chuyện riêng hoặc bật nhạc gây ồn lớp học",
+        "Mở camera nhưng không mặc trang phục lịch sự",
+        "Chủ động tắt micro khi giáo viên giảng bài, chỉ bật khi được mời phát biểu và sử dụng khung chat đúng mục đích học tập",
+        "Vẽ bậy lên màn hình chia sẻ của giáo viên"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d1-20",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung-cao",
+      "part": 1,
+      "q": "Khi vô tình truy cập vào một trang web có chứa nội dung độc hại, bạo lực hoặc khiêu dâm, ứng xử nào sau đây là đúng đắn và an toàn nhất?",
+      "exp": "Xử lý nhanh chóng, không tò mò lan truyền và phối hợp người lớn chặn lọc mã độc.",
+      "options": [
+        "Tiếp tục xem và gửi đường link cho các bạn cùng lớp xem",
+        "Đóng ngay tab trình duyệt, xóa lịch sử duyệt web và báo ngay cho cha mẹ/thầy cô để thiết lập chặn trang web độc hại",
+        "Điền thông tin cá nhân để tải nội dung về máy",
+        "Bấm vào các đường link quảng cáo trên trang web đó"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-01",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Trong nhóm học tập trực tuyến, bạn Đạt thường xuyên gửi link quảng cáo bán hàng không liên quan, làm gián đoạn thảo luận bài học. Cách xử lý phù hợp của thành viên nhóm:",
+      "exp": "Im lặng là dung túng sai sót, sỉ nhục người khác vi phạm đạo đức mạng; nhắc nhở riêng tôn trọng bạn và báo quản trị viên nếu tái phạm.",
+      "statements": [
+        {
+          "text": "Bỏ qua im lặng vì không muốn tranh cãi, mặc kệ nhóm học tập bị làm phiền.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dùng lời lẽ gay gắt, thô tục sỉ nhục công khai để bạn ấy xấu hổ mà ngừng.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nhắn tin riêng nhắc nhở bạn Đạt nhẹ nhàng và nêu rõ quy định nhóm chỉ chia sẻ nội dung học tập.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Báo cáo cho trưởng nhóm hoặc giáo viên quản trị nếu bạn vẫn tiếp tục vi phạm quy chế nhóm.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-02",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Một tài khoản lạ trên mạng xã hội có hình đại diện người nổi tiếng gửi tin nhắn làm quen, hỏi thăm tên trường lớp, địa chỉ nhà riêng và số điện thoại của em:",
+      "exp": "Ảnh đại diện người nổi tiếng dễ bị mạo danh để dụ dỗ học sinh; tuyệt đối bảo mật thông tin cá nhân và báo người lớn khi bị làm phiền.",
+      "statements": [
+        {
+          "text": "Đồng ý kết bạn ngay lập tức vì tài khoản có ảnh đại diện người nổi tiếng.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Cung cấp ngay địa chỉ nhà và số điện thoại cá nhân vì người đó nhắn tin rất vui vẻ.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Tuyệt đối không chia sẻ thông tin cá nhân nhạy cảm cho người lạ trên mạng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Báo ngay cho cha mẹ, người lớn đáng tin cậy nếu đối tượng tiếp tục gạ gẫm, làm phiền.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-03",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Về nguyên tắc vàng trong ứng xử số: \"Hãy đối xử với người khác trên mạng theo cách mà bạn muốn được đối xử\":",
+      "exp": "Ứng xử nhân văn xuất phát từ sự tôn trọng và thấu cảm, không vì mục đích trục lợi lượt tương tác ảo.",
+      "statements": [
+        {
+          "text": "Mục đích chính của nguyên tắc này là để bài viết của mình nhận được thật nhiều lượt \"thích\" (like).",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thực hiện nguyên tắc này để mọi người bắt buộc phải tặng quà và khen ngợi mình.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Đây là nguyên tắc đạo đức phổ quát nhằm kiến tạo sự tôn trọng, thấu cảm và nhân văn trong giao tiếp xã hội.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Tuân thủ nguyên tắc này giúp xây dựng cộng đồng số văn minh, lành mạnh và đẩy lùi bạo lực ngôn từ.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-04",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Bàn luận về phương thức giao tiếp trên không gian mạng trong kỷ nguyên chuyển đổi số:",
+      "exp": "Giao tiếp mạng đa phương tiện mọi lúc mọi nơi nhưng dễ thiếu sắc thái cảm xúc; không gửi thư rác là biểu hiện tôn trọng chuẩn mực.",
+      "statements": [
+        {
+          "text": "Không gian mạng chỉ cho phép giao tiếp bằng văn bản chữ viết, không hỗ trợ hình ảnh và video.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Giao tiếp trực tuyến cho phép con người kết nối mọi lúc, mọi nơi, miễn là có thiết bị kết nối mạng.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Giao tiếp qua tin nhắn thuần túy có thể gặp hạn chế trong truyền đạt sắc thái cảm xúc, dễ gây hiểu lầm.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Không gửi thư rác hay quảng cáo rác vào cuộc trao đổi là biểu hiện của sự tôn trọng thời gian của người khác.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-05",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Về những ưu điểm và thách thức trong việc giao tiếp trên không gian mạng:",
+      "exp": "Giao tiếp mạng kết nối xuyên biên giới và tiết kiệm chi phí nhưng luôn tiềm ẩn nguy cơ rò rỉ dữ liệu và cô lập nếu lạm dụng.",
+      "statements": [
+        {
+          "text": "Không gian mạng là môi trường cho phép con người kết nối xuyên biên giới mà không cần hiện diện vật lý.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Ưu điểm của giao tiếp mạng là tiết kiệm chi phí, nhưng nếu lạm dụng có thể dẫn đến sự cô lập và suy giảm kỹ năng giao tiếp thực tế.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trong không gian mạng, thông tin luôn được bảo mật tuyệt đối 100% và không bao giờ có nguy cơ lộ lọt dữ liệu.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Mạng xã hội là kênh hữu hiệu để quảng bá hình ảnh tích cực, xây dựng thương hiệu cá nhân nếu biết khai thác đúng đắn.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-06",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Quy định pháp luật và văn hóa ứng xử nhân văn trên không gian mạng:",
+      "exp": "Lăng mạ người khác và phát tán tin chưa kiểm chứng vi phạm Luật An ninh mạng và chuẩn mực văn hóa số.",
+      "statements": [
+        {
+          "text": "Sử dụng lời lẽ thô tục lăng mạ người khác được coi là quyền tự do ngôn luận hợp pháp trên mạng xã hội.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Tính nhân văn thể hiện ở việc hỗ trợ người khác, chia sẻ thông tin học tập bổ ích và giúp đỡ hoàn cảnh khó khăn.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Khi phát hiện một thông tin gây sốc chưa rõ nguồn gốc, cách ứng xử đúng là chia sẻ ngay lên trang cá nhân để cảnh báo.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Học sinh cần chủ động tìm hiểu và thực hiện nghiêm túc Bộ Quy tắc ứng xử trên mạng xã hội do Bộ TT&amp;TT ban hành.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-07",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tình huống: Khi tham gia thảo luận trực tuyến, bạn Huy tranh luận bằng lời lẽ gay gắt và xúc phạm cá nhân bạn mình. Các ý kiến nhận xét của lớp:",
+      "exp": "Ảo tưởng ẩn danh khiến người dùng dễ vi phạm chuẩn mực; dấu vết số luôn có thể truy vết và cần giao tiếp tôn trọng lẫn nhau.",
+      "statements": [
+        {
+          "text": "Huy cần giữ bình tĩnh, lắng nghe và thể hiện quan điểm bằng ngôn ngữ lịch sự, tôn trọng bạn học.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Tranh luận trên mạng có thể nói năng thoải mái vô văn hóa vì không ai biết danh tính thật ngoài đời.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Cách hành xử của bạn Huy đã làm tổn thương bạn học và đi ngược lại tinh thần nhân văn trong không gian mạng.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Huy nên nhận thức được lỗi sai, chủ động xin lỗi bạn và rút kinh nghiệm cho các buổi thảo luận sau.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-08",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tình huống: Trong buổi học trực tuyến, Mai sử dụng tên tài khoản giả mạo và ảnh đại diện chế giễu khiến giáo viên khó khăn trong điểm danh và quản lý lớp:",
+      "exp": "Không gian học trực tuyến là lớp học chính khóa, yêu cầu tính minh bạch, trung thực và nghiêm túc.",
+      "statements": [
+        {
+          "text": "Hành động của Mai chỉ là đùa vui vô hại, không gây ảnh hưởng tiêu cực đến ai trong lớp.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Sử dụng thông tin giả mạo thể hiện sự thiếu trung thực và thiếu tôn trọng tập thể lớp học.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Mai cần đổi lại tên thật và ảnh đại diện nghiêm túc để thể hiện trách nhiệm của học sinh đối với tiết học.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Học trực tuyến là môi trường ảo nên học sinh không cần quan tâm đến danh tính và hình ảnh của bản thân.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-09",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tình huống: Trong nhóm lớp, bạn An chụp lén và tự ý đăng ảnh bạn cùng bàn đang ngủ gật lên mạng xã hội để mua vui mà chưa được bạn đồng ý:",
+      "exp": "Bộ luật Dân sự quy định cá nhân có quyền đối với hình ảnh của mình. Việc sử dụng hình ảnh phải được người đó đồng ý.",
+      "statements": [
+        {
+          "text": "Tự ý đăng tải hình ảnh riêng tư của người khác khi chưa được cho phép là hành vi xâm phạm quyền riêng tư.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nếu bức ảnh hài hước không có nội dung đồi trụy thì bất kỳ ai cũng có quyền tự do đăng công khai.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "An cần gỡ ngay bức ảnh, xin lỗi bạn và ghi nhớ nguyên tắc tôn trọng quyền cá nhân đối với hình ảnh.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Một khi đã đưa ảnh lên mạng thì bức ảnh trở thành tài sản chung của mọi người, không cần hỏi ý kiến.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b3-d2-10",
+      "lessonId": "tin12-bai-03",
+      "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tình huống: Khi giáo viên đang giảng bài trực tuyến, Hằng quên tắt micro và nói chuyện phiếm việc riêng khiến cả lớp bị ồn và bài giảng bị gián đoạn:",
+      "exp": "Văn hóa tham gia phòng học trực tuyến đòi hỏi ý thức tự giác tuân thủ nội quy âm thanh và tôn trọng giảng dạy của giáo viên.",
+      "statements": [
+        {
+          "text": "Hằng cần chủ động tắt micro ngay khi không được chỉ định phát biểu để giữ trật tự chung cho lớp học.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Nói chuyện riêng gây ồn ào trong lớp học trực tuyến là hành vi bình thường, không đáng bận tâm.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Hằng nên nhắn tin xin lỗi giáo viên và các bạn trong lớp vì sơ suất làm gián đoạn tiết học.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Giáo viên không có quyền nhắc nhở học sinh vì học sinh đang ngồi tại nhà riêng của mình.",
+          "ans": false,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

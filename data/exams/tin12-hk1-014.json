@@ -1,0 +1,525 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "tin12-hk1-014",
+      "title": "Đề HK1 Tin học 12 - Số 14",
+      "school": "Ngân hàng HK1",
+      "subject": "Tin học 12",
+      "duration_minutes": 45,
+      "part1": [
+        {
+          "id": "tin12-hk1-014-p1-c1",
+          "lessonId": "tin12-bai-05",
+          "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Để định dạng kiểu chữ đậm và chữ màu đỏ cho tiêu đề 'Lịch sử phát triển HTML', em cần viết mã HTML như thế nào?",
+          "exp": "Thẻ &lt;h1&gt; mặc định đã được in đậm, do đó chỉ cần thêm style='color:red;' là đáp ứng đủ.",
+          "options": [
+            "&lt;h1 style='color:red;'&gt;&lt;em&gt;Lịch sử phát triển HTML&lt;/em&gt;&lt;/h1&gt;",
+            "&lt;h1 style='color:red;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;",
+            "&lt;p style='color:red;'&gt;&lt;strong&gt;Lịch sử phát triển HTML&lt;/strong&gt;&lt;/p&gt;",
+            "&lt;h1 style='color:red; font-weight:bold;'&gt;Lịch sử phát triển HTML&lt;/h1&gt;"
+          ],
+          "ans": 1
+        },
+        {
+          "id": "tin12-hk1-014-p1-c2",
+          "lessonId": "tin12-bai-10",
+          "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Mẫu CSS nào sau đây dùng bộ chọn nhóm để định dạng chữ đậm đồng thời cho cả ba thẻ h1, h2, h3?",
+          "exp": "font-weight: bold; làm chữ in đậm, các bộ chọn ngăn cách nhau bằng dấu phẩy.",
+          "options": [
+            "h1, h2, h3 { font-type: bold; }",
+            "h1, h2, h3 { font-family: bold; }",
+            "h1, h2, h3 { font-weight: bold; }",
+            "h1, h2, h3 { font-style: bold; }"
+          ],
+          "ans": 2
+        },
+        {
+          "id": "tin12-hk1-014-p1-c3",
+          "lessonId": "tin12-bai-05",
+          "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Thẻ nào sau đây dùng để tạo một khối nội dung mà trình duyệt sẽ tự động xuống dòng trước và sau nó?",
+          "exp": "Thẻ &lt;p&gt; là phần tử khối (Block-level element) tự động xuống dòng và có lề trên/dưới.",
+          "options": [
+            "&lt;span&gt;",
+            "&lt;text&gt;",
+            "&lt;strong&gt;",
+            "&lt;p&gt;"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c4",
+          "lessonId": "tin12-bai-03",
+          "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Chức năng bảo mật cơ bản của Tường lửa (Firewall) trong hệ thống mạng là gì?",
+          "exp": "Tường lửa giám sát lưu lượng mạng đến và đi dựa trên các quy tắc bảo mật xác định.",
+          "options": [
+            "Kiểm soát luồng dữ liệu, ngăn chặn truy cập trái phép và bảo vệ hệ thống",
+            "Tăng gấp đôi tốc độ đường truyền Internet",
+            "Tự động cập nhật phần mềm diệt virus",
+            "Nén dữ liệu bộ nhớ"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c5",
+          "lessonId": "tin12-bai-01",
+          "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Một lợi ích quan trọng của trí tuệ nhân tạo là gì?",
+          "exp": "AI giúp tự động hóa các tác vụ phức tạp, phân tích dữ liệu lớn với độ chính xác cao và tốc độ vượt trội so với thao tác thủ công của con người.",
+          "options": [
+            "Giúp con người ít sử dụng Internet",
+            "Giúp tăng dung lượng bộ nhớ",
+            "Giúp con người làm việc nhanh và chính xác hơn",
+            "Giúp máy tính tiêu thụ ít điện hơn"
+          ],
+          "ans": 2
+        },
+        {
+          "id": "tin12-hk1-014-p1-c6",
+          "lessonId": "tin12-bai-06",
+          "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Để hiển thị một danh sách các điều kiện độc lập không phân cấp thứ tự, ta dùng thẻ nào?",
+          "exp": "Thẻ &lt;ul&gt; phù hợp cho các mục liệt kê đồng cấp.",
+          "options": [
+            "&lt;ul&gt;&lt;/ul&gt;",
+            "&lt;dl&gt;&lt;/dl&gt;",
+            "&lt;il&gt;&lt;/il&gt;",
+            "&lt;ol&gt;&lt;/ol&gt;"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c7",
+          "lessonId": "tin12-bai-03",
+          "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Trong một buổi học trực tuyến qua Zoom/Meet, hành vi ứng xử nào sau đây là văn minh và tôn trọng tập thể lớp?",
+          "exp": "Tuân thủ quy tắc lớp học trực tuyến thể hiện sự tôn trọng thầy cô và không gian học tập chung.",
+          "options": [
+            "Chủ động tắt micro khi giáo viên giảng bài, chỉ bật khi được mời phát biểu và sử dụng khung chat đúng mục đích học tập",
+            "Vẽ bậy lên màn hình chia sẻ của giáo viên",
+            "Tự ý bật micro nói chuyện riêng hoặc bật nhạc gây ồn lớp học",
+            "Mở camera nhưng không mặc trang phục lịch sự"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c8",
+          "lessonId": "tin12-bai-10",
+          "lessonName": "Bài 10: Khái niệm, vai trò của CSS",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Mẫu CSS: p { text-align: justify; } thực hiện định dạng nào sau đây cho đoạn văn bản?",
+          "exp": "justify căn đều văn bản ở cả hai lề trái và phải.",
+          "options": [
+            "Căn lề trái",
+            "Căn lề đều hai bên cho đoạn văn bản",
+            "Căn giữa trang",
+            "Gạch chân văn bản"
+          ],
+          "ans": 1
+        },
+        {
+          "id": "tin12-hk1-014-p1-c9",
+          "lessonId": "tin12-bai-08",
+          "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Khi nhúng một trang web khác vào khung nội tuyến bằng thẻ &lt;iframe&gt;, thuộc tính nào xác định địa chỉ URL trang nhúng?",
+          "exp": "Thẻ &lt;iframe&gt; dùng thuộc tính src để nạp nội dung trang web đích.",
+          "options": [
+            "ref",
+            "link",
+            "url",
+            "src"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c10",
+          "lessonId": "tin12-bai-06",
+          "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Viết đoạn mã HTML danh sách mô tả để trình bày món ăn: 'Bánh khọt' kèm mô tả 'Món ăn vặt, giá 30k/6 cái'?",
+          "exp": "Thẻ &lt;dt&gt; chứa tên món, &lt;dd&gt; chứa giá và mô tả.",
+          "options": [
+            "&lt;dl&gt;&lt;dt&gt;Bánh khọt&lt;/dt&gt;&lt;dd&gt;Món ăn vặt, giá 30k/6 cái&lt;/dd&gt;&lt;/dl&gt;",
+            "&lt;ul&gt;&lt;li&gt;Bánh khọt: Món ăn vặt&lt;/li&gt;&lt;/ul&gt;",
+            "&lt;ol&gt;&lt;li&gt;Bánh khọt&lt;/li&gt;&lt;li&gt;Món ăn vặt&lt;/li&gt;&lt;/ol&gt;",
+            "&lt;dl&gt;&lt;dd&gt;Bánh khọt&lt;/dd&gt;&lt;dt&gt;Món ăn vặt, giá 30k/6 cái&lt;/dt&gt;&lt;/dl&gt;"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c11",
+          "lessonId": "tin12-bai-05",
+          "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Đoạn mã HTML nào sau đây định dạng dòng chữ 'TIN HỌC 12' thành in đậm toàn bộ, riêng số 12 còn được in nghiêng?",
+          "exp": "&lt;strong&gt; bao trùm toàn bộ dòng chữ TIN HỌC 12, riêng &lt;em&gt; bọc số 12.",
+          "options": [
+            "&lt;p&gt;&lt;em&gt;TIN HỌC &lt;strong&gt;12&lt;/strong&gt;&lt;/em&gt;&lt;/p&gt;",
+            "&lt;p&gt;&lt;strong&gt;TIN HỌC &lt;em&gt;2025&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;",
+            "&lt;p&gt;&lt;em&gt;TIN HỌC &lt;/em&gt;&lt;strong&gt;12&lt;/strong&gt;&lt;/p&gt;",
+            "&lt;p&gt;&lt;strong&gt;TIN HỌC &lt;em&gt;12&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c12",
+          "lessonId": "tin12-bai-01",
+          "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Học sinh có thể gặp AI ở đâu trong cuộc sống hằng ngày?",
+          "exp": "Chatbot, trợ lý ảo (Siri, Google Assistant) là những ứng dụng AI phổ biến, tương tác trực tiếp với người dùng hằng ngày.",
+          "options": [
+            "Trong các bài hát truyền thống",
+            "Trong sách giáo khoa in ấn",
+            "Trong vở ghi chép giấy",
+            "Trong chatbot hỗ trợ khách hàng và trợ lý ảo"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c13",
+          "lessonId": "tin12-bai-09",
+          "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Trong biểu mẫu đăng nhập, để ẩn các ký tự mật khẩu tránh bị người xung quanh nhìn lén, ta dùng kiểu input nào?",
+          "exp": "type='password' che dấu các ký tự thành ký hiệu ẩn bảo mật.",
+          "options": [
+            "type='secret'",
+            "type='hidden'",
+            "type='secure'",
+            "type='password'"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c14",
+          "lessonId": "tin12-bai-09",
+          "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Thẻ HTML nào sau đây được sử dụng để gán nhãn mô tả cho các ô nhập liệu giúp tăng tính tiện dụng và hỗ trợ nhấp chuột chọn ô?",
+          "exp": "Thẻ &lt;label&gt; liên kết với ô nhập qua thuộc tính for='id_o_nhap' giúp người dùng nhấp vào chữ thì con trỏ tự nhảy vào ô.",
+          "options": [
+            "&lt;label&gt;",
+            "&lt;caption&gt;",
+            "&lt;legend&gt;",
+            "&lt;title&gt;"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c15",
+          "lessonId": "tin12-bai-06",
+          "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Thẻ HTML nào trong các thẻ bên dưới dùng để khởi tạo một bảng dữ liệu?",
+          "exp": "Thẻ &lt;table&gt; bao trùm toàn bộ các hàng và cột của bảng.",
+          "options": [
+            "&lt;table&gt;",
+            "&lt;tr&gt;",
+            "&lt;th&gt;",
+            "&lt;td&gt;"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c16",
+          "lessonId": "tin12-bai-04",
+          "lessonName": "Bài 4: HTML và cấu trúc trang web",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Trong HTML, các phần tử HTML có thể lồng nhau tạo thành mối quan hệ:",
+          "exp": "Cấu trúc lồng nhau của HTML tuân theo mối quan hệ phân cấp Cha - con (phần tử bao ngoài là cha, phần tử bên trong là con).",
+          "options": [
+            "Quan hệ lồng nhau ngẫu nhiên",
+            "Mẹ - con",
+            "Anh - em",
+            "Cha - con (Parent - Child)"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c17",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Tại sao nói Trí tuệ nhân tạo (AI) giúp nâng cao năng suất lao động trong các dây chuyền sản xuất công nghiệp?",
+          "exp": "Robot công nghiệp tích hợp AI tối ưu hóa dây chuyền, làm việc liên tục và loại bỏ sai sót của con người.",
+          "options": [
+            "Vì robot AI có thể làm việc liên tục 24/7 với độ chính xác cao và tự phát hiện sản phẩm lỗi",
+            "Vì AI có thể tự sinh ra nguyên vật liệu sản xuất",
+            "Vì AI giúp nhà máy không cần trả tiền thuế",
+            "Vì AI làm giảm giá điện tiêu thụ của nhà máy"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c18",
+          "lessonId": "tin12-bai-04",
+          "lessonName": "Bài 4: HTML và cấu trúc trang web",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Phương án nào sau đây là tên của một trình duyệt hiển thị mã HTML?",
+          "exp": "Mozilla Firefox là trình duyệt web có chức năng thông dịch mã HTML/CSS và kết xuất ra giao diện đồ họa.",
+          "options": [
+            "Spotify",
+            "w3schools (trang web)",
+            "Sublime Text",
+            "Mozilla Firefox (hoặc Google Chrome, Edge)"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c19",
+          "lessonId": "tin12-bai-02",
+          "lessonName": "Bài 2: Trí tuệ nhân tạo và cuộc sống",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Thành tựu nào của Trí tuệ nhân tạo (AI) đã tác động mạnh mẽ đến hầu hết các lĩnh vực trong khoa học công nghệ và đời sống hiện đại?",
+          "exp": "Hội đồng thẩm định đã điều chỉnh chuẩn xác thành phương án B vì chứa nội dung \"Xử lí ngôn ngữ tự nhiên và phát sinh văn bản tự động\", đây là thành tựu đột phá của AI tạo sinh.",
+          "options": [
+            "Công nghệ sản xuất vật liệu nhựa plastic",
+            "Xử lí ngôn ngữ tự nhiên và phát sinh văn bản tự động",
+            "Lập trình vi mạch bằng hợp ngữ Assembly",
+            "Phát minh ra mạng điện thoại cố định"
+          ],
+          "ans": 1
+        },
+        {
+          "id": "tin12-hk1-014-p1-c20",
+          "lessonId": "tin12-bai-07",
+          "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Liên kết ngoài (External link) được hiểu là:",
+          "exp": "Liên kết ngoài dẫn người dùng rời khỏi website hiện tại để sang một website khác.",
+          "options": [
+            "Liên kết giữa hai thư mục trong cùng máy tính",
+            "Liên kết đến chân trang",
+            "Liên kết nội bộ trang",
+            "Liên kết từ một trang web tới một trang web khác thuộc tên miền khác trên Internet"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c21",
+          "lessonId": "tin12-bai-08",
+          "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+          "level": "van-dung",
+          "part": 1,
+          "q": "Một bức ảnh có kích thước gốc là 960 x 750 pixel. Nếu chèn ảnh bằng lệnh: &lt;img src='daisy.png' width='800'&gt; (không khai báo height), chiều cao tự động của ảnh sẽ là bao nhiêu pixel?",
+          "exp": "Trình duyệt tự động giữ đúng tỷ lệ khung hình: height = 800 * (750 / 960) = 625 px.",
+          "options": [
+            "625 pixel (800 * 750 / 960 = 625)",
+            "590 pixel",
+            "675 pixel",
+            "750 pixel"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c22",
+          "lessonId": "tin12-bai-07",
+          "lessonName": "Bài 7: Tạo liên kết (Hyperlinks)",
+          "level": "nhan-biet",
+          "part": 1,
+          "q": "Khái niệm Siêu văn bản (Hypertext) được định nghĩa chuẩn xác nhất là gì?",
+          "exp": "Siêu văn bản là văn bản tích hợp đa phương tiện (chữ, hình ảnh, âm thanh) và chứa các siêu liên kết cho phép điều hướng phi tuyến tính.",
+          "options": [
+            "Là văn bản chứa các siêu liên kết (hyperlink) trỏ tới các tài liệu siêu văn bản khác",
+            "Là văn bản chỉ chứa hình ảnh và âm thanh không có liên kết",
+            "Là văn bản in trên giấy đặc biệt",
+            "Là văn bản có thể tích hợp đa phương tiện và chứa các siêu liên kết"
+          ],
+          "ans": 3
+        },
+        {
+          "id": "tin12-hk1-014-p1-c23",
+          "lessonId": "tin12-bai-04",
+          "lessonName": "Bài 4: HTML và cấu trúc trang web",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Cú pháp nào sau đây là ĐÚNG cho khai báo DOCTYPE ở dòng đầu tiên của trang HTML5?",
+          "exp": "Cú pháp chuẩn HTML5 là &lt;!DOCTYPE html&gt; (không phân biệt chữ hoa, chữ thường).",
+          "options": [
+            "&lt;!DOCTYPE html&gt;",
+            "&lt;!DOCTYPE/html&gt;",
+            "&lt;!DOCTYPE-html&gt;",
+            "&lt;DOCTYPE html&gt;"
+          ],
+          "ans": 0
+        },
+        {
+          "id": "tin12-hk1-014-p1-c24",
+          "lessonId": "tin12-bai-01",
+          "lessonName": "Bài 1: Làm quen với Trí tuệ nhân tạo (AI)",
+          "level": "thong-hieu",
+          "part": 1,
+          "q": "Phát biểu nào dưới đây phù hợp nhất khi nói về đặc trưng của Trí tuệ nhân tạo hẹp (Narrow AI)?",
+          "exp": "AI hẹp (yếu) chỉ được thiết kế và huấn luyện để thực hiện xuất sắc một tác vụ chuyên biệt (như chơi cờ, nhận diện mặt, dịch máy), không thể tự áp dụng sang lĩnh vực khác.",
+          "options": [
+            "Suy luận và giải quyết mọi vấn đề phức tạp như con người.",
+            "Giải quyết nhiệm vụ cụ thể theo những gì đã được huấn luyện.",
+            "Tự chuyển đổi linh hoạt để giải quyết bất kỳ nhiệm vụ mới nào.",
+            "Có ý thức và cảm xúc độc lập như con người."
+          ],
+          "ans": 1
+        }
+      ],
+      "part2": [
+        {
+          "id": "tin12-hk1-014-p2-c1",
+          "lessonId": "tin12-bai-03",
+          "lessonName": "Bài 3: Giao tiếp & tính nhân văn trên không gian mạng",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Quy định pháp luật và văn hóa ứng xử nhân văn trên không gian mạng:",
+          "exp": "Lăng mạ người khác và phát tán tin chưa kiểm chứng vi phạm Luật An ninh mạng và chuẩn mực văn hóa số.",
+          "statements": [
+            {
+              "text": "Sử dụng lời lẽ thô tục lăng mạ người khác được coi là quyền tự do ngôn luận hợp pháp trên mạng xã hội.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Tính nhân văn thể hiện ở việc hỗ trợ người khác, chia sẻ thông tin học tập bổ ích và giúp đỡ hoàn cảnh khó khăn.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Khi phát hiện một thông tin gây sốc chưa rõ nguồn gốc, cách ứng xử đúng là chia sẻ ngay lên trang cá nhân để cảnh báo.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Học sinh cần chủ động tìm hiểu và thực hiện nghiêm túc Bộ Quy tắc ứng xử trên mạng xã hội do Bộ TT&amp;TT ban hành.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ]
+        },
+        {
+          "id": "tin12-hk1-014-p2-c2",
+          "lessonId": "tin12-bai-05",
+          "lessonName": "Bài 5: Định dạng văn bản trong HTML",
+          "level": "van-dung",
+          "part": 2,
+          "q": "Làm nổi bật cụm từ trong đoạn văn bản:",
+          "exp": "&lt;u&gt; là gạch chân (underline), không làm chữ đậm hơn.",
+          "statements": [
+            {
+              "text": "Dùng thẻ &lt;b&gt; hoặc &lt;strong&gt; để in đậm chữ.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Dùng thẻ &lt;i&gt; hoặc &lt;em&gt; để in nghiêng chữ.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Dùng thẻ &lt;u&gt; để làm chữ đậm hơn bình thường.",
+              "ans": false,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Dùng kết hợp thẻ &lt;strong&gt; và &lt;em&gt; để vừa in đậm vừa in nghiêng cụm chữ cần nhấn mạnh.",
+              "ans": true,
+              "level": "van-dung"
+            }
+          ]
+        },
+        {
+          "id": "tin12-hk1-014-p2-c3",
+          "lessonId": "tin12-bai-06",
+          "lessonName": "Bài 6: Tạo danh sách, bảng trong HTML",
+          "level": "van-dung-cao",
+          "part": 2,
+          "q": "Thiết kế bảng biểu và định dạng thông tin trường học:",
+          "exp": "colspan gộp cột; gộp hàng dùng rowspan.",
+          "statements": [
+            {
+              "text": "Thẻ &lt;tr&gt; được sử dụng để tạo một hàng trong bảng HTML.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Thuộc tính colspan được sử dụng để gộp nhiều hàng liên tiếp lại với nhau.",
+              "ans": false,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Đoạn mã: &lt;i&gt;157 Phạm Thái Bường, Phước Hậu&lt;/i&gt; hiển thị dòng chữ in nghiêng.",
+              "ans": true,
+              "level": "van-dung"
+            },
+            {
+              "text": "Đoạn mã: &lt;span style='color:white; background:black;'&gt;27 lớp chuyên&lt;/span&gt; hiển thị chữ trắng nền đen.",
+              "ans": true,
+              "level": "van-dung-cao"
+            }
+          ]
+        },
+        {
+          "id": "tin12-hk1-014-p2-c4",
+          "lessonId": "tin12-bai-09",
+          "lessonName": "Bài 9: Tạo biểu mẫu (Form)",
+          "level": "van-dung-cao",
+          "part": 2,
+          "q": "Biểu mẫu đăng ký bản tin: &lt;form&gt;&lt;input type='text' name='hoten' required&gt;&lt;input type='email' name='email' required&gt;&lt;input type='checkbox' name='dongy'&gt; Đồng ý&lt;input type='submit' value='Gửi'&gt;&lt;/form&gt;:",
+          "exp": "Bỏ required thì trường rỗng được phép gửi qua; &lt;button type=\"submit\"&gt; tương đương &lt;input type=\"submit\"&gt;.",
+          "statements": [
+            {
+              "text": "Cả hai trường Họ tên và Email đều bắt buộc phải nhập dữ liệu trước khi gửi nhờ thuộc tính required.",
+              "ans": true,
+              "level": "nhan-biet"
+            },
+            {
+              "text": "Nếu người dùng không tích chọn ô 'Đồng ý', dữ liệu biểu mẫu vẫn có thể gửi đi thành công vì ô này không có required.",
+              "ans": true,
+              "level": "thong-hieu"
+            },
+            {
+              "text": "Nếu xóa thuộc tính required, trình duyệt vẫn tự động chặn không cho gửi nếu người dùng để trống ô email.",
+              "ans": false,
+              "level": "van-dung"
+            },
+            {
+              "text": "Có thể thay thế &lt;input type='submit' value='Gửi'&gt; bằng &lt;button type='submit'&gt;Gửi&lt;/button&gt; hoàn toàn tương đương.",
+              "ans": true,
+              "level": "van-dung-cao"
+            }
+          ]
+        }
+      ],
+      "part3": []
+    }
+  ]
+}

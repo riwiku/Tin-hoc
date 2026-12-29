@@ -1,0 +1,21 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "tin12-bai-09",
+      "title": "Bài 9: Tạo biểu mẫu (Form)",
+      "chapter": "Chủ đề F (ICT): Thiết kế trang web (HTML & CSS)",
+      "summary": "",
+      "blocks": [
+        {
+          "heading": "1. Khung biểu mẫu &amp; Các kiểu &lt;input&gt;",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li>Mọi điều khiển nhập liệu gửi dữ liệu đi phải nằm trong cặp thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;form&gt;...&lt;/form&gt;</code> và có thuộc tính <code style=\"font-family:monospace;font-weight:700\">name</code>.</li>\n<li><code style=\"font-family:monospace;font-weight:700\">type=\"text\"</code>: Nhập văn bản 1 dòng.</li>\n<li><code style=\"font-family:monospace;font-weight:700\">type=\"password\"</code>: Nhập mật khẩu (che kí tự thành dấu chấm/sao).</li>\n<li><code style=\"font-family:monospace;font-weight:700\">type=\"email\"</code>, <code style=\"font-family:monospace;font-weight:700\">type=\"tel\"</code>, <code style=\"font-family:monospace;font-weight:700\">type=\"url\"</code>: Nhập email, số điện thoại, đường dẫn web.</li>\n<li><code style=\"font-family:monospace;font-weight:700\">type=\"submit\"</code>: Nút gửi dữ liệu biểu mẫu (đổi chữ trên nút bằng <code style=\"font-family:monospace;font-weight:700\">value=\"...\"</code>). <code style=\"font-family:monospace;font-weight:700\">type=\"button\"</code>: Nút bấm thường, không gửi dữ liệu.</li>\n</ul>"
+        },
+        {
+          "heading": "2. Lựa chọn &amp; Nhập nhiều dòng",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Chọn 1 phương án duy nhất (<code style=\"font-family:monospace;font-weight:700\">type=\"radio\"</code>):</strong> Các nút radio trong cùng một câu hỏi <strong>bắt buộc phải có cùng giá trị thuộc tính <code style=\"font-family:monospace;font-weight:700\">name</code></strong>.</li>\n<li><strong>Chọn nhiều phương án (<code style=\"font-family:monospace;font-weight:700\">type=\"checkbox\"</code>):</strong> Hộp đánh dấu cho phép chọn 0, 1 hoặc nhiều mục cùng lúc.</li>\n<li><strong>Danh sách thả xuống:</strong> Cặp thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;select&gt;</code> bao ngoài các thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;option&gt;</code>.</li>\n<li><strong>Văn bản nhiều dòng:</strong> Cặp thẻ đôi <code style=\"font-family:monospace;font-weight:700\">&lt;textarea&gt;...&lt;/textarea&gt;</code>. Nhãn mô tả ô nhập dùng thẻ <code style=\"font-family:monospace;font-weight:700\">&lt;label&gt;</code>.</li>\n</ul>"
+        }
+      ]
+    }
+  ]
+}

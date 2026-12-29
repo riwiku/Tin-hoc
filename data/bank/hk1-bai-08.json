@@ -1,0 +1,665 @@
+{
+  "type": "question_bank",
+  "questions": [
+    {
+      "id": "tin12-b8-d1-01",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào sau đây là BẮT BUỘC phải có khi chèn tệp hình ảnh vào trang web bằng thẻ &lt;img&gt;?",
+      "exp": "Thuộc tính src chỉ định đường dẫn tệp ảnh, bắt buộc phải có để ảnh hiển thị.",
+      "options": [
+        "alt",
+        "width",
+        "height",
+        "src (Source)"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-02",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào được sử dụng để chỉ đường dẫn đến tệp tin âm thanh trong thẻ &lt;audio&gt;?",
+      "exp": "src chỉ định nguồn tệp âm thanh.",
+      "options": [
+        "controls",
+        "src",
+        "autoplay",
+        "muted"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-03",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML5 chuẩn nào sau đây được sử dụng để chèn tệp âm thanh vào trang web?",
+      "exp": "Thẻ &lt;audio&gt; là phần tử chuẩn của HTML5 để phát âm thanh.",
+      "options": [
+        "&lt;music&gt;",
+        "&lt;audio&gt;",
+        "&lt;sound&gt;",
+        "&lt;track&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-04",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào sau đây KHÔNG CÓ trong thẻ phát âm thanh &lt;audio&gt;?",
+      "exp": "Thuộc tính poster (ảnh bìa đại diện) chỉ có trong thẻ &lt;video&gt;, không có trong &lt;audio&gt;.",
+      "options": [
+        "controls",
+        "autoplay",
+        "poster",
+        "src"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-05",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ HTML5 chuẩn nào được sử dụng để nhúng tệp video vào trang web?",
+      "exp": "Thẻ &lt;video&gt; nhúng trình phát video trực tiếp vào trang.",
+      "options": [
+        "&lt;audio&gt;",
+        "&lt;media&gt;",
+        "&lt;video&gt;",
+        "&lt;movie&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-06",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để video hoặc âm thanh tự động phát ngay khi trang web được tải xong, ta sử dụng thuộc tính nào?",
+      "exp": "Thuộc tính logic autoplay kích hoạt chế độ tự động phát.",
+      "options": [
+        "controls",
+        "poster",
+        "autoplay",
+        "loop"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-07",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi nhúng một trang web khác vào khung nội tuyến bằng thẻ &lt;iframe&gt;, thuộc tính nào xác định địa chỉ URL trang nhúng?",
+      "exp": "Thẻ &lt;iframe&gt; dùng thuộc tính src để nạp nội dung trang web đích.",
+      "options": [
+        "src",
+        "link",
+        "ref",
+        "url"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-08",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào sau đây KHÔNG PHẢI là thuộc tính chuẩn của thẻ khung nội tuyến &lt;iframe&gt;?",
+      "exp": "Thuộc tính alt (văn bản thay thế) chỉ dành cho thẻ &lt;img&gt; và &lt;area&gt;, không áp dụng cho &lt;iframe&gt;.",
+      "options": [
+        "src",
+        "alt",
+        "width",
+        "height"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-09",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ &lt;audio&gt; hiển thị mặc định không có kích thước khung hình, do đó không hỗ trợ thuộc tính nào sau đây?",
+      "exp": "Thẻ &lt;audio&gt; không có thuộc tính width/height điều chỉnh khung hình như &lt;video&gt;.",
+      "options": [
+        "preload",
+        "width",
+        "muted",
+        "loop"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-10",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Mục đích chính của thuộc tính alt trong thẻ &lt;img&gt; là gì?",
+      "exp": "alt (Alternative text) đảm bảo tính tiếp cận (Accessibility) và tối ưu hóa công cụ tìm kiếm (SEO).",
+      "options": [
+        "Chỉ định đường dẫn đến tệp ảnh",
+        "Căn giữa ảnh",
+        "Đổi màu ảnh",
+        "Cung cấp văn bản thay thế khi ảnh bị lỗi tải và hỗ trợ trình đọc màn hình cho người khiếm thị"
+      ],
+      "ans": 3,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-11",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thuộc tính nào của thẻ &lt;img&gt; là bắt buộc để ảnh có thể hiển thị được trên màn hình?",
+      "exp": "Không có src trình duyệt không thể xác định tệp ảnh.",
+      "options": [
+        "src",
+        "url",
+        "sizes",
+        "alt"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-12",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Cấu trúc khung tài liệu nào sau đây là SAI về thứ tự lồng thẻ?",
+      "exp": "Phương án C sai vì thẻ &lt;title&gt; bắt buộc phải nằm bên trong cặp thẻ &lt;head&gt;...&lt;/head&gt;.",
+      "options": [
+        "&lt;html&gt;&lt;head&gt;&lt;title&gt;&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;head&gt;&lt;meta charset='utf-8'&gt;&lt;/head&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;title&gt;&lt;/title&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;",
+        "&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-13",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để hiển thị trình phát video có đầy đủ các nút điều khiển (phát, tạm dừng, âm lượng, toàn màn hình), ta thêm thuộc tính nào vào thẻ &lt;video&gt;?",
+      "exp": "Thuộc tính controls hiển thị thanh điều khiển phát đa phương tiện.",
+      "options": [
+        "controls",
+        "buttons",
+        "toolbar",
+        "options"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-14",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Để thiết lập kích thước chiều rộng và chiều cao cho ảnh trong HTML, ta sử dụng hai thuộc tính nào?",
+      "exp": "width và height quy định chiều rộng và chiều cao ảnh.",
+      "options": [
+        "size",
+        "dimension",
+        "width và height",
+        "scale"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-15",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi muốn cung cấp nhiều định dạng tệp khác nhau (như MP4, WebM, Ogg) cho một video để đảm bảo tương thích mọi trình duyệt, ta dùng thẻ con nào bên trong &lt;video&gt;?",
+      "exp": "Thẻ &lt;source src='...' type='...'&gt; đặt trong &lt;video&gt; để cung cấp nhiều lựa chọn định dạng.",
+      "options": [
+        "&lt;type&gt;",
+        "&lt;source&gt;",
+        "&lt;format&gt;",
+        "&lt;media&gt;"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-16",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Khi thiết lập thuộc tính width='800' height='600' trực tiếp trong thẻ &lt;img&gt;, đơn vị đo mặc định là gì?",
+      "exp": "Các giá trị số nguyên trong thuộc tính width, height của thẻ HTML được tính bằng pixel (px).",
+      "options": [
+        "Inch (in)",
+        "Milimet (mm)",
+        "Điểm ảnh (Pixel - px)",
+        "Rem"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-17",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Định dạng tệp ảnh nào sau đây thuộc loại đồ họa véc-tơ (Vector Graphics), không bị vỡ hạt khi phóng to?",
+      "exp": "SVG / EPS là định dạng véc-tơ dựa trên công thức toán học, sắc nét ở mọi độ phân giải.",
+      "options": [
+        "TIFF",
+        "GIF",
+        "SVG (hoặc EPS)",
+        "JPEG"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-18",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Định dạng tệp nào sau đây là định dạng tệp video chuẩn được HTML5 hỗ trợ?",
+      "exp": "WebM, MP4, Ogg là các định dạng video chuẩn trong HTML5.",
+      "options": [
+        "wav (âm thanh)",
+        "webm (video)",
+        "flac (âm thanh)",
+        "mp3 (âm thanh)"
+      ],
+      "ans": 1,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-19",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 1,
+      "q": "Một bức ảnh có kích thước gốc là 960 x 750 pixel. Nếu chèn ảnh bằng lệnh: &lt;img src='daisy.png' width='800'&gt; (không khai báo height), chiều cao tự động của ảnh sẽ là bao nhiêu pixel?",
+      "exp": "Trình duyệt tự động giữ đúng tỷ lệ khung hình: height = 800 * (750 / 960) = 625 px.",
+      "options": [
+        "750 pixel",
+        "590 pixel",
+        "625 pixel (800 * 750 / 960 = 625)",
+        "675 pixel"
+      ],
+      "ans": 2,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d1-20",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "nhan-biet",
+      "part": 1,
+      "q": "Thẻ &lt;img&gt; trong HTML là loại thẻ nào?",
+      "exp": "Thẻ &lt;img&gt; là thẻ đơn, không chứa văn bản con và không có thẻ đóng.",
+      "options": [
+        "Thẻ đơn (Empty/Void tag), dùng để chèn ảnh vào trang web và không có thẻ đóng &lt;/img&gt;",
+        "Thẻ đôi, bắt buộc phải có thẻ đóng &lt;/img&gt;",
+        "Thẻ đơn dùng để chèn video",
+        "Thẻ khối"
+      ],
+      "ans": 0,
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-01",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Đặc điểm các thuộc tính khi chèn tệp hình ảnh vào trang web:",
+      "exp": "Thẻ &lt;img&gt; sử dụng src để chỉ đường dẫn ảnh và alt để cung cấp mô tả thay thế khi lỗi tải ảnh.",
+      "statements": [
+        {
+          "text": "Thuộc tính src trong thẻ &lt;img&gt; là bắt buộc phải có để xác định đường dẫn tệp ảnh.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "png, jpg, gif, webp đều là các định dạng ảnh phổ biến được trình duyệt hỗ trợ.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính alt cung cấp văn bản thay thế khi ảnh không tải được do lỗi đường truyền.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Trong khai báo &lt;img src='anh.png' alt='Mô tả'&gt;, dòng 'Mô tả' sẽ hiển thị thay thế nếu tệp ảnh bị lỗi.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-02",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Vai trò của các thuộc tính khi tạo khung nội tuyến (Iframe):",
+      "exp": "Iframe mặc định có kích thước cố định khoảng 300x150 px nếu không khai báo width và height.",
+      "statements": [
+        {
+          "text": "Thuộc tính src chỉ định đường dẫn URL đến nội dung cần nhúng trong khung nội tuyến.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính width và height dùng để quy định kích thước khung iframe.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu không khai báo width và height, iframe sẽ tự động co giãn 100% toàn màn hình.",
+          "ans": false,
+          "level": "van-dung"
+        },
+        {
+          "text": "Lệnh: &lt;iframe src='thong_tin.html' width='720' height='450'&gt; tạo khung có chiều rộng 720px và chiều cao 450px.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-03",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Quy tắc chèn ảnh và quản lý đường dẫn tệp trong trang web:",
+      "exp": "alt là thuộc tính thiết yếu cho SEO và hỗ trợ người khiếm thị đọc màn hình.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;img&gt; là thẻ đơn và yêu cầu phải có thuộc tính src chỉ đường dẫn tới tệp ảnh.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính alt là tùy chọn và hoàn toàn không cần thiết trong mọi tình huống.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu chỉ thiết lập một trong hai thuộc tính width hoặc height, chiều còn lại sẽ được tính toán tự động giữ đúng tỷ lệ.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nên ưu tiên sử dụng đường dẫn tương đối khi liên kết các tệp ảnh nội bộ của website để thuận tiện đóng gói và di chuyển.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-04",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Nhúng âm thanh, video và nhúng bản đồ qua Iframe:",
+      "exp": "Thẻ &lt;audio&gt; chỉ phát âm thanh, không hiển thị khung hình video; &lt;iframe&gt; là giải pháp nhúng dịch vụ bên thứ ba phổ biến.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;video&gt; và &lt;audio&gt; đều hỗ trợ thẻ con &lt;source&gt; để chỉ định nhiều định dạng tệp dự phòng.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;audio&gt; hiển thị khung hình video như thẻ &lt;video&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính controls cho phép hiển thị các nút phát, tạm dừng, âm lượng của trình phát.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thẻ &lt;iframe&gt; có thể dùng để nhúng video YouTube hoặc bản đồ Google Maps vào trang web.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-05",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Phân tích đoạn mã tuyển thành viên câu lạc bộ: &lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Tuyển thành viên&lt;/title&gt;&lt;/head&gt;&lt;body&gt;&lt;p&gt;&lt;a href='detail.html'&gt;TUYỂN THÀNH VIÊN&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Phòng 203&lt;/em&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;:",
+      "exp": "Khai báo UTF-8 và dùng CSS color là chuẩn mực trong HTML5.",
+      "statements": [
+        {
+          "text": "Tiêu đề trang web hiển thị trên tab trình duyệt là 'Tuyển thành viên'.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Dòng chữ 'TUYỂN THÀNH VIÊN' được gắn liên kết trỏ tới trang detail.html.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Để đổi màu chữ, trong HTML5 cần dùng CSS color thay vì thuộc tính font-color không chuẩn.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Nếu không khai báo &lt;meta charset='UTF-8'&gt; trong thẻ &lt;head&gt;, trang web có nguy cơ bị lỗi hiển thị tiếng Việt.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-06",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Tranh luận về cấu trúc thẻ &lt;img&gt; trong chuẩn HTML5:",
+      "exp": "Hội đồng thẩm định đính chính đặc biệt: Thẻ &lt;img&gt; là thẻ đơn tự đóng, tuyệt đối KHÔNG phải thẻ đôi và không có thẻ đóng &lt;/img&gt;.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;img&gt; là thẻ đôi và bắt buộc phải có thẻ đóng &lt;/img&gt;.",
+          "ans": false,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính alt trong thẻ &lt;img&gt; hoàn toàn vô nghĩa và không có tác dụng gì.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Sử dụng đường dẫn ảnh tuyệt đối từ một website khác (hotlinking) có rủi ro ảnh bị xóa hoặc chặn bởi chủ sở hữu.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Khi chỉnh chiều rộng width, trình duyệt tự động co giãn chiều cao height tương ứng nếu không đặt height cố định.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-07",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung",
+      "part": 2,
+      "q": "Khảo sát các tính năng đa phương tiện của HTML5:",
+      "exp": "Chỉ thẻ &lt;video&gt; mới có thuộc tính poster, thẻ &lt;audio&gt; không hỗ trợ poster.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;video&gt; hỗ trợ các thuộc tính như src, width, height, controls, autoplay, loop.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;audio&gt; có hỗ trợ hiển thị khung hình poster như phim ảnh.",
+          "ans": false,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thuộc tính controls giúp người dùng chủ động điều khiển âm lượng và thời lượng phát.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Khung &lt;iframe&gt; có thể nhúng một tài liệu HTML độc lập khác vào giữa trang hiện tại.",
+          "ans": true,
+          "level": "van-dung"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-08",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Đoạn mã trình bày bài hát: &lt;h1&gt;Nhạc của rừng&lt;/h1&gt;&lt;p&gt;Mô tả bài hát...&lt;/p&gt;&lt;video width='320' height='240' src='ncr.mp4' controls&gt;&lt;/video&gt;:",
+      "exp": "Cả 4 nhận định đều chính xác theo chuẩn HTML5.",
+      "statements": [
+        {
+          "text": "Thẻ &lt;video&gt; trên nhúng tệp ncr.mp4 với kích thước khung hình 320x240 pixel.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thuộc tính controls cho phép người xem tạm dừng, tua video và bật toàn màn hình.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Có thể chèn các thẻ liên kết phân loại thể loại nhạc bằng cú pháp: &lt;a href='theloai.html'&gt;#Rap&lt;/a&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Để video tự động lặp lại liên tục khi phát hết, ta thêm thuộc tính loop vào thẻ &lt;video&gt;.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-09",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Định dạng thông tin cán bộ trên trang web: &lt;h1&gt;THÔNG TIN LIÊN HỆ&lt;/h1&gt;&lt;p&gt;Họ tên: &lt;b&gt;ĐỖ PHAN THUẬN&lt;/b&gt;&lt;/p&gt;:",
+      "exp": "Cú pháp chuẩn kết hợp HTML và CSS nội tuyến.",
+      "statements": [
+        {
+          "text": "Tiêu đề 'THÔNG TIN LIÊN HỆ' được định dạng là tiêu đề cấp 1 lớn nhất trang.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;hr&gt; dùng để kẻ một đường phân cách ngang dưới phần thông tin.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Để căn giữa tiêu đề, cú pháp CSS chuẩn là: &lt;h1 style='text-align: center;'&gt;...&lt;/h1&gt;.",
+          "ans": true,
+          "level": "van-dung"
+        },
+        {
+          "text": "Màu chữ có thể đặt bằng mã Hex qua CSS như: style='color: #003366;'.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    },
+    {
+      "id": "tin12-b8-d2-10",
+      "lessonId": "tin12-bai-08",
+      "lessonName": "Bài 8: Đa phương tiện & Khung nội tuyến (Iframe)",
+      "level": "van-dung-cao",
+      "part": 2,
+      "q": "Quan sát đoạn mã nhúng ảnh: &lt;div&gt;&lt;h1&gt;&lt;img src='logo.jpg' alt='Logo' style='height: 50px;'&gt; TUYỂN THÀNH VIÊN&lt;/h1&gt;&lt;p&gt;Website: &lt;a href='https://fit.edu.vn'&gt;Khoa CNTT&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;:",
+      "exp": "Thẻ &lt;img&gt; là inline element nên lồng hợp lệ trong &lt;h1&gt; và là thẻ đơn không có thẻ đóng.",
+      "statements": [
+        {
+          "text": "Có thể đặt thẻ ảnh &lt;img&gt; lồng bên trong thẻ tiêu đề &lt;h1&gt; để hiển thị logo cạnh chữ tiêu đề.",
+          "ans": true,
+          "level": "nhan-biet"
+        },
+        {
+          "text": "Thẻ &lt;img&gt; không được phép có thẻ đóng &lt;/img&gt;.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Thuộc tính style='height: 50px;' quy định chiều cao hiển thị của ảnh logo là 50 pixel.",
+          "ans": true,
+          "level": "thong-hieu"
+        },
+        {
+          "text": "Văn bản 'Khoa CNTT' nằm giữa &lt;a&gt; và &lt;/a&gt; là mỏ neo mà người dùng nhấp chuột vào để mở liên kết.",
+          "ans": true,
+          "level": "van-dung-cao"
+        }
+      ],
+      "school": "Ngân hàng HK1"
+    }
+  ]
+}

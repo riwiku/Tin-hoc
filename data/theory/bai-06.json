@@ -1,0 +1,21 @@
+{
+  "type": "theory",
+  "lessons": [
+    {
+      "id": "tin12-bai-06",
+      "title": "Bài 6: Tạo danh sách, bảng trong HTML",
+      "chapter": "Chủ đề F (ICT): Thiết kế trang web (HTML & CSS)",
+      "summary": "",
+      "blocks": [
+        {
+          "heading": "1. Ba loại danh sách cơ bản trong HTML",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Danh sách có thứ tự (<code style=\"font-family:monospace;font-weight:700\">&lt;ol&gt;</code>):</strong> Dùng <code style=\"font-family:monospace;font-weight:700\">&lt;li&gt;</code> cho từng mục. Thuộc tính <code style=\"font-family:monospace;font-weight:700\">type</code> nhận giá trị: <code style=\"font-family:monospace;font-weight:700\">\"1\"</code>, <code style=\"font-family:monospace;font-weight:700\">\"A\"</code>, <code style=\"font-family:monospace;font-weight:700\">\"a\"</code>, <code style=\"font-family:monospace;font-weight:700\">\"I\"</code>, <code style=\"font-family:monospace;font-weight:700\">\"i\"</code>. Thuộc tính <code style=\"font-family:monospace;font-weight:700\">start</code> nhận số nguyên xác định giá trị bắt đầu.</li>\n<li><strong>Danh sách không có thứ tự (<code style=\"font-family:monospace;font-weight:700\">&lt;ul&gt;</code>):</strong> Đổi kí tự đầu dòng bằng <code style=\"font-family:monospace;font-weight:700\">style=\"list-style-type: ...\"</code> với 4 giá trị cơ bản: <code style=\"font-family:monospace;font-weight:700\">disc</code> (tròn đặc), <code style=\"font-family:monospace;font-weight:700\">circle</code> (tròn rỗng), <code style=\"font-family:monospace;font-weight:700\">square</code> (vuông đặc), <code style=\"font-family:monospace;font-weight:700\">none</code> (không kí hiệu).</li>\n<li><strong>Danh sách mô tả (<code style=\"font-family:monospace;font-weight:700\">&lt;dl&gt;</code>):</strong> Bên trong gồm cặp <code style=\"font-family:monospace;font-weight:700\">&lt;dt&gt;</code> (từ khóa/thuật ngữ) và <code style=\"font-family:monospace;font-weight:700\">&lt;dd&gt;</code> (nội dung mô tả).</li>\n</ul>"
+        },
+        {
+          "heading": "2. Cấu trúc Bảng ( &lt;table&gt; ) &amp; Định dạng",
+          "content": "<ul style=\"list-style:disc;padding-left:1.25rem\">\n<li><strong>Các thẻ thành phần:</strong> <code style=\"font-family:monospace;font-weight:700\">&lt;table&gt;</code> (khung bảng), <code style=\"font-family:monospace;font-weight:700\">&lt;caption&gt;</code> (tiêu đề bảng — <strong>phải đặt ngay SAU thẻ mở <code style=\"font-family:monospace;font-weight:700\">&lt;table&gt;</code></strong>), <code style=\"font-family:monospace;font-weight:700\">&lt;tr&gt;</code> (hàng), <code style=\"font-family:monospace;font-weight:700\">&lt;th&gt;</code> (ô tiêu đề in đậm, căn giữa), <code style=\"font-family:monospace;font-weight:700\">&lt;td&gt;</code> (ô dữ liệu).</li>\n<li><strong>Gộp ô:</strong> <code style=\"font-family:monospace;font-weight:700\">colspan=\"n\"</code> gộp <code style=\"font-family:monospace;font-weight:700\">n</code> cột; <code style=\"font-family:monospace;font-weight:700\">rowspan=\"n\"</code> gộp <code style=\"font-family:monospace;font-weight:700\">n</code> hàng.</li>\n<li><strong>Kích thước &amp; Khung viền:</strong> Dùng <code style=\"font-family:monospace;font-weight:700\">style=\"width: ...; height: ...; border: 1px solid black;\"</code>. Kiểu viền hợp lệ gồm <code style=\"font-family:monospace;font-weight:700\">solid</code>, <code style=\"font-family:monospace;font-weight:700\">dotted</code>, <code style=\"font-family:monospace;font-weight:700\">dashed</code>, <code style=\"font-family:monospace;font-weight:700\">none</code> (không có <code style=\"font-family:monospace;font-weight:700\">shadow</code>).</li>\n</ul>"
+        }
+      ]
+    }
+  ]
+}
